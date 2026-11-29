@@ -23,5 +23,7 @@ Cada RUN es una carpeta `evidencias/u3/RUNxx/` creada por `sh scripts/u3-run.sh 
 
 | RUN | Versión (commit) | Fecha | Ejecutora | Qué cubre | Resultado | Ficha |
 |---|---|---|---|---|---|---|
-| RUN01 | | | | P-U3-01 a P-U3-16 en escritorio y móvil, y P-U3-API | pendiente | `u3/RUN01/ficha.md` |
-| RUN02 | | | | Igual que RUN01, independiente, desde el estado inicial | pendiente | `u3/RUN02/ficha.md` |
+| RUN01 | `30ff015` (protocolo 1.0) | 26-11-2026, 16:48 a 17:01 | Florencia | P-U3-01 a P-U3-16 en escritorio y móvil, y P-U3-API | Playwright 29 de 32 (fallan P-U3-04 escritorio y móvil, INC08, y P-U3-16 escritorio, INC09); pytest 23 de 23 | `u3/RUN01/ficha.md` |
+| RUN02 | `8d34c5b` (protocolo 1.1) | 29-11-2026, 15:37 | Karla | Igual que RUN01 | **Bloqueada**: el sistema no levantó por falta del `.env` (INC10); ninguna prueba se ejecutó | `u3/RUN02/ficha.md` |
+| RUN03 | `8d34c5b` (protocolo 1.1) | 29-11-2026, 15:40 a 16:09 | Karla | Igual que RUN01, independiente, desde el estado inicial | Playwright 32 de 32; pytest 23 de 23 | `u3/RUN03/ficha.md` |
+| RUN04 | `8d34c5b` (protocolo 1.1) | 29-11-2026, 16:13 a 16:19 | Karla | Igual que RUN03 | Playwright 32 de 32; pytest 23 de 23 | `u3/RUN04/ficha.md` |
