@@ -1,0 +1,43 @@
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"GATEWAY_GRAPHQL_SECRET\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"GRAPHQL_ORDERS_SECRET\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"GRAPHQL_INVENTORY_SECRET\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"AUTH_INTROSPECTION_SECRET\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"MONGO_ROOT_USER\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"MONGO_ROOT_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"GATEWAY_VAULT_TOKEN\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"VAULT_ROOT_TOKEN\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"MONGO_ROOT_USER\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"MONGO_ROOT_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"MONGO_ROOT_USER\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"MONGO_ROOT_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"MONGO_ROOT_USER\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"MONGO_ROOT_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"GATEWAY_ORDERS_SECRET\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"ORDERS_INVENTORY_SECRET\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"PAYMENTS_ORDERS_SECRET\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"GATEWAY_PAYMENTS_SECRET\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"MONGO_ROOT_USER\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"MONGO_ROOT_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"CLIENTS_AUTH_SECRET\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"MONGO_ROOT_USER\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"MONGO_ROOT_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"GATEWAY_CLIENTS_SECRET\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"GATEWAY_INVENTORY_SECRET\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"MONGO_ROOT_USER\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T15:37:27-03:00" level=warning msg="The \"MONGO_ROOT_PASSWORD\" variable is not set. Defaulting to a blank string."
+error while interpolating services.auth.environment.CLIENTS_AUTH_SECRET: required variable CLIENTS_AUTH_SECRET is missing a value: Falta CLIENTS_AUTH_SECRET en .env
+error while interpolating services.inventory.environment.GRAPHQL_INVENTORY_SECRET: required variable GRAPHQL_INVENTORY_SECRET is missing a value: Falta GRAPHQL_INVENTORY_SECRET en .env
+error while interpolating services.inventory.environment.ORDERS_INVENTORY_SECRET: required variable ORDERS_INVENTORY_SECRET is missing a value: Falta ORDERS_INVENTORY_SECRET en .env
+error while interpolating services.mongo.environment.MONGO_INITDB_ROOT_PASSWORD: required variable MONGO_ROOT_PASSWORD is missing a value: Falta MONGO_ROOT_PASSWORD en .env
+error while interpolating services.mongo.environment.MONGO_INITDB_ROOT_USERNAME: required variable MONGO_ROOT_USER is missing a value: Falta MONGO_ROOT_USER en .env
+error while interpolating services.orders.environment.GRAPHQL_ORDERS_SECRET: required variable GRAPHQL_ORDERS_SECRET is missing a value: Falta GRAPHQL_ORDERS_SECRET en .env
+error while interpolating services.orders.environment.PAYMENTS_ORDERS_SECRET: required variable PAYMENTS_ORDERS_SECRET is missing a value: Falta PAYMENTS_ORDERS_SECRET en .env
+error while interpolating services.payments.environment.PAYMENT_PROVIDER_SECRET: required variable PAYMENT_PROVIDER_SECRET is missing a value: Falta PAYMENT_PROVIDER_SECRET en .env
+error while interpolating services.vault.environment.VAULT_DEV_ROOT_TOKEN_ID: required variable VAULT_ROOT_TOKEN is missing a value: Falta VAULT_ROOT_TOKEN en .env
+error while interpolating services.vault-init.environment.AUTH_INTROSPECTION_SECRET: required variable AUTH_INTROSPECTION_SECRET is missing a value: Falta AUTH_INTROSPECTION_SECRET en .env
+error while interpolating services.vault-init.environment.GATEWAY_CLIENTS_SECRET: required variable GATEWAY_CLIENTS_SECRET is missing a value: Falta GATEWAY_CLIENTS_SECRET en .env
+error while interpolating services.vault-init.environment.GATEWAY_GRAPHQL_SECRET: required variable GATEWAY_GRAPHQL_SECRET is missing a value: Falta GATEWAY_GRAPHQL_SECRET en .env
+error while interpolating services.vault-init.environment.GATEWAY_INVENTORY_SECRET: required variable GATEWAY_INVENTORY_SECRET is missing a value: Falta GATEWAY_INVENTORY_SECRET en .env
+error while interpolating services.vault-init.environment.GATEWAY_ORDERS_SECRET: required variable GATEWAY_ORDERS_SECRET is missing a value: Falta GATEWAY_ORDERS_SECRET en .env
+error while interpolating services.vault-init.environment.GATEWAY_PAYMENTS_SECRET: required variable GATEWAY_PAYMENTS_SECRET is missing a value: Falta GATEWAY_PAYMENTS_SECRET en .env
+error while interpolating services.vault-init.environment.GATEWAY_VAULT_TOKEN: required variable GATEWAY_VAULT_TOKEN is missing a value: Falta GATEWAY_VAULT_TOKEN en .env

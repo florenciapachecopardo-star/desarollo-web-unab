@@ -1,0 +1,38 @@
+<testsuites id="" name="" tests="4" failures="0" skipped="0" errors="0" time="20.193542">
+<testsuite name="fallos.spec.js" timestamp="2026-11-29T19:04:35.031Z" hostname="escritorio" tests="2" failures="0" skipped="0" time="8.333" errors="0">
+<testcase name="Inventory detenido @caido › P-U3-09 F01 fallo: con inventory caído el catálogo avisa con su código y no muestra datos viejos @caido" classname="fallos.spec.js" time="3.737">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/fallos-Inventory-detenido--348df--muestra-datos-viejos-caido-escritorio/attachments/catalogo-inventory-caido-cc3f3ff2a0c0fcc55007f29f5773b5c2f2acc7f6.jpg]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory detenido @caido › P-U3-10 F05 fallo parcial: con inventory caído Mis pedidos muestra los pedidos y avisa que faltan datos @caido" classname="fallos.spec.js" time="4.596">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/fallos-Inventory-detenido--dde59-visa-que-faltan-datos-caido-escritorio/attachments/mis-pedidos-inventory-caido-aadf5cc9ed8c1d0f8c68c30aa8e1d8f6da116aaf.jpg]]
+
+[[ATTACHMENT|artefactos/fallos-Inventory-detenido--dde59-visa-que-faltan-datos-caido-escritorio/attachments/checkout-inventory-caido-d299da5d636936bb4459ef4f9739e2648636aec0.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="fallos.spec.js" timestamp="2026-11-29T19:04:35.031Z" hostname="movil" tests="2" failures="0" skipped="0" time="9.064" errors="0">
+<testcase name="Inventory detenido @caido › P-U3-09 F01 fallo: con inventory caído el catálogo avisa con su código y no muestra datos viejos @caido" classname="fallos.spec.js" time="4.49">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/fallos-Inventory-detenido--348df--muestra-datos-viejos-caido-movil/attachments/catalogo-inventory-caido-daecbf6aed8f7a0b3f9b6b329d758c9e840140f1.jpg]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Inventory detenido @caido › P-U3-10 F05 fallo parcial: con inventory caído Mis pedidos muestra los pedidos y avisa que faltan datos @caido" classname="fallos.spec.js" time="4.574">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/fallos-Inventory-detenido--dde59-visa-que-faltan-datos-caido-movil/attachments/mis-pedidos-inventory-caido-b75f4e4ad991eb7e14b273472c954c821eb8b3fd.jpg]]
+
+[[ATTACHMENT|artefactos/fallos-Inventory-detenido--dde59-visa-que-faltan-datos-caido-movil/attachments/checkout-inventory-caido-942d117924e3ba5b6b744d2e41a09582312fe66a.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

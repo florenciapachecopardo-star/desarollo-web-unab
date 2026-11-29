@@ -1,0 +1,11 @@
+SERVICE           STATUS
+auth              Up 6 minutes (healthy)
+clients           Up 6 minutes (healthy)
+frontend          Up 31 minutes
+gateway           Up 6 minutes (healthy)
+graphql-gateway   Up 6 minutes (healthy)
+inventory         Up 7 minutes (healthy)
+mongo             Up 32 minutes (healthy)
+orders            Up 6 minutes (healthy)
+payments          Up 6 minutes (healthy)
+vault             Up 32 minutes (healthy)

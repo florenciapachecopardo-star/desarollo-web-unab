@@ -1,0 +1,16 @@
+ Container chocomania-e2e-run-c57065b118be Creating 
+ Container chocomania-e2e-run-c57065b118be Created 
+
+Running 4 tests using 1 worker
+
+  ✓  1 [escritorio] › fallos.spec.js:13:5 › Inventory detenido @caido › P-U3-09 F01 fallo: con inventory caído el catálogo avisa con su código y no muestra datos viejos @caido (3.9s)
+  ✓  2 [escritorio] › fallos.spec.js:33:9 › Inventory detenido @caido › P-U3-10 F05 fallo parcial: con inventory caído Mis pedidos muestra los pedidos y avisa que faltan datos @caido (4.7s)
+  ✓  3 [movil] › fallos.spec.js:13:5 › Inventory detenido @caido › P-U3-09 F01 fallo: con inventory caído el catálogo avisa con su código y no muestra datos viejos @caido (4.6s)
+  ✓  4 [movil] › fallos.spec.js:33:9 › Inventory detenido @caido › P-U3-10 F05 fallo parcial: con inventory caído Mis pedidos muestra los pedidos y avisa que faltan datos @caido (4.6s)
+
+  4 passed (20.5s)
+
+To open last HTML report run:
+
+  npx playwright show-report ../salida/RUN04/playwright/caido/reporte-html
+

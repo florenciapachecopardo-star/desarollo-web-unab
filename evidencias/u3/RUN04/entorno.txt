@@ -1,0 +1,16 @@
+RUN: RUN04
+Ejecutor: Karla
+Inicio: 2026-11-29 16:13:24 -0300 (hora del computador)
+Commit: 8d34c5bed540d9c52cec941d7af924f39db6c12c
+Version: u2-final-15-g8d34c5b
+Cambios sin commit:
+  ?? evidencias/u3/RUN02/
+  ?? evidencias/u3/RUN03/
+  ?? evidencias/u3/RUN04/
+Rama: test/e2e-u3
+Sistema: MINGW64_NT-10.0-26200 DESKTOP-T702H40 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+Docker: 29.9.2
+Compose: 5.6.1
+Navegador: Chromium de mcr.microsoft.com/playwright:v1.49.1-noble
+Viewports: escritorio 1366x768; movil 390x844 (emulacion en Chromium, no un telefono fisico)
+Pagos: proveedor SIMULADO (doble de prueba), no Webpay

@@ -1,0 +1,34 @@
+ Container chocomania-e2e-run-195da9a42a63 Creating 
+ Container chocomania-e2e-run-195da9a42a63 Created 
+
+Running 22 tests using 1 worker
+
+  ✓  1 [escritorio] › f01-catalogo.spec.js:8:5 › F01 Catálogo (visitante) › P-U3-01 F01 éxito: el catálogo muestra lo mismo que responde inventory (1.0s)
+  ✓  2 [escritorio] › f01-catalogo.spec.js:45:5 › F01 Catálogo (visitante) › P-U3-02 F01 límite: un producto agotado no se puede agregar (catálogo y ficha) (782ms)
+  ✓  3 [escritorio] › f02-registro.spec.js:24:5 › F02 Registro › P-U3-16 F02 éxito y rechazo: RUN inválido no llega al servidor; la cuenta solo entra después de verificar (4.1s)
+  ✓  4 [escritorio] › f04-compra.spec.js:13:5 › F04 Compra completa (cliente) › P-U3-03 F04 éxito: compra, pago y boleta coinciden con el servidor y persisten en una sesión nueva (5.6s)
+  ✓  5 [escritorio] › f04-compra.spec.js:93:5 › F04 Rechazos y reintentos (cliente con sesión) › P-U3-04 F04 rechazo: dirección vacía no llama al servidor; cantidad fuera de rango o mayor al stock no crea pedido (2.1s)
+  ✓  6 [escritorio] › f04-compra.spec.js:147:5 › F04 Rechazos y reintentos (cliente con sesión) › P-U3-05 F04 recuperación: si se pierde la respuesta y la persona reintenta, no se duplica el pedido ni el pago (2.3s)
+  ✓  7 [escritorio] › f05-mis-pedidos.spec.js:12:5 › F05 Mis pedidos (cliente con sesión) › P-U3-06 F05 éxito: la pantalla muestra los pedidos propios que devuelve GraphQL, sin los ajenos (529ms)
+  ✓  8 [escritorio] › f05-mis-pedidos.spec.js:41:5 › F05 Mis pedidos (cliente con sesión) › P-U3-07 F05 rechazo: pedido ajeno, campo restringido, consulta demasiado profunda y rol sin permiso (1.7s)
+  ✓  9 [escritorio] › f05-mis-pedidos.spec.js:88:5 › F05 Mis pedidos (cliente con sesión) › P-U3-08 F06 límite: anular un pedido propio exige motivo, devuelve el stock y no se puede repetir (1.3s)
+  ✓  10 [escritorio] › f05-mis-pedidos.spec.js:136:5 › F05 Sin sesión › P-U3-14 F05 rechazo: sin sesión, Mis pedidos manda al login y no consulta pedidos (515ms)
+  ✓  11 [escritorio] › f09-analitica.spec.js:17:5 › F09 Reporte de ventas › P-U3-15 F09 éxito: una venta pagada desde el navegador aparece de inmediato en el reporte de la dueña (2.0s)
+  ✓  12 [movil] › f01-catalogo.spec.js:8:5 › F01 Catálogo (visitante) › P-U3-01 F01 éxito: el catálogo muestra lo mismo que responde inventory (830ms)
+  ✓  13 [movil] › f01-catalogo.spec.js:45:5 › F01 Catálogo (visitante) › P-U3-02 F01 límite: un producto agotado no se puede agregar (catálogo y ficha) (654ms)
+  ✓  14 [movil] › f02-registro.spec.js:24:5 › F02 Registro › P-U3-16 F02 éxito y rechazo: RUN inválido no llega al servidor; la cuenta solo entra después de verificar (4.7s)
+  ✓  15 [movil] › f04-compra.spec.js:13:5 › F04 Compra completa (cliente) › P-U3-03 F04 éxito: compra, pago y boleta coinciden con el servidor y persisten en una sesión nueva (3.6s)
+  ✓  16 [movil] › f04-compra.spec.js:93:5 › F04 Rechazos y reintentos (cliente con sesión) › P-U3-04 F04 rechazo: dirección vacía no llama al servidor; cantidad fuera de rango o mayor al stock no crea pedido (1.2s)
+  ✓  17 [movil] › f04-compra.spec.js:147:5 › F04 Rechazos y reintentos (cliente con sesión) › P-U3-05 F04 recuperación: si se pierde la respuesta y la persona reintenta, no se duplica el pedido ni el pago (1.5s)
+  ✓  18 [movil] › f05-mis-pedidos.spec.js:12:5 › F05 Mis pedidos (cliente con sesión) › P-U3-06 F05 éxito: la pantalla muestra los pedidos propios que devuelve GraphQL, sin los ajenos (634ms)
+  ✓  19 [movil] › f05-mis-pedidos.spec.js:41:5 › F05 Mis pedidos (cliente con sesión) › P-U3-07 F05 rechazo: pedido ajeno, campo restringido, consulta demasiado profunda y rol sin permiso (2.2s)
+  ✓  20 [movil] › f05-mis-pedidos.spec.js:88:5 › F05 Mis pedidos (cliente con sesión) › P-U3-08 F06 límite: anular un pedido propio exige motivo, devuelve el stock y no se puede repetir (1.2s)
+  ✓  21 [movil] › f05-mis-pedidos.spec.js:136:5 › F05 Sin sesión › P-U3-14 F05 rechazo: sin sesión, Mis pedidos manda al login y no consulta pedidos (366ms)
+  ✓  22 [movil] › f09-analitica.spec.js:17:5 › F09 Reporte de ventas › P-U3-15 F09 éxito: una venta pagada desde el navegador aparece de inmediato en el reporte de la dueña (1.7s)
+
+  22 passed (44.1s)
+
+To open last HTML report run:
+
+  npx playwright show-report ../salida/RUN04/playwright/normal/reporte-html
+
