@@ -1,0 +1,28 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="15.753089">
+<testsuite name="fallos.spec.js" timestamp="2026-11-26T19:56:40.520Z" hostname="escritorio" tests="1" failures="0" skipped="0" time="6.008" errors="0">
+<testcase name="Inventory demorado @demora › P-U3-12 F01 límite: si inventory tarda más que el plazo, el catálogo avisa en vez de quedarse cargando @demora" classname="fallos.spec.js" time="6.008">
+<properties>
+<property name="segundos hasta el aviso" value="5.3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/fallos-Inventory-demorado--29bfe-de-quedarse-cargando-demora-escritorio/attachments/catalogo-demorado-17099eed661b71983b36b7886c3dc3f4e3b0d5e1.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="fallos.spec.js" timestamp="2026-11-26T19:56:40.520Z" hostname="movil" tests="1" failures="0" skipped="0" time="5.803" errors="0">
+<testcase name="Inventory demorado @demora › P-U3-12 F01 límite: si inventory tarda más que el plazo, el catálogo avisa en vez de quedarse cargando @demora" classname="fallos.spec.js" time="5.803">
+<properties>
+<property name="segundos hasta el aviso" value="5.1">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/fallos-Inventory-demorado--29bfe-de-quedarse-cargando-demora-movil/attachments/catalogo-demorado-d96d4e02797ae72261961aacc51a9201218242ac.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

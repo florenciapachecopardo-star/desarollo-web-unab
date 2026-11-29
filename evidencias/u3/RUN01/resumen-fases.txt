@@ -1,0 +1,13 @@
+normal: codigo de salida 1
+caido: codigo de salida 0
+recuperado: codigo de salida 0
+demora: codigo de salida 0
+expira: codigo de salida 0
+pytest: codigo de salida 0
+Fin: 2026-11-26 20:01:10 +0000 (America/Santiago)
+evidencias/u3/RUN01/playwright/caido/junit.xml: tests="4" failures="0" skipped="0" errors="0"
+evidencias/u3/RUN01/playwright/demora/junit.xml: tests="2" failures="0" skipped="0" errors="0"
+evidencias/u3/RUN01/playwright/expira/junit.xml: tests="2" failures="0" skipped="0" errors="0"
+evidencias/u3/RUN01/playwright/normal/junit.xml: tests="22" failures="3" skipped="0" errors="0"
+evidencias/u3/RUN01/playwright/recuperado/junit.xml: tests="2" failures="0" skipped="0" errors="0"
+evidencias/u3/RUN01/pytest/junit.xml: 

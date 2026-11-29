@@ -1,0 +1,17 @@
+ Container chocomania-e2e-run-6fbb30f1fffe Creating 
+ Container chocomania-e2e-run-6fbb30f1fffe Created 
+
+Running 2 tests using 1 worker
+
+  ✓  1 [escritorio] › sesion.spec.js:11:5 › Sesión expirada @expira › P-U3-13 F03/F05 recuperación: con la sesión vencida se vuelve al login y, al entrar de nuevo, a la misma página @expira (26.9s)
+  ✓  2 [movil] › sesion.spec.js:11:5 › Sesión expirada @expira › P-U3-13 F03/F05 recuperación: con la sesión vencida se vuelve al login y, al entrar de nuevo, a la misma página @expira (26.9s)
+
+  Slow test file: [movil] › sesion.spec.js (26.9s)
+  Slow test file: [escritorio] › sesion.spec.js (26.9s)
+  Consider splitting slow test files to speed up parallel execution
+  2 passed (58.1s)
+
+To open last HTML report run:
+
+  npx playwright show-report ../salida/RUN01/playwright/expira/reporte-html
+

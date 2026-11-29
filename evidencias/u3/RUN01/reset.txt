@@ -1,0 +1,11 @@
+ Container chocomania-mongo-1 Running 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-seed-run-0d55715b2a05 Creating 
+ Container chocomania-seed-run-0d55715b2a05 Created 
+reset: usuarios, sesiones, clientes, productos, pedidos y pagos borrados
+seed: 6 usuarios (claves guardadas solo como hash bcrypt)
+seed: 2 perfiles de cliente
+seed: 5 productos (uno agotado: Trufas de chocolate)
+seed: 2 pedidos (PED-0001 de cliente1 PAGADO, PED-0002 de cliente2 PENDIENTE_PAGO)
+seed: 1 pago (PAG-0001 aprobado, boleta B-000001 de PED-0001)

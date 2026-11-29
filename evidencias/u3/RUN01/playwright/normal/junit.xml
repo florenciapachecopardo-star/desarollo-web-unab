@@ -1,0 +1,342 @@
+<testsuites id="" name="" tests="22" failures="3" skipped="0" errors="0" time="78.622098">
+<testsuite name="f01-catalogo.spec.js" timestamp="2026-11-26T19:53:35.001Z" hostname="escritorio" tests="2" failures="0" skipped="0" time="5.654" errors="0">
+<testcase name="F01 Catálogo (visitante) › P-U3-01 F01 éxito: el catálogo muestra lo mismo que responde inventory" classname="f01-catalogo.spec.js" time="3.371">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f01-catalogo-F01-Catálogo--86b3d-ismo-que-responde-inventory-escritorio/attachments/catalogo-ce14afb4ef926c13b2db5a618cb74bea3043272e.jpg]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F01 Catálogo (visitante) › P-U3-02 F01 límite: un producto agotado no se puede agregar (catálogo y ficha)" classname="f01-catalogo.spec.js" time="2.283">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f01-catalogo-F01-Catálogo--d76f3-e-agregar-catálogo-y-ficha--escritorio/attachments/ficha-agotado-84bfe0d02e4708d6aa8cf908132998ab98f9dd31.jpg]]
+
+[[ATTACHMENT|artefactos/f01-catalogo-F01-Catálogo--d76f3-e-agregar-catálogo-y-ficha--escritorio/attachments/carrito-sin-agotado-088a878e9a8c47cfb805af7d814e565a0d60fa3f.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="f02-registro.spec.js" timestamp="2026-11-26T19:53:35.001Z" hostname="escritorio" tests="1" failures="1" skipped="0" time="3.123" errors="0">
+<testcase name="F02 Registro › P-U3-16 F02 éxito y rechazo: RUN inválido no llega al servidor; la cuenta solo entra después de verificar" classname="f02-registro.spec.js" time="3.123">
+<failure message="f02-registro.spec.js:24:5 P-U3-16 F02 éxito y rechazo: RUN inválido no llega al servidor; la cuenta solo entra después de verificar" type="FAILURE">
+<![CDATA[  [escritorio] › f02-registro.spec.js:24:5 › F02 Registro › P-U3-16 F02 éxito y rechazo: RUN inválido no llega al servidor; la cuenta solo entra después de verificar 
+
+    Error: expect(received).toMatch(expected)
+
+    Expected pattern: /^[0-9]{6}$/
+    Received string:  "------"
+
+      62 |             const idCliente = new URL(page.url()).searchParams.get("id");
+      63 |             const codigo = (await page.locator("#codigo-mostrado").textContent()).trim();
+    > 64 |             expect(codigo).toMatch(/^[0-9]{6}$/);
+         |                            ^
+      65 |             await evidencia.captura(page, "2-verificar");
+      66 |
+      67 |             // c) Antes de verificar, la cuenta no puede iniciar sesión
+        at /e2e/codigo/specs/f02-registro.spec.js:64:28
+
+    attachment #1: 1-run-invalido (image/jpeg) ─────────────────────────────────────────────────────
+    ../salida/RUN01/playwright/normal/artefactos/f02-registro-F02-Registro--a6c44--entra-después-de-verificar-escritorio/attachments/1-run-invalido-fcb836105b607b80be78f79f1c2bc8ff600c96c1.jpg
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../salida/RUN01/playwright/normal/artefactos/f02-registro-F02-Registro--a6c44--entra-después-de-verificar-escritorio/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f02-registro-F02-Registro--a6c44--entra-después-de-verificar-escritorio/attachments/1-run-invalido-fcb836105b607b80be78f79f1c2bc8ff600c96c1.jpg]]
+
+[[ATTACHMENT|artefactos/f02-registro-F02-Registro--a6c44--entra-después-de-verificar-escritorio/test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="f04-compra.spec.js" timestamp="2026-11-26T19:53:35.001Z" hostname="escritorio" tests="3" failures="1" skipped="0" time="18.827" errors="0">
+<testcase name="F04 Compra completa (cliente) › P-U3-03 F04 éxito: compra, pago y boleta coinciden con el servidor y persisten en una sesión nueva" classname="f04-compra.spec.js" time="12.064">
+<properties>
+<property name="pedido" value="PED-0003">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f04-compra-F04-Compra-comp-85433-rsisten-en-una-sesión-nueva-escritorio/attachments/1-carrito-a3cf4b50055eb6ec10ff0da84d30b8e83f250030.jpg]]
+
+[[ATTACHMENT|artefactos/f04-compra-F04-Compra-comp-85433-rsisten-en-una-sesión-nueva-escritorio/attachments/2-checkout-fece9b346eb074689105b7f5f7f89be98939e287.jpg]]
+
+[[ATTACHMENT|artefactos/f04-compra-F04-Compra-comp-85433-rsisten-en-una-sesión-nueva-escritorio/attachments/3-pago-089d5a8d289399c5e307684b164c286ccc88cbaa.jpg]]
+
+[[ATTACHMENT|artefactos/f04-compra-F04-Compra-comp-85433-rsisten-en-una-sesión-nueva-escritorio/attachments/4-boleta-305b0dda76c4dce1f73dab21e71342d7d9e462eb.jpg]]
+
+[[ATTACHMENT|artefactos/f04-compra-F04-Compra-comp-85433-rsisten-en-una-sesión-nueva-escritorio/attachments/5-mis-pedidos-sesion-nueva-3447ceb0807a8a895922d54f9e2fff9139e8ad85.jpg]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F04 Rechazos y reintentos (cliente con sesión) › P-U3-04 F04 rechazo: dirección vacía no llama al servidor y cantidad mayor al stock no crea pedido" classname="f04-compra.spec.js" time="2.097">
+<failure message="f04-compra.spec.js:93:5 P-U3-04 F04 rechazo: dirección vacía no llama al servidor y cantidad mayor al stock no crea pedido" type="FAILURE">
+<![CDATA[  [escritorio] › f04-compra.spec.js:93:5 › F04 Rechazos y reintentos (cliente con sesión) › P-U3-04 F04 rechazo: dirección vacía no llama al servidor y cantidad mayor al stock no crea pedido 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 409
+    Received: 422
+
+      115 |                 page.locator("#form-checkout button[type=submit]").click()
+      116 |             ]);
+    > 117 |             expect(resp.status()).toBe(409);
+          |                                   ^
+      118 |             const cuerpo = await resp.json();
+      119 |             expect(cuerpo.error.code).toBe("STOCK_INSUFICIENTE");
+      120 |             // El mensaje queda en pantalla con el código de la solicitud, y no se avanza al pago
+        at /e2e/codigo/specs/f04-compra.spec.js:117:35
+
+    attachment #1: a-sin-direccion (image/jpeg) ────────────────────────────────────────────────────
+    ../salida/RUN01/playwright/normal/artefactos/f04-compra-F04-Rechazos-y--d3713-yor-al-stock-no-crea-pedido-escritorio/attachments/a-sin-direccion-85c3d546c89227a25284c0eafa71cd33d40e5fba.jpg
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../salida/RUN01/playwright/normal/artefactos/f04-compra-F04-Rechazos-y--d3713-yor-al-stock-no-crea-pedido-escritorio/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f04-compra-F04-Rechazos-y--d3713-yor-al-stock-no-crea-pedido-escritorio/attachments/a-sin-direccion-85c3d546c89227a25284c0eafa71cd33d40e5fba.jpg]]
+
+[[ATTACHMENT|artefactos/f04-compra-F04-Rechazos-y--d3713-yor-al-stock-no-crea-pedido-escritorio/test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F04 Rechazos y reintentos (cliente con sesión) › P-U3-05 F04 recuperación: si se pierde la respuesta y la persona reintenta, no se duplica el pedido ni el pago" classname="f04-compra.spec.js" time="4.666">
+<properties>
+<property name="pedido" value="PED-0004">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f04-compra-F04-Rechazos-y--57d56-uplica-el-pedido-ni-el-pago-escritorio/attachments/1-pedido-respuesta-perdida-09733f2ef8f5811fc8f7b7eb5057a967f05c84d4.jpg]]
+
+[[ATTACHMENT|artefactos/f04-compra-F04-Rechazos-y--57d56-uplica-el-pedido-ni-el-pago-escritorio/attachments/2-pago-respuesta-perdida-9b7602128b13e30c28feeb37709c588f33e5ba5d.jpg]]
+
+[[ATTACHMENT|artefactos/f04-compra-F04-Rechazos-y--57d56-uplica-el-pedido-ni-el-pago-escritorio/attachments/3-boleta-tras-reintento-168eb08c81661cfc388f075bd7e0c2b4fa0dc53e.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="f05-mis-pedidos.spec.js" timestamp="2026-11-26T19:53:35.001Z" hostname="escritorio" tests="4" failures="0" skipped="0" time="6.344" errors="0">
+<testcase name="F05 Mis pedidos (cliente con sesión) › P-U3-06 F05 éxito: la pantalla muestra los pedidos propios que devuelve GraphQL, sin los ajenos" classname="f05-mis-pedidos.spec.js" time="1.148">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f05-mis-pedidos-F05-Mis-pe-aec44-elve-GraphQL-sin-los-ajenos-escritorio/attachments/mis-pedidos-7bf161883623d9653e94d9370e2d8def3a84fe65.jpg]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F05 Mis pedidos (cliente con sesión) › P-U3-07 F05 rechazo: pedido ajeno, campo restringido, consulta demasiado profunda y rol sin permiso" classname="f05-mis-pedidos.spec.js" time="2.833">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f05-mis-pedidos-F05-Mis-pe-929e7--profunda-y-rol-sin-permiso-escritorio/attachments/a-boleta-ajena-0e554974ada041ebd156a69f74cd44ca6681f978.jpg]]
+
+[[ATTACHMENT|artefactos/f05-mis-pedidos-F05-Mis-pe-929e7--profunda-y-rol-sin-permiso-escritorio/attachments/a-pago-ajeno-6817a6760598b2085de6bea51335e5177778d48d.jpg]]
+
+[[ATTACHMENT|artefactos/f05-mis-pedidos-F05-Mis-pe-929e7--profunda-y-rol-sin-permiso-escritorio/attachments/d-despacho-en-mis-pedidos-fe58cb0f6856debc8a12e8279d3d18ceb025dfb0.jpg]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F05 Mis pedidos (cliente con sesión) › P-U3-08 F06 límite: anular un pedido propio exige motivo, devuelve el stock y no se puede repetir" classname="f05-mis-pedidos.spec.js" time="1.665">
+<properties>
+<property name="pedido" value="PED-0005">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f05-mis-pedidos-F05-Mis-pe-36271-stock-y-no-se-puede-repetir-escritorio/attachments/1-motivo-corto-aeb153b41c9b187814101a9d96c412cec7d77105.jpg]]
+
+[[ATTACHMENT|artefactos/f05-mis-pedidos-F05-Mis-pe-36271-stock-y-no-se-puede-repetir-escritorio/attachments/2-anulado-abaf94b99990ee507a6d65ecd238bca6bee26c37.jpg]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F05 Sin sesión › P-U3-14 F05 rechazo: sin sesión, Mis pedidos manda al login y no consulta pedidos" classname="f05-mis-pedidos.spec.js" time="0.698">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f05-mis-pedidos-F05-Sin-se-00957-login-y-no-consulta-pedidos-escritorio/attachments/sin-sesion-c7a0c94657c3728f4bd0e316e096d938c563047b.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="f09-analitica.spec.js" timestamp="2026-11-26T19:53:35.001Z" hostname="escritorio" tests="1" failures="0" skipped="0" time="3.196" errors="0">
+<testcase name="F09 Reporte de ventas › P-U3-15 F09 éxito: una venta pagada desde el navegador aparece de inmediato en el reporte de la dueña" classname="f09-analitica.spec.js" time="3.196">
+<properties>
+<property name="pedido" value="PED-0006">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f09-analitica-F09-Reporte--2a197-o-en-el-reporte-de-la-dueña-escritorio/attachments/boleta-de-la-venta-b457ec1b9afd427c0dca3aa7d15095e843d94295.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="f01-catalogo.spec.js" timestamp="2026-11-26T19:53:35.001Z" hostname="movil" tests="2" failures="0" skipped="0" time="2.894" errors="0">
+<testcase name="F01 Catálogo (visitante) › P-U3-01 F01 éxito: el catálogo muestra lo mismo que responde inventory" classname="f01-catalogo.spec.js" time="1.458">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f01-catalogo-F01-Catálogo--86b3d-ismo-que-responde-inventory-movil/attachments/catalogo-de032aeaefea588c47bb23b40786dcc489358065.jpg]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F01 Catálogo (visitante) › P-U3-02 F01 límite: un producto agotado no se puede agregar (catálogo y ficha)" classname="f01-catalogo.spec.js" time="1.436">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f01-catalogo-F01-Catálogo--d76f3-e-agregar-catálogo-y-ficha--movil/attachments/ficha-agotado-8cb892ad9a127f3cbd71224818294d319984ff78.jpg]]
+
+[[ATTACHMENT|artefactos/f01-catalogo-F01-Catálogo--d76f3-e-agregar-catálogo-y-ficha--movil/attachments/carrito-sin-agotado-0c615c9bf9ba4be855f6a2d825270f9998c29833.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="f02-registro.spec.js" timestamp="2026-11-26T19:53:35.001Z" hostname="movil" tests="1" failures="0" skipped="0" time="6.073" errors="0">
+<testcase name="F02 Registro › P-U3-16 F02 éxito y rechazo: RUN inválido no llega al servidor; la cuenta solo entra después de verificar" classname="f02-registro.spec.js" time="6.073">
+<properties>
+<property name="cliente" value="USR-22366312">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f02-registro-F02-Registro--a6c44--entra-después-de-verificar-movil/attachments/1-run-invalido-5d07cd0315fcf473132d2cac43ae5b0eddaf4c42.jpg]]
+
+[[ATTACHMENT|artefactos/f02-registro-F02-Registro--a6c44--entra-después-de-verificar-movil/attachments/2-verificar-9dfe3ec724a9bcc6072511f0578e216b218ea564.jpg]]
+
+[[ATTACHMENT|artefactos/f02-registro-F02-Registro--a6c44--entra-después-de-verificar-movil/attachments/3-codigo-equivocado-0cd4f7c7f4eb7534cee51df95621e90b62c4eb40.jpg]]
+
+[[ATTACHMENT|artefactos/f02-registro-F02-Registro--a6c44--entra-después-de-verificar-movil/attachments/4-sesion-de-la-cuenta-nueva-2ea4468e2fb827daeb921a113f485144cd991149.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="f04-compra.spec.js" timestamp="2026-11-26T19:53:35.001Z" hostname="movil" tests="3" failures="1" skipped="0" time="8.528" errors="0">
+<testcase name="F04 Compra completa (cliente) › P-U3-03 F04 éxito: compra, pago y boleta coinciden con el servidor y persisten en una sesión nueva" classname="f04-compra.spec.js" time="4.665">
+<properties>
+<property name="pedido" value="PED-0007">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f04-compra-F04-Compra-comp-85433-rsisten-en-una-sesión-nueva-movil/attachments/1-carrito-e7b5624de590cd714324a6e0beb41c2950e762d3.jpg]]
+
+[[ATTACHMENT|artefactos/f04-compra-F04-Compra-comp-85433-rsisten-en-una-sesión-nueva-movil/attachments/2-checkout-91f02d446ef0a17a285d2811f6938ae8ecae87ee.jpg]]
+
+[[ATTACHMENT|artefactos/f04-compra-F04-Compra-comp-85433-rsisten-en-una-sesión-nueva-movil/attachments/3-pago-1399ad62c20335e5a5ca16c6c83bc2fa9e49b0f1.jpg]]
+
+[[ATTACHMENT|artefactos/f04-compra-F04-Compra-comp-85433-rsisten-en-una-sesión-nueva-movil/attachments/4-boleta-bf7262330a74cde0bf34c26f36cd107dd60e098f.jpg]]
+
+[[ATTACHMENT|artefactos/f04-compra-F04-Compra-comp-85433-rsisten-en-una-sesión-nueva-movil/attachments/5-mis-pedidos-sesion-nueva-b48243598834d8bdea6668cfcc6fd8933030aaa6.jpg]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F04 Rechazos y reintentos (cliente con sesión) › P-U3-04 F04 rechazo: dirección vacía no llama al servidor y cantidad mayor al stock no crea pedido" classname="f04-compra.spec.js" time="1.255">
+<failure message="f04-compra.spec.js:93:5 P-U3-04 F04 rechazo: dirección vacía no llama al servidor y cantidad mayor al stock no crea pedido" type="FAILURE">
+<![CDATA[  [movil] › f04-compra.spec.js:93:5 › F04 Rechazos y reintentos (cliente con sesión) › P-U3-04 F04 rechazo: dirección vacía no llama al servidor y cantidad mayor al stock no crea pedido 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 409
+    Received: 422
+
+      115 |                 page.locator("#form-checkout button[type=submit]").click()
+      116 |             ]);
+    > 117 |             expect(resp.status()).toBe(409);
+          |                                   ^
+      118 |             const cuerpo = await resp.json();
+      119 |             expect(cuerpo.error.code).toBe("STOCK_INSUFICIENTE");
+      120 |             // El mensaje queda en pantalla con el código de la solicitud, y no se avanza al pago
+        at /e2e/codigo/specs/f04-compra.spec.js:117:35
+
+    attachment #1: a-sin-direccion (image/jpeg) ────────────────────────────────────────────────────
+    ../salida/RUN01/playwright/normal/artefactos/f04-compra-F04-Rechazos-y--d3713-yor-al-stock-no-crea-pedido-movil/attachments/a-sin-direccion-58a457d599dd34cbe4c59da92aa8dbfc218e9699.jpg
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../salida/RUN01/playwright/normal/artefactos/f04-compra-F04-Rechazos-y--d3713-yor-al-stock-no-crea-pedido-movil/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f04-compra-F04-Rechazos-y--d3713-yor-al-stock-no-crea-pedido-movil/attachments/a-sin-direccion-58a457d599dd34cbe4c59da92aa8dbfc218e9699.jpg]]
+
+[[ATTACHMENT|artefactos/f04-compra-F04-Rechazos-y--d3713-yor-al-stock-no-crea-pedido-movil/test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F04 Rechazos y reintentos (cliente con sesión) › P-U3-05 F04 recuperación: si se pierde la respuesta y la persona reintenta, no se duplica el pedido ni el pago" classname="f04-compra.spec.js" time="2.608">
+<properties>
+<property name="pedido" value="PED-0008">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f04-compra-F04-Rechazos-y--57d56-uplica-el-pedido-ni-el-pago-movil/attachments/1-pedido-respuesta-perdida-bcd547a6c1a3f68fa29c96ece4be27b274319d3d.jpg]]
+
+[[ATTACHMENT|artefactos/f04-compra-F04-Rechazos-y--57d56-uplica-el-pedido-ni-el-pago-movil/attachments/2-pago-respuesta-perdida-b09dfbcba06827465693d1f89ec9ebd09a911671.jpg]]
+
+[[ATTACHMENT|artefactos/f04-compra-F04-Rechazos-y--57d56-uplica-el-pedido-ni-el-pago-movil/attachments/3-boleta-tras-reintento-e8a477414ba7c4960e746e0225a1bc9b1017d9c9.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="f05-mis-pedidos.spec.js" timestamp="2026-11-26T19:53:35.001Z" hostname="movil" tests="4" failures="0" skipped="0" time="5.496" errors="0">
+<testcase name="F05 Mis pedidos (cliente con sesión) › P-U3-06 F05 éxito: la pantalla muestra los pedidos propios que devuelve GraphQL, sin los ajenos" classname="f05-mis-pedidos.spec.js" time="0.932">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f05-mis-pedidos-F05-Mis-pe-aec44-elve-GraphQL-sin-los-ajenos-movil/attachments/mis-pedidos-f9cf2acf07c014cdbe4a8c5b48485cb359c5ef87.jpg]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F05 Mis pedidos (cliente con sesión) › P-U3-07 F05 rechazo: pedido ajeno, campo restringido, consulta demasiado profunda y rol sin permiso" classname="f05-mis-pedidos.spec.js" time="2.335">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f05-mis-pedidos-F05-Mis-pe-929e7--profunda-y-rol-sin-permiso-movil/attachments/a-boleta-ajena-7885e3fb1bae977373b2e5497779cc494c2caf9c.jpg]]
+
+[[ATTACHMENT|artefactos/f05-mis-pedidos-F05-Mis-pe-929e7--profunda-y-rol-sin-permiso-movil/attachments/a-pago-ajeno-364606a241f20031d121e2991bda864d076cdf15.jpg]]
+
+[[ATTACHMENT|artefactos/f05-mis-pedidos-F05-Mis-pe-929e7--profunda-y-rol-sin-permiso-movil/attachments/d-despacho-en-mis-pedidos-71b07d7d1f8873b09f7aae7adb75acffaca01062.jpg]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F05 Mis pedidos (cliente con sesión) › P-U3-08 F06 límite: anular un pedido propio exige motivo, devuelve el stock y no se puede repetir" classname="f05-mis-pedidos.spec.js" time="1.726">
+<properties>
+<property name="pedido" value="PED-0009">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f05-mis-pedidos-F05-Mis-pe-36271-stock-y-no-se-puede-repetir-movil/attachments/1-motivo-corto-c07960909d1b0746539f4a2a6fcf4330c4427cc8.jpg]]
+
+[[ATTACHMENT|artefactos/f05-mis-pedidos-F05-Mis-pe-36271-stock-y-no-se-puede-repetir-movil/attachments/2-anulado-c8a276321f1ceca3adb6c20bb70b8d574b10ecbb.jpg]]
+]]>
+</system-out>
+</testcase>
+<testcase name="F05 Sin sesión › P-U3-14 F05 rechazo: sin sesión, Mis pedidos manda al login y no consulta pedidos" classname="f05-mis-pedidos.spec.js" time="0.503">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f05-mis-pedidos-F05-Sin-se-00957-login-y-no-consulta-pedidos-movil/attachments/sin-sesion-bf9073f43059c1501515f87df1379b57c413bb82.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="f09-analitica.spec.js" timestamp="2026-11-26T19:53:35.001Z" hostname="movil" tests="1" failures="0" skipped="0" time="1.882" errors="0">
+<testcase name="F09 Reporte de ventas › P-U3-15 F09 éxito: una venta pagada desde el navegador aparece de inmediato en el reporte de la dueña" classname="f09-analitica.spec.js" time="1.882">
+<properties>
+<property name="pedido" value="PED-0010">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/f09-analitica-F09-Reporte--2a197-o-en-el-reporte-de-la-dueña-movil/attachments/boleta-de-la-venta-47f08d60f2895e55c74f79c3986bcbc13ea5b05f.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,315 @@
+{
+  "config": {
+    "configFile": "/e2e/codigo/playwright.config.js",
+    "rootDir": "/e2e/codigo/specs",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "/e2e/codigo/global-setup.js",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/salida/RUN01/playwright/caido/resultados.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "/salida/RUN01/playwright/caido/junit.xml"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/salida/RUN01/playwright/caido/reporte-html",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 15000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/salida/RUN01/playwright/caido/artefactos",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "escritorio",
+        "name": "escritorio",
+        "testDir": "/e2e/codigo/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/salida/RUN01/playwright/caido/artefactos",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "movil",
+        "name": "movil",
+        "testDir": "/e2e/codigo/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "version": "1.49.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fallos.spec.js",
+      "file": "fallos.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Inventory detenido @caido",
+          "file": "fallos.spec.js",
+          "line": 12,
+          "column": 6,
+          "specs": [
+            {
+              "title": "P-U3-09 F01 fallo: con inventory caído el catálogo avisa con su código y no muestra datos viejos @caido",
+              "ok": true,
+              "tags": [
+                "caido",
+                "caido"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 7420,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-26T19:55:08.025Z",
+                      "attachments": [
+                        {
+                          "name": "catalogo-inventory-caido",
+                          "contentType": "image/jpeg",
+                          "path": "/salida/RUN01/playwright/caido/artefactos/fallos-Inventory-detenido--348df--muestra-datos-viejos-caido-escritorio/attachments/catalogo-inventory-caido-b5cdb9cf44ee13bc7d1060a3b406eda0920b944d.jpg"
+                        },
+                        {
+                          "name": "red.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJob3JhIjogIjIwMjYtMTEtMjZUMTk6NTU6MTMuMDI1WiIsCiAgICAiY29udGV4dG8iOiAicHJpbmNpcGFsIiwKICAgICJtZXRvZG8iOiAiR0VUIiwKICAgICJydXRhIjogIi9hcGkvdjEvcHJvZHVjdG9zIiwKICAgICJlc3RhZG8iOiA1MDIsCiAgICAicmVxdWVzdF9pZCI6ICJ3ZWItMTc5NTcyMjkwOTAwMTM2MTRhMjk3MWNlIiwKICAgICJpZGVtcG90ZW5jeV9rZXkiOiBudWxsLAogICAgImN1ZXJwb19yZWNpYmlkbyI6IHsKICAgICAgImVycm9yIjogewogICAgICAgICJjb2RlIjogIlVQU1RSRUFNX1VOQVZBSUxBQkxFIiwKICAgICAgICAibWVzc2FnZSI6ICJFbCBzZXJ2aWNpbyBpbnZlbnRvcnkgbm8gZXN0YSBkaXNwb25pYmxlIiwKICAgICAgICAicmVxdWVzdF9pZCI6ICJ3ZWItMTc5NTcyMjkwOTAwMTM2MTRhMjk3MWNlIgogICAgICB9CiAgICB9CiAgfQpd"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efe81ef7ae03fd675fe2-7170e5055d990ac35583",
+              "file": "fallos.spec.js",
+              "line": 13,
+              "column": 5
+            },
+            {
+              "title": "P-U3-09 F01 fallo: con inventory caído el catálogo avisa con su código y no muestra datos viejos @caido",
+              "ok": true,
+              "tags": [
+                "caido",
+                "caido"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "movil",
+                  "projectName": "movil",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "status": "passed",
+                      "duration": 5103,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-26T19:55:23.939Z",
+                      "attachments": [
+                        {
+                          "name": "catalogo-inventory-caido",
+                          "contentType": "image/jpeg",
+                          "path": "/salida/RUN01/playwright/caido/artefactos/fallos-Inventory-detenido--348df--muestra-datos-viejos-caido-movil/attachments/catalogo-inventory-caido-95418c18f6912754b80217f3de3ec71e9eb38ee4.jpg"
+                        },
+                        {
+                          "name": "red.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJob3JhIjogIjIwMjYtMTEtMjZUMTk6NTU6MjguODA4WiIsCiAgICAiY29udGV4dG8iOiAicHJpbmNpcGFsIiwKICAgICJtZXRvZG8iOiAiR0VUIiwKICAgICJydXRhIjogIi9hcGkvdjEvcHJvZHVjdG9zIiwKICAgICJlc3RhZG8iOiA1MDIsCiAgICAicmVxdWVzdF9pZCI6ICJ3ZWItMTc5NTcyMjkyNDczN2IyNjgxY2Q3MjJlIiwKICAgICJpZGVtcG90ZW5jeV9rZXkiOiBudWxsLAogICAgImN1ZXJwb19yZWNpYmlkbyI6IHsKICAgICAgImVycm9yIjogewogICAgICAgICJjb2RlIjogIlVQU1RSRUFNX1VOQVZBSUxBQkxFIiwKICAgICAgICAibWVzc2FnZSI6ICJFbCBzZXJ2aWNpbyBpbnZlbnRvcnkgbm8gZXN0YSBkaXNwb25pYmxlIiwKICAgICAgICAicmVxdWVzdF9pZCI6ICJ3ZWItMTc5NTcyMjkyNDczN2IyNjgxY2Q3MjJlIgogICAgICB9CiAgICB9CiAgfQpd"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efe81ef7ae03fd675fe2-e95aaa6aba2c05e27ec3",
+              "file": "fallos.spec.js",
+              "line": 13,
+              "column": 5
+            }
+          ],
+          "suites": [
+            {
+              "title": "",
+              "file": "fallos.spec.js",
+              "line": 30,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "P-U3-10 F05 fallo parcial: con inventory caído Mis pedidos muestra los pedidos y avisa que faltan datos @caido",
+                  "ok": true,
+                  "tags": [
+                    "caido",
+                    "caido"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "escritorio",
+                      "projectName": "escritorio",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "status": "passed",
+                          "duration": 7008,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-11-26T19:55:15.575Z",
+                          "attachments": [
+                            {
+                              "name": "mis-pedidos-inventory-caido",
+                              "contentType": "image/jpeg",
+                              "path": "/salida/RUN01/playwright/caido/artefactos/fallos-Inventory-detenido--dde59-visa-que-faltan-datos-caido-escritorio/attachments/mis-pedidos-inventory-caido-c5207a33bbf71de5265a942ba8947f8b56447409.jpg"
+                            },
+                            {
+                              "name": "checkout-inventory-caido",
+                              "contentType": "image/jpeg",
+                              "path": "/salida/RUN01/playwright/caido/artefactos/fallos-Inventory-detenido--dde59-visa-que-faltan-datos-caido-escritorio/attachments/checkout-inventory-caido-d1039886db4a49eaac1e62dcbbea9303fa46fa21.jpg"
+                            },
+                            {
+                              "name": "red.json",
+                              "contentType": "application/json",
+                              "body": "WwogIHsKICAgICJob3JhIjogIjIwMjYtMTEtMjZUMTk6NTU6MTYuNjMyWiIsCiAgICAiY29udGV4dG8iOiAicHJpbmNpcGFsIiwKICAgICJtZXRvZG8iOiAiUE9TVCIsCiAgICAicnV0YSI6ICIvYXBpL3YxL2dyYXBocWwiLAogICAgImVzdGFkbyI6IDIwMCwKICAgICJyZXF1ZXN0X2lkIjogIndlYi0xNzk1NzIyOTE2MDE4NTA4YTdkYmJjMWEiLAogICAgImlkZW1wb3RlbmN5X2tleSI6IG51bGwsCiAgICAiY3VlcnBvX2VudmlhZG8iOiB7CiAgICAgICJxdWVyeSI6ICJcbnF1ZXJ5IE1pc1BlZGlkb3MoJHBhZ2luYTogSW50ISkge1xuICBtaXNQZWRpZG9zKHBhZ2luYTogJHBhZ2luYSwgcG9yUGFnaW5hOiAxMCkge1xuICAgIHRvdGFsXG4gICAgaXRlbXMge1xuICAgICAgaWQgZXN0YWRvIHRvdGFsIGNyZWFkb0VuXG4gICAgICBib2xldGEgeyBudW1lcm8gfVxuICAgICAgbGluZWFzIHsgbm9tYnJlIGNhbnRpZGFkIHByb2R1Y3RvIHsgZGlzcG9uaWJsZSB9IH1cbiAgICB9XG4gIH1cbn0iLAogICAgICAidmFyaWFibGVzIjogewogICAgICAgICJwYWdpbmEiOiAxCiAgICAgIH0KICAgIH0sCiAgICAiY3VlcnBvX3JlY2liaWRvIjogewogICAgICAiZGF0YSI6IHsKICAgICAgICAibWlzUGVkaWRvcyI6IHsKICAgICAgICAgICJ0b3RhbCI6IDksCiAgICAgICAgICAiaXRlbXMiOiBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAiaWQiOiAiUEVELTAwMDEiLAogICAgICAgICAgICAgICJlc3RhZG8iOiAiUEFHQURPIiwKICAgICAgICAgICAgICAidG90YWwiOiAyMjk3MCwKICAgICAgICAgICAgICAiY3JlYWRvRW4iOiAiMjAyNi0xMS0wMlQxNTowMDowMCswMDowMCIsCiAgICAgICAgICAgICAgImJvbGV0YSI6IHsKICAgICAgICAgICAgICAgICJudW1lcm8iOiAiQi0wMDAwMDEiCiAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAibGluZWFzIjogWwogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAibm9tYnJlIjogIkNob2NvbGF0ZSBEdWJhaSIsCiAgICAgICAgICAgICAgICAgICJjYW50aWRhZCI6IDEsCiAgICAgICAgICAgICAgICAgICJwcm9kdWN0byI6IG51bGwKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICJub21icmUiOiAiQm9tYm9uZXMgcmVsbGVub3MiLAogICAgICAgICAgICAgICAgICAiY2FudGlkYWQiOiAyLAogICAgICAgICAgICAgICAgICAicHJvZHVjdG8iOiBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgXQogICAgICAgICAgICB9LAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImlkIjogIlBFRC0wMDAzIiwKICAgICAgICAgICAgICAiZXN0YWRvIjogIlBBR0FETyIsCiAgICAgICAgICAgICAgInRvdGFsIjogMTc5ODAsCiAgICAgICAgICAgICAgImNyZWFkb0VuIjogIjIwMjYtMTEtMjZUMTk6NTM6NTMrMDA6MDAiLAogICAgICAgICAgICAgICJib2xldGEiOiB7CiAgICAgICAgICAgICAgICAibnVtZXJvIjogIkItMDAwMDAyIgogICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgImxpbmVhcyI6IFsKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgIm5vbWJyZSI6ICJDaG9jb2xhdGUgRHViYWkiLAogICAgICAgICAgICAgICAgICAiY2FudGlkYWQiOiAyLAogICAgICAgICAgICAgICAgICAicHJvZHVjdG8iOiBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgXQogICAgICAgICAgICB9LAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImlkIjogIlBFRC0wMDA0IiwKICAgICAgICAgICAgICAiZXN0YWRvIjogIlBBR0FETyIsCiAgICAgICAgICAgICAgInRvdGFsIjogODk5MCwKICAgICAgICAgICAgICAiY3JlYWRvRW4iOiAiMjAyNi0xMS0yNlQxOTo1NDowNSswMDowMCIsCiAgICAgICAgICAgICAgImJvbGV0YSI6IHsKICAgICAgICAgICAgICAgICJudW1lcm8iOiAiQi0wMDAwMDMiCiAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAibGluZWFzIjogWwogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAibm9tYnJlIjogIkNob2NvbGF0ZSBEdWJhaSIsCiAgICAgICAgICAgICAgICAgICJjYW50aWRhZCI6IDEsCiAgICAgICAgICAgICAgICAgICJwcm9kdWN0byI6IG51bGwKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICBdCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAiaWQiOiAiUEVELTAwMDUiLAogICAgICAgICAgICAgICJlc3RhZG8iOiAiQU5VTEFETyIsCiAgICAgICAgICAgICAgInRvdGFsIjogMTM5ODAsCiAgICAgICAgICAgICAgImNyZWFkb0VuIjogIjIwMjYtMTEtMjZUMTk6NTQ6MTMrMDA6MDAiLAogICAgICAgICAgICAgICJib2xldGEiOiBudWxsLAogICAgICAgICAgICAgICJsaW5lYXMiOiBbCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICJub21icmUiOiAiQm9tYm9uZXMgcmVsbGVub3MiLAogICAgICAgICAgICAgICAgICAiY2FudGlkYWQiOiAyLAogICAgICAgICAgICAgICAgICAicHJvZHVjdG8iOiBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgXQogICAgICAgICAgICB9LAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImlkIjogIlBFRC0wMDA2IiwKICAgICAgICAgICAgICAiZXN0YWRvIjogIlBBR0FETyIsCiAgICAgICAgICAgICAgInRvdGFsIjogNjk5MCwKICAgICAgICAgICAgICAiY3JlYWRvRW4iOiAiMjAyNi0xMS0yNlQxOTo1NDoxNiswMDowMCIsCiAgICAgICAgICAgICAgImJvbGV0YSI6IHsKICAgICAgICAgICAgICAgICJudW1lcm8iOiAiQi0wMDAwMDQiCiAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAibGluZWFzIjogWwogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAibm9tYnJlIjogIkJvbWJvbmVzIHJlbGxlbm9zIiwKICAgICAgICAgICAgICAgICAgImNhbnRpZGFkIjogMSwKICAgICAgICAgICAgICAgICAgInByb2R1Y3RvIjogbnVsbAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgIF0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgewogICAgICAgICAgICAgICJpZCI6ICJQRUQtMDAwNyIsCiAgICAgICAgICAgICAgImVzdGFkbyI6ICJQQUdBRE8iLAogICAgICAgICAgICAgICJ0b3RhbCI6IDE3OTgwLAogICAgICAgICAgICAgICJjcmVhZG9FbiI6ICIyMDI2LTExLTI2VDE5OjU0OjMxKzAwOjAwIiwKICAgICAgICAgICAgICAiYm9sZXRhIjogewogICAgICAgICAgICAgICAgIm51bWVybyI6ICJCLTAwMDAwNSIKICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICJsaW5lYXMiOiBbCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICJub21icmUiOiAiQ2hvY29sYXRlIER1YmFpIiwKICAgICAgICAgICAgICAgICAgImNhbnRpZGFkIjogMiwKICAgICAgICAgICAgICAgICAgInByb2R1Y3RvIjogbnVsbAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgIF0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgewogICAgICAgICAgICAgICJpZCI6ICJQRUQtMDAwOCIsCiAgICAgICAgICAgICAgImVzdGFkbyI6ICJQQUdBRE8iLAogICAgICAgICAgICAgICJ0b3RhbCI6IDg5OTAsCiAgICAgICAgICAgICAgImNyZWFkb0VuIjogIjIwMjYtMTEtMjZUMTk6NTQ6MzcrMDA6MDAiLAogICAgICAgICAgICAgICJib2xldGEiOiB7CiAgICAgICAgICAgICAgICAibnVtZXJvIjogIkItMDAwMDA2IgogICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgImxpbmVhcyI6IFsKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgIm5vbWJyZSI6ICJDaG9jb2xhdGUgRHViYWkiLAogICAgICAgICAgICAgICAgICAiY2FudGlkYWQiOiAxLAogICAgICAgICAgICAgICAgICAicHJvZHVjdG8iOiBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgXQogICAgICAgICAgICB9LAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImlkIjogIlBFRC0wMDA5IiwKICAgICAgICAgICAgICAiZXN0YWRvIjogIkFOVUxBRE8iLAogICAgICAgICAgICAgICJ0b3RhbCI6IDEzOTgwLAogICAgICAgICAgICAgICJjcmVhZG9FbiI6ICIyMDI2LTExLTI2VDE5OjU0OjQyKzAwOjAwIiwKICAgICAgICAgICAgICAiYm9sZXRhIjogbnVsbCwKICAgICAgICAgICAgICAibGluZWFzIjogWwogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAibm9tYnJlIjogIkJvbWJvbmVzIHJlbGxlbm9zIiwKICAgICAgICAgICAgICAgICAgImNhbnRpZGFkIjogMiwKICAgICAgICAgICAgICAgICAgInByb2R1Y3RvIjogbnVsbAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgIF0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgewogICAgICAgICAgICAgICJpZCI6ICJQRUQtMDAxMCIsCiAgICAgICAgICAgICAgImVzdGFkbyI6ICJQQUdBRE8iLAogICAgICAgICAgICAgICJ0b3RhbCI6IDY5OTAsCiAgICAgICAgICAgICAgImNyZWFkb0VuIjogIjIwMjYtMTEtMjZUMTk6NTQ6NDUrMDA6MDAiLAogICAgICAgICAgICAgICJib2xldGEiOiB7CiAgICAgICAgICAgICAgICAibnVtZXJvIjogIkItMDAwMDA3IgogICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgImxpbmVhcyI6IFsKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgIm5vbWJyZSI6ICJCb21ib25lcyByZWxsZW5vcyIsCiAgICAgICAgICAgICAgICAgICJjYW50aWRhZCI6IDEsCiAgICAgICAgICAgICAgICAgICJwcm9kdWN0byI6IG51bGwKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICBdCiAgICAgICAgICAgIH0KICAgICAgICAgIF0KICAgICAgICB9CiAgICAgIH0sCiAgICAgICJlcnJvcnMiOiBbCiAgICAgICAgewogICAgICAgICAgIm1lc3NhZ2UiOiAiaW52ZW50b3J5IG5vIGVzdGEgZGlzcG9uaWJsZSIsCiAgICAgICAgICAibG9jYXRpb25zIjogWwogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImxpbmUiOiA4LAogICAgICAgICAgICAgICJjb2x1bW4iOiAzMgogICAgICAgICAgICB9CiAgICAgICAgICBdLAogICAgICAgICAgInBhdGgiOiBbCiAgICAgICAgICAgICJtaXNQZWRpZG9zIiwKICAgICAgICAgICAgIml0ZW1zIiwKICAgICAgICAgICAgMCwKICAgICAgICAgICAgImxpbmVhcyIsCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgICJwcm9kdWN0byIKICAgICAgICAgIF0sCiAgICAgICAgICAiZXh0ZW5zaW9ucyI6IHsKICAgICAgICAgICAgImNvZGUiOiAiVVBTVFJFQU1fVU5BVkFJTEFCTEUiCiAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibWVzc2FnZSI6ICJpbnZlbnRvcnkgbm8gZXN0YSBkaXNwb25pYmxlIiwKICAgICAgICAgICJsb2NhdGlvbnMiOiBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAibGluZSI6IDgsCiAgICAgICAgICAgICAgImNvbHVtbiI6IDMyCiAgICAgICAgICAgIH0KICAgICAgICAgIF0sCiAgICAgICAgICAicGF0aCI6IFsKICAgICAgICAgICAgIm1pc1BlZGlkb3MiLAogICAgICAgICAgICAiaXRlbXMiLAogICAgICAgICAgICAwLAogICAgICAgICAgICAibGluZWFzIiwKICAgICAgICAgICAgMSwKICAgICAgICAgICAgInByb2R1Y3RvIgogICAgICAgICAgXSwKICAgICAgICAgICJleHRlbnNpb25zIjogewogICAgICAgICAgICAiY29kZSI6ICJVUFNUUkVBTV9VTkFWQUlMQUJMRSIKICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJtZXNzYWdlIjogImludmVudG9yeSBubyBlc3RhIGRpc3BvbmlibGUiLAogICAgICAgICAgImxvY2F0aW9ucyI6IFsKICAgICAgICAgICAgewogICAgICAgICAgICAgICJsaW5lIjogOCwKICAgICAgICAgICAgICAiY29sdW1uIjogMzIKICAgICAgICAgICAgfQogICAgICAgICAgXSwKICAgICAgICAgICJwYXRoIjogWwogICAgICAgICAgICAibWlzUGVkaWRvcyIsCiAgICAgICAgICAgICJpdGVtcyIsCiAgICAgICAgICAgIDEsCiAgICAgICAgICAgICJsaW5lYXMiLAogICAgICAgICAgICAwLAogICAgICAgICAgICAicHJvZHVjdG8iCiAgICAgICAgICBdLAogICAgICAgICAgImV4dGVuc2lvbnMiOiB7CiAgICAgICAgICAgICJjb2RlIjogIlVQU1RSRUFNX1VOQVZBSUxBQkxFIgogICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm1lc3NhZ2UiOiAiaW52ZW50b3J5IG5vIGVzdGEgZGlzcG9uaWJsZSIsCiAgICAgICAgICAibG9jYXRpb25zIjogWwogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImxpbmUiOiA4LAogICAgICAgICAgICAgICJjb2x1bW4iOiAzMgogICAgICAgICAgICB9CiAgICAgICAgICBdLAogICAgICAgICAgInBhdGgiOiBbCiAgICAgICAgICAgICJtaXNQZWRpZG9zIiwKICAgICAgICAgICAgIml0ZW1zIiwKICAgICAgICAgICAgMiwKICAgICAgICAgICAgImxpbmVhcyIsCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgICJwcm9kdWN0byIKICAgICAgICAgIF0sCiAgICAgICAgICAiZXh0ZW5zaW9ucyI6IHsKICAgICAgICAgICAgImNvZGUiOiAiVVBTVFJFQU1fVU5BVkFJTEFCTEUiCiAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibWVzc2FnZSI6ICJpbnZlbnRvcnkgbm8gZXN0YSBkaXNwb25pYmxlIiwKICAgICAgICAgICJsb2NhdGlvbnMiOiBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAibGluZSI6IDgsCiAgICAgICAgICAgICAgImNvbHVtbiI6IDMyCiAgICAgICAgICAgIH0KICAgICAgICAgIF0sCiAgICAgICAgICAicGF0aCI6IFsKICAgICAgICAgICAgIm1pc1BlZGlkb3MiLAogICAgICAgICAgICAiaXRlbXMiLAogICAgICAgICAgICAzLAogICAgICAgICAgICAibGluZWFzIiwKICAgICAgICAgICAgMCwKICAgICAgICAgICAgInByb2R1Y3RvIgogICAgICAgICAgXSwKICAgICAgICAgICJleHRlbnNpb25zIjogewogICAgICAgICAgICAiY29kZSI6ICJVUFNUUkVBTV9VTkFWQUlMQUJMRSIKICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJtZXNzYWdlIjogImludmVudG9yeSBubyBlc3RhIGRpc3BvbmlibGUiLAogICAgICAgICAgImxvY2F0aW9ucyI6IFsKICAgICAgICAgICAgewogICAgICAgICAgICAgICJsaW5lIjogOCwKICAgICAgICAgICAgICAiY29sdW1uIjogMzIKICAgICAgICAgICAgfQogICAgICAgICAgXSwKICAgICAgICAgICJwYXRoIjogWwogICAgICAgICAgICAibWlzUGVkaWRvcyIsCiAgICAgICAgICAgICJpdGVtcyIsCiAgICAgICAgICAgIDQsCiAgICAgICAgICAgICJsaW5lYXMiLAogICAgICAgICAgICAwLAogICAgICAgICAgICAicHJvZHVjdG8iCiAgICAgICAgICBdLAogICAgICAgICAgImV4dGVuc2lvbnMiOiB7CiAgICAgICAgICAgICJjb2RlIjogIlVQU1RSRUFNX1VOQVZBSUxBQkxFIgogICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm1lc3NhZ2UiOiAiaW52ZW50b3J5IG5vIGVzdGEgZGlzcG9uaWJsZSIsCiAgICAgICAgICAibG9jYXRpb25zIjogWwogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImxpbmUiOiA4LAogICAgICAgICAgICAgICJjb2x1bW4iOiAzMgogICAgICAgICAgICB9CiAgICAgICAgICBdLAogICAgICAgICAgInBhdGgiOiBbCiAgICAgICAgICAgICJtaXNQZWRpZG9zIiwKICAgICAgICAgICAgIml0ZW1zIiwKICAgICAgICAgICAgNSwKICAgICAgICAgICAgImxpbmVhcyIsCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgICJwcm9kdWN0byIKICAgICAgICAgIF0sCiAgICAgICAgICAiZXh0ZW5zaW9ucyI6IHsKICAgICAgICAgICAgImNvZGUiOiAiVVBTVFJFQU1fVU5BVkFJTEFCTEUiCiAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibWVzc2FnZSI6ICJpbnZlbnRvcnkgbm8gZXN0YSBkaXNwb25pYmxlIiwKICAgICAgICAgICJsb2NhdGlvbnMiOiBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAibGluZSI6IDgsCiAgICAgICAgICAgICAgImNvbHVtbiI6IDMyCiAgICAgICAgICAgIH0KICAgICAgICAgIF0sCiAgICAgICAgICAicGF0aCI6IFsKICAgICAgICAgICAgIm1pc1BlZGlkb3MiLAogICAgICAgICAgICAiaXRlbXMiLAogICAgICAgICAgICA2LAogICAgICAgICAgICAibGluZWFzIiwKICAgICAgICAgICAgMCwKICAgICAgICAgICAgInByb2R1Y3RvIgogICAgICAgICAgXSwKICAgICAgICAgICJleHRlbnNpb25zIjogewogICAgICAgICAgICAiY29kZSI6ICJVUFNUUkVBTV9VTkFWQUlMQUJMRSIKICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJtZXNzYWdlIjogImludmVudG9yeSBubyBlc3RhIGRpc3BvbmlibGUiLAogICAgICAgICAgImxvY2F0aW9ucyI6IFsKICAgICAgICAgICAgewogICAgICAgICAgICAgICJsaW5lIjogOCwKICAgICAgICAgICAgICAiY29sdW1uIjogMzIKICAgICAgICAgICAgfQogICAgICAgICAgXSwKICAgICAgICAgICJwYXRoIjogWwogICAgICAgICAgICAibWlzUGVkaWRvcyIsCiAgICAgICAgICAgICJpdGVtcyIsCiAgICAgICAgICAgIDcsCiAgICAgICAgICAgICJsaW5lYXMiLAogICAgICAgICAgICAwLAogICAgICAgICAgICAicHJvZHVjdG8iCiAgICAgICAgICBdLAogICAgICAgICAgImV4dGVuc2lvbnMiOiB7CiAgICAgICAgICAgICJjb2RlIjogIlVQU1RSRUFNX1VOQVZBSUxBQkxFIgogICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm1lc3NhZ2UiOiAiaW52ZW50b3J5IG5vIGVzdGEgZGlzcG9uaWJsZSIsCiAgICAgICAgICAibG9jYXRpb25zIjogWwogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImxpbmUiOiA4LAogICAgICAgICAgICAgICJjb2x1bW4iOiAzMgogICAgICAgICAgICB9CiAgICAgICAgICBdLAogICAgICAgICAgInBhdGgiOiBbCiAgICAgICAgICAgICJtaXNQZWRpZG9zIiwKICAgICAgICAgICAgIml0ZW1zIiwKICAgICAgICAgICAgOCwKICAgICAgICAgICAgImxpbmVhcyIsCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgICJwcm9kdWN0byIKICAgICAgICAgIF0sCiAgICAgICAgICAiZXh0ZW5zaW9ucyI6IHsKICAgICAgICAgICAgImNvZGUiOiAiVVBTVFJFQU1fVU5BVkFJTEFCTEUiCiAgICAgICAgICB9CiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfSwKICB7CiAgICAiaG9yYSI6ICIyMDI2LTExLTI2VDE5OjU1OjE3LjE3NVoiLAogICAgImNvbnRleHRvIjogInByaW5jaXBhbCIsCiAgICAibWV0b2RvIjogIkdFVCIsCiAgICAicnV0YSI6ICIvYXBpL3YxL3Byb2R1Y3RvcyIsCiAgICAiZXN0YWRvIjogIlNJTl9SRVNQVUVTVEEiLAogICAgImVycm9yIjogIm5ldDo6RVJSX0FCT1JURUQiLAogICAgInJlcXVlc3RfaWRfZW52aWFkbyI6ICJ3ZWItMTc5NTcyMjkxNTk3Njk4MmU2NTc4NDY5IiwKICAgICJpZGVtcG90ZW5jeV9rZXkiOiBudWxsCiAgfSwKICB7CiAgICAiaG9yYSI6ICIyMDI2LTExLTI2VDE5OjU1OjIxLjIxMloiLAogICAgImNvbnRleHRvIjogInByaW5jaXBhbCIsCiAgICAibWV0b2RvIjogIkdFVCIsCiAgICAicnV0YSI6ICIvYXBpL3YxL3Byb2R1Y3RvcyIsCiAgICAiZXN0YWRvIjogNTAyLAogICAgInJlcXVlc3RfaWQiOiAid2ViLTE3OTU3MjI5MTcxODQyYzExYWQ4OTE5NiIsCiAgICAiaWRlbXBvdGVuY3lfa2V5IjogbnVsbCwKICAgICJjdWVycG9fcmVjaWJpZG8iOiB7CiAgICAgICJlcnJvciI6IHsKICAgICAgICAiY29kZSI6ICJVUFNUUkVBTV9VTkFWQUlMQUJMRSIsCiAgICAgICAgIm1lc3NhZ2UiOiAiRWwgc2VydmljaW8gaW52ZW50b3J5IG5vIGVzdGEgZGlzcG9uaWJsZSIsCiAgICAgICAgInJlcXVlc3RfaWQiOiAid2ViLTE3OTU3MjI5MTcxODQyYzExYWQ4OTE5NiIKICAgICAgfQogICAgfQogIH0KXQ=="
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "efe81ef7ae03fd675fe2-2c1a73d4442336b4dfd5",
+                  "file": "fallos.spec.js",
+                  "line": 33,
+                  "column": 9
+                },
+                {
+                  "title": "P-U3-10 F05 fallo parcial: con inventory caído Mis pedidos muestra los pedidos y avisa que faltan datos @caido",
+                  "ok": true,
+                  "tags": [
+                    "caido",
+                    "caido"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "movil",
+                      "projectName": "movil",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "status": "passed",
+                          "duration": 8092,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-11-26T19:55:29.462Z",
+                          "attachments": [
+                            {
+                              "name": "mis-pedidos-inventory-caido",
+                              "contentType": "image/jpeg",
+                              "path": "/salida/RUN01/playwright/caido/artefactos/fallos-Inventory-detenido--dde59-visa-que-faltan-datos-caido-movil/attachments/mis-pedidos-inventory-caido-f681b5d06a74a8787521eb51066acffdb8259fa3.jpg"
+                            },
+                            {
+                              "name": "checkout-inventory-caido",
+                              "contentType": "image/jpeg",
+                              "path": "/salida/RUN01/playwright/caido/artefactos/fallos-Inventory-detenido--dde59-visa-que-faltan-datos-caido-movil/attachments/checkout-inventory-caido-0266615a22748c5313dc366d800795e470f503de.jpg"
+                            },
+                            {
+                              "name": "red.json",
+                              "contentType": "application/json",
+                              "body": "WwogIHsKICAgICJob3JhIjogIjIwMjYtMTEtMjZUMTk6NTU6MzEuNDI5WiIsCiAgICAiY29udGV4dG8iOiAicHJpbmNpcGFsIiwKICAgICJtZXRvZG8iOiAiUE9TVCIsCiAgICAicnV0YSI6ICIvYXBpL3YxL2dyYXBocWwiLAogICAgImVzdGFkbyI6IDIwMCwKICAgICJyZXF1ZXN0X2lkIjogIndlYi0xNzk1NzIyOTI5Nzg1ZjA1NTcxNGZhZTgiLAogICAgImlkZW1wb3RlbmN5X2tleSI6IG51bGwsCiAgICAiY3VlcnBvX2VudmlhZG8iOiB7CiAgICAgICJxdWVyeSI6ICJcbnF1ZXJ5IE1pc1BlZGlkb3MoJHBhZ2luYTogSW50ISkge1xuICBtaXNQZWRpZG9zKHBhZ2luYTogJHBhZ2luYSwgcG9yUGFnaW5hOiAxMCkge1xuICAgIHRvdGFsXG4gICAgaXRlbXMge1xuICAgICAgaWQgZXN0YWRvIHRvdGFsIGNyZWFkb0VuXG4gICAgICBib2xldGEgeyBudW1lcm8gfVxuICAgICAgbGluZWFzIHsgbm9tYnJlIGNhbnRpZGFkIHByb2R1Y3RvIHsgZGlzcG9uaWJsZSB9IH1cbiAgICB9XG4gIH1cbn0iLAogICAgICAidmFyaWFibGVzIjogewogICAgICAgICJwYWdpbmEiOiAxCiAgICAgIH0KICAgIH0sCiAgICAiY3VlcnBvX3JlY2liaWRvIjogewogICAgICAiZGF0YSI6IHsKICAgICAgICAibWlzUGVkaWRvcyI6IHsKICAgICAgICAgICJ0b3RhbCI6IDksCiAgICAgICAgICAiaXRlbXMiOiBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAiaWQiOiAiUEVELTAwMDEiLAogICAgICAgICAgICAgICJlc3RhZG8iOiAiUEFHQURPIiwKICAgICAgICAgICAgICAidG90YWwiOiAyMjk3MCwKICAgICAgICAgICAgICAiY3JlYWRvRW4iOiAiMjAyNi0xMS0wMlQxNTowMDowMCswMDowMCIsCiAgICAgICAgICAgICAgImJvbGV0YSI6IHsKICAgICAgICAgICAgICAgICJudW1lcm8iOiAiQi0wMDAwMDEiCiAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAibGluZWFzIjogWwogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAibm9tYnJlIjogIkNob2NvbGF0ZSBEdWJhaSIsCiAgICAgICAgICAgICAgICAgICJjYW50aWRhZCI6IDEsCiAgICAgICAgICAgICAgICAgICJwcm9kdWN0byI6IG51bGwKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICJub21icmUiOiAiQm9tYm9uZXMgcmVsbGVub3MiLAogICAgICAgICAgICAgICAgICAiY2FudGlkYWQiOiAyLAogICAgICAgICAgICAgICAgICAicHJvZHVjdG8iOiBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgXQogICAgICAgICAgICB9LAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImlkIjogIlBFRC0wMDAzIiwKICAgICAgICAgICAgICAiZXN0YWRvIjogIlBBR0FETyIsCiAgICAgICAgICAgICAgInRvdGFsIjogMTc5ODAsCiAgICAgICAgICAgICAgImNyZWFkb0VuIjogIjIwMjYtMTEtMjZUMTk6NTM6NTMrMDA6MDAiLAogICAgICAgICAgICAgICJib2xldGEiOiB7CiAgICAgICAgICAgICAgICAibnVtZXJvIjogIkItMDAwMDAyIgogICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgImxpbmVhcyI6IFsKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgIm5vbWJyZSI6ICJDaG9jb2xhdGUgRHViYWkiLAogICAgICAgICAgICAgICAgICAiY2FudGlkYWQiOiAyLAogICAgICAgICAgICAgICAgICAicHJvZHVjdG8iOiBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgXQogICAgICAgICAgICB9LAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImlkIjogIlBFRC0wMDA0IiwKICAgICAgICAgICAgICAiZXN0YWRvIjogIlBBR0FETyIsCiAgICAgICAgICAgICAgInRvdGFsIjogODk5MCwKICAgICAgICAgICAgICAiY3JlYWRvRW4iOiAiMjAyNi0xMS0yNlQxOTo1NDowNSswMDowMCIsCiAgICAgICAgICAgICAgImJvbGV0YSI6IHsKICAgICAgICAgICAgICAgICJudW1lcm8iOiAiQi0wMDAwMDMiCiAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAibGluZWFzIjogWwogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAibm9tYnJlIjogIkNob2NvbGF0ZSBEdWJhaSIsCiAgICAgICAgICAgICAgICAgICJjYW50aWRhZCI6IDEsCiAgICAgICAgICAgICAgICAgICJwcm9kdWN0byI6IG51bGwKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICBdCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAiaWQiOiAiUEVELTAwMDUiLAogICAgICAgICAgICAgICJlc3RhZG8iOiAiQU5VTEFETyIsCiAgICAgICAgICAgICAgInRvdGFsIjogMTM5ODAsCiAgICAgICAgICAgICAgImNyZWFkb0VuIjogIjIwMjYtMTEtMjZUMTk6NTQ6MTMrMDA6MDAiLAogICAgICAgICAgICAgICJib2xldGEiOiBudWxsLAogICAgICAgICAgICAgICJsaW5lYXMiOiBbCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICJub21icmUiOiAiQm9tYm9uZXMgcmVsbGVub3MiLAogICAgICAgICAgICAgICAgICAiY2FudGlkYWQiOiAyLAogICAgICAgICAgICAgICAgICAicHJvZHVjdG8iOiBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgXQogICAgICAgICAgICB9LAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImlkIjogIlBFRC0wMDA2IiwKICAgICAgICAgICAgICAiZXN0YWRvIjogIlBBR0FETyIsCiAgICAgICAgICAgICAgInRvdGFsIjogNjk5MCwKICAgICAgICAgICAgICAiY3JlYWRvRW4iOiAiMjAyNi0xMS0yNlQxOTo1NDoxNiswMDowMCIsCiAgICAgICAgICAgICAgImJvbGV0YSI6IHsKICAgICAgICAgICAgICAgICJudW1lcm8iOiAiQi0wMDAwMDQiCiAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAibGluZWFzIjogWwogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAibm9tYnJlIjogIkJvbWJvbmVzIHJlbGxlbm9zIiwKICAgICAgICAgICAgICAgICAgImNhbnRpZGFkIjogMSwKICAgICAgICAgICAgICAgICAgInByb2R1Y3RvIjogbnVsbAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgIF0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgewogICAgICAgICAgICAgICJpZCI6ICJQRUQtMDAwNyIsCiAgICAgICAgICAgICAgImVzdGFkbyI6ICJQQUdBRE8iLAogICAgICAgICAgICAgICJ0b3RhbCI6IDE3OTgwLAogICAgICAgICAgICAgICJjcmVhZG9FbiI6ICIyMDI2LTExLTI2VDE5OjU0OjMxKzAwOjAwIiwKICAgICAgICAgICAgICAiYm9sZXRhIjogewogICAgICAgICAgICAgICAgIm51bWVybyI6ICJCLTAwMDAwNSIKICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICJsaW5lYXMiOiBbCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICJub21icmUiOiAiQ2hvY29sYXRlIER1YmFpIiwKICAgICAgICAgICAgICAgICAgImNhbnRpZGFkIjogMiwKICAgICAgICAgICAgICAgICAgInByb2R1Y3RvIjogbnVsbAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgIF0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgewogICAgICAgICAgICAgICJpZCI6ICJQRUQtMDAwOCIsCiAgICAgICAgICAgICAgImVzdGFkbyI6ICJQQUdBRE8iLAogICAgICAgICAgICAgICJ0b3RhbCI6IDg5OTAsCiAgICAgICAgICAgICAgImNyZWFkb0VuIjogIjIwMjYtMTEtMjZUMTk6NTQ6MzcrMDA6MDAiLAogICAgICAgICAgICAgICJib2xldGEiOiB7CiAgICAgICAgICAgICAgICAibnVtZXJvIjogIkItMDAwMDA2IgogICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgImxpbmVhcyI6IFsKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgIm5vbWJyZSI6ICJDaG9jb2xhdGUgRHViYWkiLAogICAgICAgICAgICAgICAgICAiY2FudGlkYWQiOiAxLAogICAgICAgICAgICAgICAgICAicHJvZHVjdG8iOiBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgXQogICAgICAgICAgICB9LAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImlkIjogIlBFRC0wMDA5IiwKICAgICAgICAgICAgICAiZXN0YWRvIjogIkFOVUxBRE8iLAogICAgICAgICAgICAgICJ0b3RhbCI6IDEzOTgwLAogICAgICAgICAgICAgICJjcmVhZG9FbiI6ICIyMDI2LTExLTI2VDE5OjU0OjQyKzAwOjAwIiwKICAgICAgICAgICAgICAiYm9sZXRhIjogbnVsbCwKICAgICAgICAgICAgICAibGluZWFzIjogWwogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAibm9tYnJlIjogIkJvbWJvbmVzIHJlbGxlbm9zIiwKICAgICAgICAgICAgICAgICAgImNhbnRpZGFkIjogMiwKICAgICAgICAgICAgICAgICAgInByb2R1Y3RvIjogbnVsbAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgIF0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgewogICAgICAgICAgICAgICJpZCI6ICJQRUQtMDAxMCIsCiAgICAgICAgICAgICAgImVzdGFkbyI6ICJQQUdBRE8iLAogICAgICAgICAgICAgICJ0b3RhbCI6IDY5OTAsCiAgICAgICAgICAgICAgImNyZWFkb0VuIjogIjIwMjYtMTEtMjZUMTk6NTQ6NDUrMDA6MDAiLAogICAgICAgICAgICAgICJib2xldGEiOiB7CiAgICAgICAgICAgICAgICAibnVtZXJvIjogIkItMDAwMDA3IgogICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgImxpbmVhcyI6IFsKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgIm5vbWJyZSI6ICJCb21ib25lcyByZWxsZW5vcyIsCiAgICAgICAgICAgICAgICAgICJjYW50aWRhZCI6IDEsCiAgICAgICAgICAgICAgICAgICJwcm9kdWN0byI6IG51bGwKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICBdCiAgICAgICAgICAgIH0KICAgICAgICAgIF0KICAgICAgICB9CiAgICAgIH0sCiAgICAgICJlcnJvcnMiOiBbCiAgICAgICAgewogICAgICAgICAgIm1lc3NhZ2UiOiAiaW52ZW50b3J5IG5vIGVzdGEgZGlzcG9uaWJsZSIsCiAgICAgICAgICAibG9jYXRpb25zIjogWwogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImxpbmUiOiA4LAogICAgICAgICAgICAgICJjb2x1bW4iOiAzMgogICAgICAgICAgICB9CiAgICAgICAgICBdLAogICAgICAgICAgInBhdGgiOiBbCiAgICAgICAgICAgICJtaXNQZWRpZG9zIiwKICAgICAgICAgICAgIml0ZW1zIiwKICAgICAgICAgICAgMCwKICAgICAgICAgICAgImxpbmVhcyIsCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgICJwcm9kdWN0byIKICAgICAgICAgIF0sCiAgICAgICAgICAiZXh0ZW5zaW9ucyI6IHsKICAgICAgICAgICAgImNvZGUiOiAiVVBTVFJFQU1fVU5BVkFJTEFCTEUiCiAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibWVzc2FnZSI6ICJpbnZlbnRvcnkgbm8gZXN0YSBkaXNwb25pYmxlIiwKICAgICAgICAgICJsb2NhdGlvbnMiOiBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAibGluZSI6IDgsCiAgICAgICAgICAgICAgImNvbHVtbiI6IDMyCiAgICAgICAgICAgIH0KICAgICAgICAgIF0sCiAgICAgICAgICAicGF0aCI6IFsKICAgICAgICAgICAgIm1pc1BlZGlkb3MiLAogICAgICAgICAgICAiaXRlbXMiLAogICAgICAgICAgICAwLAogICAgICAgICAgICAibGluZWFzIiwKICAgICAgICAgICAgMSwKICAgICAgICAgICAgInByb2R1Y3RvIgogICAgICAgICAgXSwKICAgICAgICAgICJleHRlbnNpb25zIjogewogICAgICAgICAgICAiY29kZSI6ICJVUFNUUkVBTV9VTkFWQUlMQUJMRSIKICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJtZXNzYWdlIjogImludmVudG9yeSBubyBlc3RhIGRpc3BvbmlibGUiLAogICAgICAgICAgImxvY2F0aW9ucyI6IFsKICAgICAgICAgICAgewogICAgICAgICAgICAgICJsaW5lIjogOCwKICAgICAgICAgICAgICAiY29sdW1uIjogMzIKICAgICAgICAgICAgfQogICAgICAgICAgXSwKICAgICAgICAgICJwYXRoIjogWwogICAgICAgICAgICAibWlzUGVkaWRvcyIsCiAgICAgICAgICAgICJpdGVtcyIsCiAgICAgICAgICAgIDEsCiAgICAgICAgICAgICJsaW5lYXMiLAogICAgICAgICAgICAwLAogICAgICAgICAgICAicHJvZHVjdG8iCiAgICAgICAgICBdLAogICAgICAgICAgImV4dGVuc2lvbnMiOiB7CiAgICAgICAgICAgICJjb2RlIjogIlVQU1RSRUFNX1VOQVZBSUxBQkxFIgogICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm1lc3NhZ2UiOiAiaW52ZW50b3J5IG5vIGVzdGEgZGlzcG9uaWJsZSIsCiAgICAgICAgICAibG9jYXRpb25zIjogWwogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImxpbmUiOiA4LAogICAgICAgICAgICAgICJjb2x1bW4iOiAzMgogICAgICAgICAgICB9CiAgICAgICAgICBdLAogICAgICAgICAgInBhdGgiOiBbCiAgICAgICAgICAgICJtaXNQZWRpZG9zIiwKICAgICAgICAgICAgIml0ZW1zIiwKICAgICAgICAgICAgMiwKICAgICAgICAgICAgImxpbmVhcyIsCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgICJwcm9kdWN0byIKICAgICAgICAgIF0sCiAgICAgICAgICAiZXh0ZW5zaW9ucyI6IHsKICAgICAgICAgICAgImNvZGUiOiAiVVBTVFJFQU1fVU5BVkFJTEFCTEUiCiAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibWVzc2FnZSI6ICJpbnZlbnRvcnkgbm8gZXN0YSBkaXNwb25pYmxlIiwKICAgICAgICAgICJsb2NhdGlvbnMiOiBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAibGluZSI6IDgsCiAgICAgICAgICAgICAgImNvbHVtbiI6IDMyCiAgICAgICAgICAgIH0KICAgICAgICAgIF0sCiAgICAgICAgICAicGF0aCI6IFsKICAgICAgICAgICAgIm1pc1BlZGlkb3MiLAogICAgICAgICAgICAiaXRlbXMiLAogICAgICAgICAgICAzLAogICAgICAgICAgICAibGluZWFzIiwKICAgICAgICAgICAgMCwKICAgICAgICAgICAgInByb2R1Y3RvIgogICAgICAgICAgXSwKICAgICAgICAgICJleHRlbnNpb25zIjogewogICAgICAgICAgICAiY29kZSI6ICJVUFNUUkVBTV9VTkFWQUlMQUJMRSIKICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJtZXNzYWdlIjogImludmVudG9yeSBubyBlc3RhIGRpc3BvbmlibGUiLAogICAgICAgICAgImxvY2F0aW9ucyI6IFsKICAgICAgICAgICAgewogICAgICAgICAgICAgICJsaW5lIjogOCwKICAgICAgICAgICAgICAiY29sdW1uIjogMzIKICAgICAgICAgICAgfQogICAgICAgICAgXSwKICAgICAgICAgICJwYXRoIjogWwogICAgICAgICAgICAibWlzUGVkaWRvcyIsCiAgICAgICAgICAgICJpdGVtcyIsCiAgICAgICAgICAgIDQsCiAgICAgICAgICAgICJsaW5lYXMiLAogICAgICAgICAgICAwLAogICAgICAgICAgICAicHJvZHVjdG8iCiAgICAgICAgICBdLAogICAgICAgICAgImV4dGVuc2lvbnMiOiB7CiAgICAgICAgICAgICJjb2RlIjogIlVQU1RSRUFNX1VOQVZBSUxBQkxFIgogICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm1lc3NhZ2UiOiAiaW52ZW50b3J5IG5vIGVzdGEgZGlzcG9uaWJsZSIsCiAgICAgICAgICAibG9jYXRpb25zIjogWwogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImxpbmUiOiA4LAogICAgICAgICAgICAgICJjb2x1bW4iOiAzMgogICAgICAgICAgICB9CiAgICAgICAgICBdLAogICAgICAgICAgInBhdGgiOiBbCiAgICAgICAgICAgICJtaXNQZWRpZG9zIiwKICAgICAgICAgICAgIml0ZW1zIiwKICAgICAgICAgICAgNSwKICAgICAgICAgICAgImxpbmVhcyIsCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgICJwcm9kdWN0byIKICAgICAgICAgIF0sCiAgICAgICAgICAiZXh0ZW5zaW9ucyI6IHsKICAgICAgICAgICAgImNvZGUiOiAiVVBTVFJFQU1fVU5BVkFJTEFCTEUiCiAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibWVzc2FnZSI6ICJpbnZlbnRvcnkgbm8gZXN0YSBkaXNwb25pYmxlIiwKICAgICAgICAgICJsb2NhdGlvbnMiOiBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAibGluZSI6IDgsCiAgICAgICAgICAgICAgImNvbHVtbiI6IDMyCiAgICAgICAgICAgIH0KICAgICAgICAgIF0sCiAgICAgICAgICAicGF0aCI6IFsKICAgICAgICAgICAgIm1pc1BlZGlkb3MiLAogICAgICAgICAgICAiaXRlbXMiLAogICAgICAgICAgICA2LAogICAgICAgICAgICAibGluZWFzIiwKICAgICAgICAgICAgMCwKICAgICAgICAgICAgInByb2R1Y3RvIgogICAgICAgICAgXSwKICAgICAgICAgICJleHRlbnNpb25zIjogewogICAgICAgICAgICAiY29kZSI6ICJVUFNUUkVBTV9VTkFWQUlMQUJMRSIKICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJtZXNzYWdlIjogImludmVudG9yeSBubyBlc3RhIGRpc3BvbmlibGUiLAogICAgICAgICAgImxvY2F0aW9ucyI6IFsKICAgICAgICAgICAgewogICAgICAgICAgICAgICJsaW5lIjogOCwKICAgICAgICAgICAgICAiY29sdW1uIjogMzIKICAgICAgICAgICAgfQogICAgICAgICAgXSwKICAgICAgICAgICJwYXRoIjogWwogICAgICAgICAgICAibWlzUGVkaWRvcyIsCiAgICAgICAgICAgICJpdGVtcyIsCiAgICAgICAgICAgIDcsCiAgICAgICAgICAgICJsaW5lYXMiLAogICAgICAgICAgICAwLAogICAgICAgICAgICAicHJvZHVjdG8iCiAgICAgICAgICBdLAogICAgICAgICAgImV4dGVuc2lvbnMiOiB7CiAgICAgICAgICAgICJjb2RlIjogIlVQU1RSRUFNX1VOQVZBSUxBQkxFIgogICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm1lc3NhZ2UiOiAiaW52ZW50b3J5IG5vIGVzdGEgZGlzcG9uaWJsZSIsCiAgICAgICAgICAibG9jYXRpb25zIjogWwogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImxpbmUiOiA4LAogICAgICAgICAgICAgICJjb2x1bW4iOiAzMgogICAgICAgICAgICB9CiAgICAgICAgICBdLAogICAgICAgICAgInBhdGgiOiBbCiAgICAgICAgICAgICJtaXNQZWRpZG9zIiwKICAgICAgICAgICAgIml0ZW1zIiwKICAgICAgICAgICAgOCwKICAgICAgICAgICAgImxpbmVhcyIsCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgICJwcm9kdWN0byIKICAgICAgICAgIF0sCiAgICAgICAgICAiZXh0ZW5zaW9ucyI6IHsKICAgICAgICAgICAgImNvZGUiOiAiVVBTVFJFQU1fVU5BVkFJTEFCTEUiCiAgICAgICAgICB9CiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfSwKICB7CiAgICAiaG9yYSI6ICIyMDI2LTExLTI2VDE5OjU1OjMyLjA4OFoiLAogICAgImNvbnRleHRvIjogInByaW5jaXBhbCIsCiAgICAibWV0b2RvIjogIkdFVCIsCiAgICAicnV0YSI6ICIvYXBpL3YxL3Byb2R1Y3RvcyIsCiAgICAiZXN0YWRvIjogIlNJTl9SRVNQVUVTVEEiLAogICAgImVycm9yIjogIm5ldDo6RVJSX0FCT1JURUQiLAogICAgInJlcXVlc3RfaWRfZW52aWFkbyI6ICJ3ZWItMTc5NTcyMjkyOTc1MTAxM2IxYmNmYmU5IiwKICAgICJpZGVtcG90ZW5jeV9rZXkiOiBudWxsCiAgfSwKICB7CiAgICAiaG9yYSI6ICIyMDI2LTExLTI2VDE5OjU1OjM2LjEyMFoiLAogICAgImNvbnRleHRvIjogInByaW5jaXBhbCIsCiAgICAibWV0b2RvIjogIkdFVCIsCiAgICAicnV0YSI6ICIvYXBpL3YxL3Byb2R1Y3RvcyIsCiAgICAiZXN0YWRvIjogNTAyLAogICAgInJlcXVlc3RfaWQiOiAid2ViLTE3OTU3MjI5MzIwOTg0YjhiOWI2MjhlMyIsCiAgICAiaWRlbXBvdGVuY3lfa2V5IjogbnVsbCwKICAgICJjdWVycG9fcmVjaWJpZG8iOiB7CiAgICAgICJlcnJvciI6IHsKICAgICAgICAiY29kZSI6ICJVUFNUUkVBTV9VTkFWQUlMQUJMRSIsCiAgICAgICAgIm1lc3NhZ2UiOiAiRWwgc2VydmljaW8gaW52ZW50b3J5IG5vIGVzdGEgZGlzcG9uaWJsZSIsCiAgICAgICAgInJlcXVlc3RfaWQiOiAid2ViLTE3OTU3MjI5MzIwOTg0YjhiOWI2MjhlMyIKICAgICAgfQogICAgfQogIH0KXQ=="
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "efe81ef7ae03fd675fe2-4da1b8dfeb696c386354",
+                  "file": "fallos.spec.js",
+                  "line": 33,
+                  "column": 9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-26T19:55:03.593Z",
+    "duration": 34272.971999999994,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

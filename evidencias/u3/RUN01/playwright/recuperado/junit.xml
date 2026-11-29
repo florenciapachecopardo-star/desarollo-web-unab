@@ -1,0 +1,24 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="10.585040999999999">
+<testsuite name="fallos.spec.js" timestamp="2026-11-26T19:56:06.778Z" hostname="escritorio" tests="1" failures="0" skipped="0" time="2.419" errors="0">
+<testcase name="Inventory de vuelta @recuperado › P-U3-11 F01/F05 recuperación: al volver inventory, catálogo y Mis pedidos vuelven a estar completos @recuperado" classname="fallos.spec.js" time="2.419">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/fallos-Inventory-de-vuelta-038d4--estar-completos-recuperado-escritorio/attachments/catalogo-recuperado-f31d809f8f596b7240bf23be01b2792e8c01d537.jpg]]
+
+[[ATTACHMENT|artefactos/fallos-Inventory-de-vuelta-038d4--estar-completos-recuperado-escritorio/attachments/mis-pedidos-recuperado-a83a4a089cafd348d623bf58bfd2971eb704d700.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="fallos.spec.js" timestamp="2026-11-26T19:56:06.778Z" hostname="movil" tests="1" failures="0" skipped="0" time="3.814" errors="0">
+<testcase name="Inventory de vuelta @recuperado › P-U3-11 F01/F05 recuperación: al volver inventory, catálogo y Mis pedidos vuelven a estar completos @recuperado" classname="fallos.spec.js" time="3.814">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/fallos-Inventory-de-vuelta-038d4--estar-completos-recuperado-movil/attachments/catalogo-recuperado-ba597f8ce080fe4db3d231d4831a2194b42bc465.jpg]]
+
+[[ATTACHMENT|artefactos/fallos-Inventory-de-vuelta-038d4--estar-completos-recuperado-movil/attachments/mis-pedidos-recuperado-b9a8e3ea5b73b60617c6b563ff3edbc44e376670.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
