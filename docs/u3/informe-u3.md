@@ -153,7 +153,7 @@ Los porcentajes describen estas ejecuciones en este entorno. No son una probabil
 
 **Por flujo** (todas verificadas en RUN03 y RUN04 de la versión `8d34c5b`, en escritorio y móvil emulado, en un computador local):
 
-- **F01 catálogo:** el catálogo muestra exactamente lo que responde inventory, no deja agregar un producto agotado, avisa con el código de la solicitud cuando inventory está caído o lento (sin mostrar un catálogo guardado) y se recupera solo. No se probó con más de 5 productos.
+- **F01 catálogo:** el catálogo muestra exactamente lo que responde inventory, no deja agregar un producto agotado, avisa con el código de la solicitud cuando inventory está caído o lento (sin mostrar un catálogo guardado) y, cuando inventory vuelve y se reinician los servicios que lo llaman, la pantalla se recupera sin que la persona haga nada. No se probó que el backend se reconecte solo, ni con más de 5 productos.
 - **F02 registro:** el RUN inválido se rechaza sin llamar al servidor, la cuenta no entra hasta verificar y el perfil muestra el RUN enmascarado. La verificación es **simulada**: no se probó que el correo exista (R11).
 - **F03 sesión:** sin sesión o con la sesión vencida se vuelve al login y, al entrar, a la página donde se estaba. La expiración se probó con sesiones de 20 s, no con los 15 min reales.
 - **F04 compra y pago:** el total lo calcula el servidor, el pedido queda PAGADO una sola vez con su boleta (neto + IVA = total), también cuando se pierde la respuesta y se reintenta, y los rechazos por cantidad (422) y stock (409) no crean pedido. El pago es **simulado**: no se probó Webpay ni ningún proveedor real.
@@ -174,6 +174,7 @@ Los porcentajes describen estas ejecuciones en este entorno. No son una probabil
 7. Las ejecutoras conocen el sistema. RUN03 y RUN04 las corrió quien no programó los flujos, pero en el mismo computador y una después de la otra.
 8. RUN02 bloqueada (no hay pruebas no ejecutadas en la versión final).
 9. No se midió rendimiento.
+10. No se hizo la revisión manual de la interfaz responsiva que pide la pauta: lo responsivo solo se comprobó con las pruebas automáticas en dos viewports (escritorio y móvil emulado).
 
 **Acciones pendientes:**
 
@@ -183,6 +184,8 @@ Los porcentajes describen estas ejecuciones en este entorno. No son una probabil
 | Panel interno para F07, F08 y F09 | Administración, despacho y reporte sin validar desde la pantalla | Pruebas desde el navegador de esos flujos |
 | Proveedor de pagos y mensajería reales (R11) | Integración con terceros no comprobada | Pruebas contra los entornos de prueba de esos proveedores |
 | Probar en teléfonos físicos y otros navegadores | Diferencias de Safari, Firefox y pantallas reales | RUN con esos dispositivos |
+| Protocolo manual de interfaz responsiva | Problemas visuales que las pruebas automáticas no revisan (textos cortados, botones tapados, scroll horizontal) | Una revisión manual por pantalla, con capturas, en escritorio y móvil |
+| Que los servicios se reconecten solos cuando vuelve inventory | Tener que reiniciar servicios a mano después de una caída | Una RUN que levante inventory sin reiniciar los demás |
 
 ## Anexos
 
