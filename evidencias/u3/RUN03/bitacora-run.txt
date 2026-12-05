@@ -1,0 +1,11 @@
+2026-11-29 15:40:33 -0300 (hora del computador)  Contexto de la ejecución RUN03
+2026-11-29 15:40:35 -0300 (hora del computador)  Levantar el sistema y restaurar los datos
+2026-11-29 16:03:44 -0300 (hora del computador)  Fase normal
+2026-11-29 16:04:31 -0300 (hora del computador)  Fase caido
+2026-11-29 16:05:10 -0300 (hora del computador)  Fase recuperado
+2026-11-29 16:05:34 -0300 (hora del computador)  Fase demora
+2026-11-29 16:06:14 -0300 (hora del computador)  Fase expira
+2026-11-29 16:07:27 -0300 (hora del computador)  pytest (controles de API)
+2026-11-29 16:08:40 -0300 (hora del computador)  Logs por X-Request-ID y persistencia
+2026-11-29 16:09:20 -0300 (hora del computador)  Revisión de credenciales en la evidencia
+2026-11-29 16:09:22 -0300 (hora del computador)  Listo

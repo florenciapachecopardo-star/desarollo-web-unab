@@ -1,0 +1,594 @@
+### check pedido PED-0001
+ Container chocomania-mongo-1 Running 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-check-run-d46e8e797d39 Creating 
+ Container chocomania-check-run-d46e8e797d39 Created 
+{
+  "encontrado": true,
+  "tipo": "pedido",
+  "documento": {
+    "_id": "PED-0001",
+    "cliente_id": "USR-0001",
+    "cajero_id": "USR-0005",
+    "estado": "PAGADO",
+    "lineas": [
+      {
+        "producto_id": "650000000000000000000001",
+        "nombre": "Chocolate Dubai",
+        "precio_unitario": 8990,
+        "cantidad": 1,
+        "subtotal": 8990
+      },
+      {
+        "producto_id": "650000000000000000000003",
+        "nombre": "Bombones rellenos",
+        "precio_unitario": 6990,
+        "cantidad": 2,
+        "subtotal": 13980
+      }
+    ],
+    "total": 22970,
+    "despacho": {
+      "direccion": "Calle Ficticia 123",
+      "comuna": "Providencia",
+      "telefono": "+56900000000"
+    },
+    "idempotency_key": "seed-PED-0001",
+    "request_id": "seed",
+    "creado_en": "2026-11-02 15:00:00",
+    "historial": [
+      {
+        "estado": "PENDIENTE_PAGO",
+        "fecha": "2026-11-02 15:00:00",
+        "por": "USR-0001"
+      },
+      {
+        "estado": "PAGADO",
+        "fecha": "2026-11-02 15:00:00",
+        "por": "payments"
+      }
+    ],
+    "stock_devuelto": false,
+    "pago_id": "PAG-0001",
+    "pagado_en": "2026-11-02 15:00:00",
+    "boleta": {
+      "numero": "B-000001",
+      "fecha": "2026-11-02T15:00:00+00:00",
+      "neto": 19303,
+      "iva": 3667,
+      "total": 22970
+    }
+  }
+}
+### check pedido PED-0002
+ Container chocomania-mongo-1 Running 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-check-run-53b70fab82d7 Creating 
+ Container chocomania-check-run-53b70fab82d7 Created 
+{
+  "encontrado": true,
+  "tipo": "pedido",
+  "documento": {
+    "_id": "PED-0002",
+    "cliente_id": "USR-0002",
+    "cajero_id": "USR-0005",
+    "estado": "PENDIENTE_PAGO",
+    "lineas": [
+      {
+        "producto_id": "650000000000000000000002",
+        "nombre": "Chocolate blanco",
+        "precio_unitario": 4990,
+        "cantidad": 1,
+        "subtotal": 4990
+      }
+    ],
+    "total": 4990,
+    "despacho": {
+      "direccion": "Pasaje Inventado 45",
+      "comuna": "Providencia",
+      "telefono": "+56900000000"
+    },
+    "idempotency_key": "seed-PED-0002",
+    "request_id": "seed",
+    "creado_en": "2026-11-03 18:30:00",
+    "historial": [
+      {
+        "estado": "PENDIENTE_PAGO",
+        "fecha": "2026-11-03 18:30:00",
+        "por": "USR-0002"
+      }
+    ],
+    "stock_devuelto": false
+  }
+}
+### check pedido PED-0003
+ Container chocomania-mongo-1 Running 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-check-run-36ab6e418abb Creating 
+ Container chocomania-check-run-36ab6e418abb Created 
+{
+  "encontrado": true,
+  "tipo": "pedido",
+  "documento": {
+    "_id": "PED-0003",
+    "cliente_id": "USR-0001",
+    "cajero_id": "USR-0005",
+    "estado": "PAGADO",
+    "lineas": [
+      {
+        "producto_id": "650000000000000000000001",
+        "nombre": "Chocolate Dubai",
+        "precio_unitario": 8990,
+        "cantidad": 2,
+        "subtotal": 17980
+      }
+    ],
+    "total": 17980,
+    "despacho": {
+      "direccion": "Calle Ficticia 123",
+      "comuna": "Providencia",
+      "telefono": null
+    },
+    "idempotency_key": "pedido-1795722832497ea7dfb54540",
+    "request_id": "web-1795722832497ddcf2fc85b1",
+    "creado_en": "2026-11-26 19:53:53.421000",
+    "historial": [
+      {
+        "estado": "PENDIENTE_PAGO",
+        "fecha": "2026-11-26 19:53:53.421000",
+        "por": "USR-0001"
+      },
+      {
+        "estado": "PAGADO",
+        "fecha": "2026-11-26 19:53:54.945000",
+        "por": "payments"
+      }
+    ],
+    "stock_devuelto": false,
+    "pagado_en": "2026-11-26 19:53:54.945000",
+    "pago_id": "PAG-0002",
+    "boleta": {
+      "numero": "B-000002",
+      "fecha": "2026-11-26T19:53:54+00:00",
+      "neto": 15109,
+      "iva": 2871,
+      "total": 17980
+    }
+  }
+}
+### check pedido PED-0004
+ Container chocomania-mongo-1 Running 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-check-run-0ffba0a5df1e Creating 
+ Container chocomania-check-run-0ffba0a5df1e Created 
+{
+  "encontrado": true,
+  "tipo": "pedido",
+  "documento": {
+    "_id": "PED-0004",
+    "cliente_id": "USR-0001",
+    "cajero_id": "USR-0005",
+    "estado": "PAGADO",
+    "lineas": [
+      {
+        "producto_id": "650000000000000000000001",
+        "nombre": "Chocolate Dubai",
+        "precio_unitario": 8990,
+        "cantidad": 1,
+        "subtotal": 8990
+      }
+    ],
+    "total": 8990,
+    "despacho": {
+      "direccion": "Calle Ficticia 456",
+      "comuna": "Providencia",
+      "telefono": null
+    },
+    "idempotency_key": "pedido-1795722845088293c56909b9",
+    "request_id": "web-1795722845088eac5c2bbbc1",
+    "creado_en": "2026-11-26 19:54:05.251000",
+    "historial": [
+      {
+        "estado": "PENDIENTE_PAGO",
+        "fecha": "2026-11-26 19:54:05.251000",
+        "por": "USR-0001"
+      },
+      {
+        "estado": "PAGADO",
+        "fecha": "2026-11-26 19:54:06.602000",
+        "por": "payments"
+      }
+    ],
+    "stock_devuelto": false,
+    "pagado_en": "2026-11-26 19:54:06.602000",
+    "pago_id": "PAG-0003",
+    "boleta": {
+      "numero": "B-000003",
+      "fecha": "2026-11-26T19:54:06+00:00",
+      "neto": 7555,
+      "iva": 1435,
+      "total": 8990
+    }
+  }
+}
+### check pedido PED-0005
+ Container chocomania-mongo-1 Running 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-check-run-3f13e0610b8d Creating 
+ Container chocomania-check-run-3f13e0610b8d Created 
+{
+  "encontrado": true,
+  "tipo": "pedido",
+  "documento": {
+    "_id": "PED-0005",
+    "cliente_id": "USR-0001",
+    "cajero_id": "USR-0005",
+    "estado": "ANULADO",
+    "lineas": [
+      {
+        "producto_id": "650000000000000000000003",
+        "nombre": "Bombones rellenos",
+        "precio_unitario": 6990,
+        "cantidad": 2,
+        "subtotal": 13980
+      }
+    ],
+    "total": 13980,
+    "despacho": {
+      "direccion": "Calle Ficticia 789",
+      "comuna": "Providencia",
+      "telefono": null
+    },
+    "idempotency_key": "e2e-p-u3-08-89c2106e",
+    "request_id": "e2e-p-u3-08-5e55b7c5",
+    "creado_en": "2026-11-26 19:54:13.180000",
+    "historial": [
+      {
+        "estado": "PENDIENTE_PAGO",
+        "fecha": "2026-11-26 19:54:13.180000",
+        "por": "USR-0001"
+      },
+      {
+        "estado": "ANULADO",
+        "fecha": "2026-11-26 19:54:13.862000",
+        "por": "USR-0001"
+      }
+    ],
+    "stock_devuelto": true,
+    "motivo_anulacion": "Me equivoqué de producto"
+  }
+}
+### check pedido PED-0006
+ Container chocomania-mongo-1 Running 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-check-run-c5c0e7d5cda6 Creating 
+ Container chocomania-check-run-c5c0e7d5cda6 Created 
+{
+  "encontrado": true,
+  "tipo": "pedido",
+  "documento": {
+    "_id": "PED-0006",
+    "cliente_id": "USR-0001",
+    "cajero_id": "USR-0005",
+    "estado": "PAGADO",
+    "lineas": [
+      {
+        "producto_id": "650000000000000000000003",
+        "nombre": "Bombones rellenos",
+        "precio_unitario": 6990,
+        "cantidad": 1,
+        "subtotal": 6990
+      }
+    ],
+    "total": 6990,
+    "despacho": {
+      "direccion": "Calle Ficticia 321",
+      "comuna": "Providencia",
+      "telefono": null
+    },
+    "idempotency_key": "pedido-1795722856574df08161fa20",
+    "request_id": "web-17957228565747b605df4b47",
+    "creado_en": "2026-11-26 19:54:16.634000",
+    "historial": [
+      {
+        "estado": "PENDIENTE_PAGO",
+        "fecha": "2026-11-26 19:54:16.634000",
+        "por": "USR-0001"
+      },
+      {
+        "estado": "PAGADO",
+        "fecha": "2026-11-26 19:54:17.238000",
+        "por": "payments"
+      }
+    ],
+    "stock_devuelto": false,
+    "pagado_en": "2026-11-26 19:54:17.238000",
+    "pago_id": "PAG-0004",
+    "boleta": {
+      "numero": "B-000004",
+      "fecha": "2026-11-26T19:54:17+00:00",
+      "neto": 5874,
+      "iva": 1116,
+      "total": 6990
+    }
+  }
+}
+### check pedido PED-0007
+ Container chocomania-mongo-1 Running 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-check-run-6a6ea0da45eb Creating 
+ Container chocomania-check-run-6a6ea0da45eb Created 
+{
+  "encontrado": true,
+  "tipo": "pedido",
+  "documento": {
+    "_id": "PED-0007",
+    "cliente_id": "USR-0001",
+    "cajero_id": "USR-0005",
+    "estado": "PAGADO",
+    "lineas": [
+      {
+        "producto_id": "650000000000000000000001",
+        "nombre": "Chocolate Dubai",
+        "precio_unitario": 8990,
+        "cantidad": 2,
+        "subtotal": 17980
+      }
+    ],
+    "total": 17980,
+    "despacho": {
+      "direccion": "Calle Ficticia 123",
+      "comuna": "Providencia",
+      "telefono": null
+    },
+    "idempotency_key": "pedido-1795722871169104840871dd",
+    "request_id": "web-1795722871169a292589dda6",
+    "creado_en": "2026-11-26 19:54:31.264000",
+    "historial": [
+      {
+        "estado": "PENDIENTE_PAGO",
+        "fecha": "2026-11-26 19:54:31.264000",
+        "por": "USR-0001"
+      },
+      {
+        "estado": "PAGADO",
+        "fecha": "2026-11-26 19:54:31.690000",
+        "por": "payments"
+      }
+    ],
+    "stock_devuelto": false,
+    "pagado_en": "2026-11-26 19:54:31.690000",
+    "pago_id": "PAG-0005",
+    "boleta": {
+      "numero": "B-000005",
+      "fecha": "2026-11-26T19:54:31+00:00",
+      "neto": 15109,
+      "iva": 2871,
+      "total": 17980
+    }
+  }
+}
+### check pedido PED-0008
+ Container chocomania-mongo-1 Running 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-check-run-5fd5a1c735f1 Creating 
+ Container chocomania-check-run-5fd5a1c735f1 Created 
+{
+  "encontrado": true,
+  "tipo": "pedido",
+  "documento": {
+    "_id": "PED-0008",
+    "cliente_id": "USR-0001",
+    "cajero_id": "USR-0005",
+    "estado": "PAGADO",
+    "lineas": [
+      {
+        "producto_id": "650000000000000000000001",
+        "nombre": "Chocolate Dubai",
+        "precio_unitario": 8990,
+        "cantidad": 1,
+        "subtotal": 8990
+      }
+    ],
+    "total": 8990,
+    "despacho": {
+      "direccion": "Calle Ficticia 456",
+      "comuna": "Providencia",
+      "telefono": null
+    },
+    "idempotency_key": "pedido-179572287726264ef2057c53",
+    "request_id": "web-1795722877262107b8e668c8",
+    "creado_en": "2026-11-26 19:54:37.334000",
+    "historial": [
+      {
+        "estado": "PENDIENTE_PAGO",
+        "fecha": "2026-11-26 19:54:37.334000",
+        "por": "USR-0001"
+      },
+      {
+        "estado": "PAGADO",
+        "fecha": "2026-11-26 19:54:38.176000",
+        "por": "payments"
+      }
+    ],
+    "stock_devuelto": false,
+    "pagado_en": "2026-11-26 19:54:38.176000",
+    "pago_id": "PAG-0006",
+    "boleta": {
+      "numero": "B-000006",
+      "fecha": "2026-11-26T19:54:38+00:00",
+      "neto": 7555,
+      "iva": 1435,
+      "total": 8990
+    }
+  }
+}
+### check pedido PED-0009
+ Container chocomania-mongo-1 Running 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-check-run-cc6fe85e6f0c Creating 
+ Container chocomania-check-run-cc6fe85e6f0c Created 
+{
+  "encontrado": true,
+  "tipo": "pedido",
+  "documento": {
+    "_id": "PED-0009",
+    "cliente_id": "USR-0001",
+    "cajero_id": "USR-0005",
+    "estado": "ANULADO",
+    "lineas": [
+      {
+        "producto_id": "650000000000000000000003",
+        "nombre": "Bombones rellenos",
+        "precio_unitario": 6990,
+        "cantidad": 2,
+        "subtotal": 13980
+      }
+    ],
+    "total": 13980,
+    "despacho": {
+      "direccion": "Calle Ficticia 789",
+      "comuna": "Providencia",
+      "telefono": null
+    },
+    "idempotency_key": "e2e-p-u3-08-18fe2cb3",
+    "request_id": "e2e-p-u3-08-56a8d05f",
+    "creado_en": "2026-11-26 19:54:42.867000",
+    "historial": [
+      {
+        "estado": "PENDIENTE_PAGO",
+        "fecha": "2026-11-26 19:54:42.867000",
+        "por": "USR-0001"
+      },
+      {
+        "estado": "ANULADO",
+        "fecha": "2026-11-26 19:54:43.705000",
+        "por": "USR-0001"
+      }
+    ],
+    "stock_devuelto": true,
+    "motivo_anulacion": "Me equivoqué de producto"
+  }
+}
+### check pedido PED-0010
+ Container chocomania-mongo-1 Running 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-check-run-2e86a8de41ce Creating 
+ Container chocomania-check-run-2e86a8de41ce Created 
+{
+  "encontrado": true,
+  "tipo": "pedido",
+  "documento": {
+    "_id": "PED-0010",
+    "cliente_id": "USR-0001",
+    "cajero_id": "USR-0005",
+    "estado": "PAGADO",
+    "lineas": [
+      {
+        "producto_id": "650000000000000000000003",
+        "nombre": "Bombones rellenos",
+        "precio_unitario": 6990,
+        "cantidad": 1,
+        "subtotal": 6990
+      }
+    ],
+    "total": 6990,
+    "despacho": {
+      "direccion": "Calle Ficticia 321",
+      "comuna": "Providencia",
+      "telefono": null
+    },
+    "idempotency_key": "pedido-1795722885674ea9c7782f03",
+    "request_id": "web-1795722885675207254abc1c",
+    "creado_en": "2026-11-26 19:54:45.726000",
+    "historial": [
+      {
+        "estado": "PENDIENTE_PAGO",
+        "fecha": "2026-11-26 19:54:45.726000",
+        "por": "USR-0001"
+      },
+      {
+        "estado": "PAGADO",
+        "fecha": "2026-11-26 19:54:45.928000",
+        "por": "payments"
+      }
+    ],
+    "stock_devuelto": false,
+    "pagado_en": "2026-11-26 19:54:45.928000",
+    "pago_id": "PAG-0007",
+    "boleta": {
+      "numero": "B-000007",
+      "fecha": "2026-11-26T19:54:45+00:00",
+      "neto": 5874,
+      "iva": 1116,
+      "total": 6990
+    }
+  }
+}
+### check producto 650000000000000000000001
+ Container chocomania-mongo-1 Running 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-check-run-188ce7070bcf Creating 
+ Container chocomania-check-run-188ce7070bcf Created 
+{
+  "encontrado": true,
+  "tipo": "producto",
+  "documento": {
+    "_id": "650000000000000000000001",
+    "nombre": "Chocolate Dubai",
+    "categoria": "barras",
+    "descripcion": "Barra de chocolate con leche rellena de crema de pistacho",
+    "precio": 8990,
+    "stock": 13,
+    "imagen": "img/chocolate-dubai.jpg"
+  }
+}
+### check producto 650000000000000000000002
+ Container chocomania-mongo-1 Running 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-check-run-27bc77ee00e7 Creating 
+ Container chocomania-check-run-27bc77ee00e7 Created 
+{
+  "encontrado": true,
+  "tipo": "producto",
+  "documento": {
+    "_id": "650000000000000000000002",
+    "nombre": "Chocolate blanco",
+    "categoria": "barras",
+    "descripcion": "Barra de chocolate blanco cremoso",
+    "precio": 4990,
+    "stock": 14,
+    "imagen": "img/chocolate-blanco.jpg"
+  }
+}
+### check producto 650000000000000000000003
+ Container chocomania-mongo-1 Running 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-check-run-9482c5db62b5 Creating 
+ Container chocomania-check-run-9482c5db62b5 Created 
+{
+  "encontrado": true,
+  "tipo": "producto",
+  "documento": {
+    "_id": "650000000000000000000003",
+    "nombre": "Bombones rellenos",
+    "categoria": "bombones",
+    "descripcion": "Bombones de chocolate con centro de crema",
+    "precio": 6990,
+    "stock": 8,
+    "imagen": "img/bombones-rellenos.jpg"
+  }
+}

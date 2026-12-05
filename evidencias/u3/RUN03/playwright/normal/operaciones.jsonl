@@ -1,0 +1,10 @@
+{"prueba":"P-U3-16 F02 éxito y rechazo: RUN inválido no llega al servidor; la cuenta solo entra después de verificar","proyecto":"escritorio","tipo":"cliente","id":"USR-8A9A81D6"}
+{"prueba":"P-U3-03 F04 éxito: compra, pago y boleta coinciden con el servidor y persisten en una sesión nueva","proyecto":"escritorio","tipo":"pedido","id":"PED-0003","boleta":"B-000002"}
+{"prueba":"P-U3-05 F04 recuperación: si se pierde la respuesta y la persona reintenta, no se duplica el pedido ni el pago","proyecto":"escritorio","tipo":"pedido","id":"PED-0004","boleta":"B-000003","reintento":true}
+{"prueba":"P-U3-08 F06 límite: anular un pedido propio exige motivo, devuelve el stock y no se puede repetir","proyecto":"escritorio","tipo":"pedido","id":"PED-0005","anulado":true}
+{"prueba":"P-U3-15 F09 éxito: una venta pagada desde el navegador aparece de inmediato en el reporte de la dueña","proyecto":"escritorio","tipo":"pedido","id":"PED-0006","reporte":"incluido"}
+{"prueba":"P-U3-16 F02 éxito y rechazo: RUN inválido no llega al servidor; la cuenta solo entra después de verificar","proyecto":"movil","tipo":"cliente","id":"USR-7C43D1E3"}
+{"prueba":"P-U3-03 F04 éxito: compra, pago y boleta coinciden con el servidor y persisten en una sesión nueva","proyecto":"movil","tipo":"pedido","id":"PED-0007","boleta":"B-000005"}
+{"prueba":"P-U3-05 F04 recuperación: si se pierde la respuesta y la persona reintenta, no se duplica el pedido ni el pago","proyecto":"movil","tipo":"pedido","id":"PED-0008","boleta":"B-000006","reintento":true}
+{"prueba":"P-U3-08 F06 límite: anular un pedido propio exige motivo, devuelve el stock y no se puede repetir","proyecto":"movil","tipo":"pedido","id":"PED-0009","anulado":true}
+{"prueba":"P-U3-15 F09 éxito: una venta pagada desde el navegador aparece de inmediato en el reporte de la dueña","proyecto":"movil","tipo":"pedido","id":"PED-0010","reporte":"incluido"}

@@ -1,0 +1,14 @@
+RUN: RUN01
+Ejecutor: Florencia
+Inicio: 2026-11-26 19:48:48 +0000 (America/Santiago)
+Commit: 30ff015f994f8a58b3f8b73c292c2f5840c21d6a
+Version: u2-final-10-g30ff015
+Cambios sin commit:
+  ?? evidencias/u3/RUN01/
+Rama: test/e2e-u3
+Sistema: MINGW64_NT-10.0-26300 LAPTOP-J44S1EKE 3.6.7-fb42d713.x86_64 2026-03-29 11:44 UTC x86_64 Msys
+Docker: 29.9.2
+Compose: 5.6.1
+Navegador: Chromium de mcr.microsoft.com/playwright:v1.49.1-noble
+Viewports: escritorio 1366x768; movil 390x844 (emulacion en Chromium, no un telefono fisico)
+Pagos: proveedor SIMULADO (doble de prueba), no Webpay

@@ -1,0 +1,478 @@
+ Image chocomania-auth:dev Building 
+ Image chocomania-payments:dev Building 
+ Image chocomania-clients:dev Building 
+ Image chocomania-orders:dev Building 
+ Image chocomania-graphql:dev Building 
+ Image chocomania-inventory:dev Building 
+ Image chocomania-gateway:dev Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 3.30kB 0.0s done
+#1 DONE 0.0s
+
+#2 [graphql-gateway internal] load build definition from Dockerfile
+#2 transferring dockerfile: 363B 0.0s done
+#2 DONE 0.1s
+
+#3 [gateway internal] load build definition from Dockerfile
+#3 transferring dockerfile: 366B 0.0s done
+#3 DONE 0.2s
+
+#4 [orders internal] load build definition from Dockerfile
+#4 transferring dockerfile: 363B 0.0s done
+#4 DONE 0.1s
+
+#5 [auth internal] load build definition from Dockerfile
+#5 transferring dockerfile: 363B 0.0s done
+#5 DONE 0.1s
+
+#6 [clients internal] load build definition from Dockerfile
+#6 transferring dockerfile: 363B 0.0s done
+#6 DONE 0.2s
+
+#7 [inventory internal] load build definition from Dockerfile
+#7 transferring dockerfile: 363B 0.0s done
+#7 DONE 0.2s
+
+#8 [clients internal] load metadata for docker.io/library/python:3.12.7-slim-bookworm
+#8 DONE 0.1s
+
+#9 [payments internal] load build definition from Dockerfile
+#9 transferring dockerfile: 363B 0.0s done
+#9 DONE 0.2s
+
+#10 [inventory internal] load .dockerignore
+#10 transferring context: 90B 0.0s done
+#10 DONE 0.1s
+
+#11 [orders internal] load .dockerignore
+#11 transferring context: 90B 0.0s done
+#11 DONE 0.1s
+
+#12 [payments internal] load .dockerignore
+#12 transferring context: 90B 0.1s done
+#12 DONE 0.2s
+
+#13 [auth internal] load .dockerignore
+#13 transferring context: 90B 0.0s done
+#13 DONE 0.2s
+
+#14 [graphql-gateway internal] load .dockerignore
+#14 transferring context: 90B 0.0s done
+#14 DONE 0.1s
+
+#15 [orders internal] load build context
+#15 DONE 0.0s
+
+#16 [inventory internal] load build context
+#16 DONE 0.0s
+
+#17 [gateway internal] load .dockerignore
+#17 transferring context: 90B 0.1s done
+#17 DONE 0.2s
+
+#18 [clients internal] load .dockerignore
+#18 transferring context: 90B 0.0s done
+#18 DONE 0.3s
+
+#19 [auth internal] load build context
+#19 DONE 0.0s
+
+#20 [graphql-gateway internal] load build context
+#20 DONE 0.0s
+
+#21 [gateway internal] load build context
+#21 DONE 0.0s
+
+#22 [payments internal] load build context
+#22 DONE 0.0s
+
+#23 [clients internal] load build context
+#23 DONE 0.0s
+
+#24 [auth 1/6] FROM docker.io/library/python:3.12.7-slim-bookworm@sha256:60d9996b6a8a3689d36db740b49f4327be3be09a21122bd02fb8895abb38b50d
+#24 resolve docker.io/library/python:3.12.7-slim-bookworm@sha256:60d9996b6a8a3689d36db740b49f4327be3be09a21122bd02fb8895abb38b50d 0.1s done
+#24 resolve docker.io/library/python:3.12.7-slim-bookworm@sha256:60d9996b6a8a3689d36db740b49f4327be3be09a21122bd02fb8895abb38b50d 0.1s done
+#24 DONE 0.1s
+
+#23 [clients internal] load build context
+#23 transferring context: 133B done
+#23 DONE 0.1s
+
+#19 [auth internal] load build context
+#19 transferring context: 133B done
+#19 DONE 0.1s
+
+#16 [inventory internal] load build context
+#16 transferring context: 193B done
+#16 DONE 0.1s
+
+#22 [payments internal] load build context
+#22 transferring context: 133B done
+#22 DONE 0.2s
+
+#21 [gateway internal] load build context
+#21 transferring context: 136B done
+#21 DONE 0.1s
+
+#15 [orders internal] load build context
+#15 transferring context: 134B done
+#15 DONE 0.1s
+
+#20 [graphql-gateway internal] load build context
+#20 transferring context: 134B done
+#20 DONE 0.1s
+
+#25 [auth 4/6] RUN pip install --no-cache-dir -r requirements.txt
+#25 CACHED
+
+#26 [auth 5/6] COPY . .
+#26 CACHED
+
+#27 [auth 3/6] COPY requirements.txt .
+#27 CACHED
+
+#28 [clients 5/6] COPY . .
+#28 CACHED
+
+#29 [clients 3/6] COPY requirements.txt .
+#29 CACHED
+
+#30 [clients 4/6] RUN pip install --no-cache-dir -r requirements.txt
+#30 CACHED
+
+#31 [clients 6/6] RUN useradd --create-home appuser
+#31 CACHED
+
+#32 [gateway 4/6] RUN pip install --no-cache-dir -r requirements.txt
+#32 CACHED
+
+#33 [gateway 5/6] COPY . .
+#33 CACHED
+
+#34 [gateway 3/6] COPY requirements.txt .
+#34 CACHED
+
+#35 [auth 6/6] RUN useradd --create-home appuser
+#35 CACHED
+
+#36 [gateway 6/6] RUN useradd --create-home appuser
+#36 CACHED
+
+#37 [inventory 5/6] COPY . .
+#37 CACHED
+
+#38 [inventory 4/6] RUN pip install --no-cache-dir -r requirements.txt
+#38 CACHED
+
+#39 [inventory 3/6] COPY requirements.txt .
+#39 CACHED
+
+#40 [inventory 6/6] RUN useradd --create-home appuser
+#40 CACHED
+
+#41 [orders 4/6] RUN pip install --no-cache-dir -r requirements.txt
+#41 CACHED
+
+#42 [orders 3/6] COPY requirements.txt .
+#42 CACHED
+
+#43 [orders 5/6] COPY . .
+#43 CACHED
+
+#44 [orders 6/6] RUN useradd --create-home appuser
+#44 CACHED
+
+#45 [graphql-gateway 3/6] COPY requirements.txt .
+#45 CACHED
+
+#46 [graphql-gateway 5/6] COPY . .
+#46 CACHED
+
+#47 [graphql-gateway 4/6] RUN pip install --no-cache-dir -r requirements.txt
+#47 CACHED
+
+#48 [graphql-gateway 6/6] RUN useradd --create-home appuser
+#48 CACHED
+
+#49 [payments 3/6] COPY requirements.txt .
+#49 CACHED
+
+#50 [gateway 2/6] WORKDIR /app
+#50 CACHED
+
+#51 [payments 4/6] RUN pip install --no-cache-dir -r requirements.txt
+#51 CACHED
+
+#52 [payments 5/6] COPY . .
+#52 CACHED
+
+#53 [payments 6/6] RUN useradd --create-home appuser
+#53 CACHED
+
+#54 [gateway] exporting to image
+#54 exporting layers
+#54 exporting layers 0.0s done
+#54 exporting manifest sha256:c1b307d685747a1093e7a5b0384830afce209271cf362512e0ed6d0c82695d7b 0.0s done
+#54 exporting config sha256:2b79e655b7912a5853b65f9900dc2f0c5432bf1e9df6b0eeb4d231b90f5c3e47
+#54 exporting config sha256:2b79e655b7912a5853b65f9900dc2f0c5432bf1e9df6b0eeb4d231b90f5c3e47 0.0s done
+#54 exporting attestation manifest sha256:c507e7a42a2b9d8df5f81609eed7bc7d751b1cc9419399a55727854dc1ec1751
+#54 exporting attestation manifest sha256:c507e7a42a2b9d8df5f81609eed7bc7d751b1cc9419399a55727854dc1ec1751 0.3s done
+#54 exporting manifest list sha256:53e6a9be1036813c1626e1045fd2ec0aeb0eb5eaaae2bc515fa5d196851f9aba
+#54 exporting manifest list sha256:53e6a9be1036813c1626e1045fd2ec0aeb0eb5eaaae2bc515fa5d196851f9aba 0.2s done
+#54 naming to docker.io/library/chocomania-gateway:dev 0.1s done
+#54 unpacking to docker.io/library/chocomania-gateway:dev
+#54 ...
+
+#55 [clients] exporting to image
+#55 exporting layers 0.0s done
+#55 exporting manifest sha256:8d8a0758b6c3e216d7f2be4ec148cfd3a7d11f0287fc46fb1980f6be6eada55c 0.0s done
+#55 exporting config sha256:dfcd6ba98b5a7be78d05529ca064aa9e942026bd1cd304d5167936494e8f2490 0.0s done
+#55 exporting attestation manifest sha256:28d369c01f035665882c7316c7a15b507491aa9bb15aba0d2a14948ade76a30b 0.3s done
+#55 exporting manifest list sha256:cc451cdc6c6d1d08e855e97744465e82dee529cf4595da2c0399b03e0958784f 0.2s done
+#55 naming to docker.io/library/chocomania-clients:dev 0.1s done
+#55 unpacking to docker.io/library/chocomania-clients:dev 0.1s done
+#55 DONE 1.1s
+
+#56 [auth] exporting to image
+#56 exporting layers done
+#56 exporting manifest sha256:c3c00b28cf6818f4805da463a2ef45357f6ad5257c5df22996f24d8cacd1cbba 0.0s done
+#56 exporting config sha256:dff4f85e4d320a10c3291b31f6d0c9201076bdcd6714f91cb6087e141f5d2414 0.0s done
+#56 exporting attestation manifest sha256:7e1837cf29ffa701012a2d7c72a285d0b68537a55f192325921757ef2edb9638 0.3s done
+#56 exporting manifest list sha256:a21f8274041a67b320e31aa5b2114b62624a55dd23ace6924264f4a0059349df 0.2s done
+#56 naming to docker.io/library/chocomania-auth:dev 0.1s done
+#56 unpacking to docker.io/library/chocomania-auth:dev 0.2s done
+#56 DONE 1.2s
+
+#54 [gateway] exporting to image
+#54 unpacking to docker.io/library/chocomania-gateway:dev 0.2s done
+#54 DONE 1.3s
+
+#57 [inventory] exporting to image
+#57 exporting layers 0.0s done
+#57 exporting manifest sha256:9d9cd92622eaf09df781d1adfae70131276f319bbc9a664b34b96253ed53385f 0.0s done
+#57 exporting config sha256:4a8ea9e2ca5bb12dd3add1a9276890ce9fb28436e63b16f8bfbbf7b7fe3d85cc 0.0s done
+#57 exporting attestation manifest sha256:fd6fbdab4941b9619c1e8d417349ca81166cda8eba9cc561c5a95f1de187d0df 0.3s done
+#57 exporting manifest list sha256:e679508444a0e647f7cad2b0cd67a94c444c7eac1d02860442fd3960628e46fb 0.2s done
+#57 naming to docker.io/library/chocomania-inventory:dev 0.1s done
+#57 unpacking to docker.io/library/chocomania-inventory:dev 0.1s done
+#57 DONE 1.2s
+
+#58 [graphql-gateway] exporting to image
+#58 exporting layers 0.0s done
+#58 exporting manifest sha256:5dd4d10571288292f89940559fa7362140d202d2c7b3b4f0252be8caa555d386 0.0s done
+#58 exporting config sha256:bd04025644591108a4efea6fb074c774a44e3045a582e1f3c808e6a925612b47 0.0s done
+#58 exporting attestation manifest sha256:357979466ddaabd1f54edd8c63ae44fdf9b91683d0170199a42439b236273632 0.3s done
+#58 exporting manifest list sha256:4be6f429e130fd3f0fa3cf290f013f69026aff202723def84283213dcaa36a55 0.2s done
+#58 naming to docker.io/library/chocomania-graphql:dev 0.1s done
+#58 unpacking to docker.io/library/chocomania-graphql:dev 0.2s done
+#58 DONE 1.3s
+
+#59 [payments] exporting to image
+#59 exporting layers 0.0s done
+#59 exporting manifest sha256:560a3f8f23bc0fd58bae6ef7f1f62df0615a74f48103c09dd1c7a34673208148 0.0s done
+#59 exporting config sha256:9d2de1bdbe601021361bf6c74d8a3fac322981ff02473652ab4cf8f1820174f2 0.0s done
+#59 exporting attestation manifest sha256:96679cacaeb597da308f32f9c228e21383c3ebedc0be5ffaa3fb8045202c1a29 0.3s done
+#59 exporting manifest list sha256:2a4480790fbb6e5e11aa765d8d5ad91860803d822e6e86ce65bfa5461aa7a997 0.2s done
+#59 naming to docker.io/library/chocomania-payments:dev 0.1s done
+#59 unpacking to docker.io/library/chocomania-payments:dev 0.2s done
+#59 DONE 1.3s
+
+#60 [orders] exporting to image
+#60 exporting layers 0.0s done
+#60 exporting manifest sha256:3080a148e532b07f8b696266c02e3ae3dd96fbed095bc1484f863e4f0ea06e61 0.0s done
+#60 exporting config sha256:fbc77c0a152ccd176bb707c608809705fe5a3d8566dc75fd8bfe0801d1178c94 0.1s done
+#60 exporting attestation manifest sha256:816def901177a04da069f27fd6c2974c13675baf84ba3065a0d2e980bed2cc47 0.3s done
+#60 exporting manifest list sha256:f06c5852480d573bd04b05007858ae7c17f78dd08918fd9440e819ea5f012f74 0.2s done
+#60 naming to docker.io/library/chocomania-orders:dev 0.1s done
+#60 unpacking to docker.io/library/chocomania-orders:dev 0.2s done
+#60 DONE 1.3s
+
+#61 [clients] resolving provenance for metadata file
+#61 DONE 0.5s
+
+#62 [gateway] resolving provenance for metadata file
+#62 DONE 0.3s
+
+#63 [inventory] resolving provenance for metadata file
+#63 DONE 0.2s
+
+#64 [orders] resolving provenance for metadata file
+#64 DONE 0.3s
+
+#65 [auth] resolving provenance for metadata file
+#65 DONE 0.5s
+
+#66 [graphql-gateway] resolving provenance for metadata file
+#66 DONE 0.1s
+
+#67 [payments] resolving provenance for metadata file
+#67 DONE 0.1s
+ Image chocomania-auth:dev Built 
+ Image chocomania-clients:dev Built 
+ Image chocomania-inventory:dev Built 
+ Image chocomania-orders:dev Built 
+ Image chocomania-graphql:dev Built 
+ Image chocomania-payments:dev Built 
+ Image chocomania-gateway:dev Built 
+ Container chocomania-payments-1 Running 
+ Container chocomania-mongo-1 Running 
+ Container chocomania-graphql-gateway-1 Running 
+ Container chocomania-auth-1 Running 
+ Container chocomania-gateway-1 Running 
+ Container chocomania-frontend-1 Running 
+ Container chocomania-orders-1 Running 
+ Container chocomania-vault-1 Running 
+ Container chocomania-clients-1 Running 
+ Container chocomania-inventory-1 Running 
+ Container chocomania-vault-1 Waiting 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-vault-1 Healthy 
+ Container chocomania-vault-init-1 Starting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-auth-1 Waiting 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-inventory-1 Waiting 
+ Container chocomania-vault-init-1 Started 
+ Container chocomania-auth-1 Healthy 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-inventory-1 Healthy 
+ Container chocomania-orders-1 Waiting 
+ Container chocomania-inventory-1 Waiting 
+ Container chocomania-orders-1 Waiting 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-orders-1 Healthy 
+ Container chocomania-inventory-1 Healthy 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-orders-1 Healthy 
+ Container chocomania-clients-1 Waiting 
+ Container chocomania-vault-init-1 Waiting 
+ Container chocomania-auth-1 Waiting 
+ Container chocomania-inventory-1 Waiting 
+ Container chocomania-orders-1 Waiting 
+ Container chocomania-payments-1 Waiting 
+ Container chocomania-graphql-gateway-1 Waiting 
+ Container chocomania-graphql-gateway-1 Healthy 
+ Container chocomania-vault-init-1 Exited 
+ Container chocomania-clients-1 Healthy 
+ Container chocomania-orders-1 Healthy 
+ Container chocomania-inventory-1 Healthy 
+ Container chocomania-payments-1 Healthy 
+ Container chocomania-auth-1 Healthy 
+ Container chocomania-gateway-1 Waiting 
+ Container chocomania-gateway-1 Healthy 
+ Container chocomania-graphql-gateway-1 Waiting 
+ Container chocomania-vault-init-1 Waiting 
+ Container chocomania-orders-1 Waiting 
+ Container chocomania-mongo-1 Waiting 
+ Container chocomania-gateway-1 Waiting 
+ Container chocomania-payments-1 Waiting 
+ Container chocomania-inventory-1 Waiting 
+ Container chocomania-frontend-1 Waiting 
+ Container chocomania-auth-1 Waiting 
+ Container chocomania-vault-1 Waiting 
+ Container chocomania-clients-1 Waiting 
+ Container chocomania-mongo-1 Healthy 
+ Container chocomania-clients-1 Healthy 
+ Container chocomania-vault-1 Healthy 
+ Container chocomania-inventory-1 Healthy 
+ Container chocomania-auth-1 Healthy 
+ Container chocomania-frontend-1 Healthy 
+ Container chocomania-orders-1 Healthy 
+ Container chocomania-payments-1 Healthy 
+ Container chocomania-graphql-gateway-1 Healthy 
+ Container chocomania-vault-init-1 Exited 
+ Container chocomania-gateway-1 Healthy 
+ Image chocomania-e2e:dev Building 
+ Image chocomania-pruebas:dev Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 4.03kB 0.0s done
+#1 DONE 0.0s
+
+#2 [pruebas internal] load build definition from Dockerfile
+#2 transferring dockerfile: 442B 0.0s done
+#2 DONE 0.0s
+
+#3 [e2e internal] load build definition from Dockerfile
+#3 transferring dockerfile: 512B 0.0s done
+#3 DONE 0.1s
+
+#4 [pruebas internal] load metadata for docker.io/library/python:3.12.7-slim-bookworm
+#4 DONE 0.1s
+
+#5 [e2e internal] load metadata for mcr.microsoft.com/playwright:v1.49.1-noble
+#5 ...
+
+#6 [pruebas internal] load .dockerignore
+#6 transferring context: 2B done
+#6 DONE 0.0s
+
+#7 [pruebas 1/3] FROM docker.io/library/python:3.12.7-slim-bookworm@sha256:60d9996b6a8a3689d36db740b49f4327be3be09a21122bd02fb8895abb38b50d
+#7 resolve docker.io/library/python:3.12.7-slim-bookworm@sha256:60d9996b6a8a3689d36db740b49f4327be3be09a21122bd02fb8895abb38b50d 0.1s done
+#7 DONE 0.1s
+
+#8 [pruebas 2/3] RUN pip install --no-cache-dir pytest==8.3.3 httpx==0.27.2
+#8 CACHED
+
+#9 [pruebas 3/3] WORKDIR /tests
+#9 CACHED
+
+#10 [pruebas] exporting to image
+#10 exporting layers done
+#10 exporting manifest sha256:72b41298e33a50b23f2a72cbfb70fa991e2d81c1809ce40a6616e517faceed17 done
+#10 exporting config sha256:cc2bd82391be1a4a7c3e12503cfeb5b1e50172e31e66cd081990c97631185612 0.0s done
+#10 exporting attestation manifest sha256:614b20fa9774b02de9e41223b71da05ce5b46dcee363616b580610c52a86c991 0.1s done
+#10 exporting manifest list sha256:9674236722ec2a51b1ac34840754b3496e9ab62ce2e1ddec5708b1a40a3bd161
+#10 exporting manifest list sha256:9674236722ec2a51b1ac34840754b3496e9ab62ce2e1ddec5708b1a40a3bd161 0.0s done
+#10 naming to docker.io/library/chocomania-pruebas:dev done
+#10 unpacking to docker.io/library/chocomania-pruebas:dev 0.0s done
+#10 DONE 0.3s
+
+#5 [e2e internal] load metadata for mcr.microsoft.com/playwright:v1.49.1-noble
+#5 DONE 0.6s
+
+#11 [e2e internal] load .dockerignore
+#11 transferring context: 2B done
+#11 DONE 0.0s
+
+#12 [e2e internal] load build context
+#12 DONE 0.0s
+
+#13 [e2e 1/4] FROM mcr.microsoft.com/playwright:v1.49.1-noble@sha256:70e367e0cbf60340a5b5fd562f6247a34eb3196efab9f88a3dd56482d9fe09d2
+#13 resolve mcr.microsoft.com/playwright:v1.49.1-noble@sha256:70e367e0cbf60340a5b5fd562f6247a34eb3196efab9f88a3dd56482d9fe09d2 0.1s done
+#13 DONE 0.1s
+
+#14 [pruebas] resolving provenance for metadata file
+#14 DONE 0.0s
+
+#12 [e2e internal] load build context
+#12 transferring context: 34B 0.0s done
+#12 DONE 0.1s
+
+#15 [e2e 2/4] WORKDIR /e2e
+#15 CACHED
+
+#16 [e2e 3/4] COPY package.json ./
+#16 CACHED
+
+#17 [e2e 4/4] RUN npm install --no-audit --no-fund
+#17 CACHED
+
+#18 [e2e] exporting to image
+#18 exporting layers done
+#18 exporting manifest sha256:ab625817eb6a04045020c3941a3c2189624509f8a046582d25552375c54f5f3b done
+#18 exporting config sha256:f70fb02f7578db625eeebffe57993bbab2b20cde967c7a36a8f6c80c6cd2587c done
+#18 exporting attestation manifest sha256:c9d113376dc456e74502cde91234c7589d8f39bd1bc3a1ab93cf07c700acbeca
+#18 exporting attestation manifest sha256:c9d113376dc456e74502cde91234c7589d8f39bd1bc3a1ab93cf07c700acbeca 0.0s done
+#18 exporting manifest list sha256:dd45d3d9b0bae29b14d29640c4955159748db076f36b75caae9ec545fa206458 0.0s done
+#18 naming to docker.io/library/chocomania-e2e:dev done
+#18 unpacking to docker.io/library/chocomania-e2e:dev 0.0s done
+#18 DONE 0.2s
+
+#19 [e2e] resolving provenance for metadata file
+#19 DONE 0.0s
+ Image chocomania-e2e:dev Built 
+ Image chocomania-pruebas:dev Built 

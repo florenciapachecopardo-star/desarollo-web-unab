@@ -1,0 +1,147 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.7, pytest-8.3.3, pluggy-1.7.0 -- /usr/local/bin/python3.12
+rootdir: /tests
+plugins: anyio-4.16.0
+collecting ... collected 23 items
+
+test_clientes.py::test_registro_verificacion_login_y_perfil PASSED       [  4%]
+test_clientes.py::test_registro_duplicado PASSED                         [  8%]
+test_clientes.py::test_registro_valida_en_servidor PASSED                [ 13%]
+test_clientes.py::test_perfil_requiere_sesion_de_cliente PASSED          [ 17%]
+test_clientes.py::test_clients_y_auth_rechazan_llamadas_directas PASSED  [ 21%]
+test_seguridad.py::test_p01_catalogo_anonimo PASSED                      [ 26%]
+test_seguridad.py::test_p02_crear_pedido_sin_sesion PASSED               [ 30%]
+test_seguridad.py::test_p02_identidad_falsa_desde_el_navegador PASSED    [ 34%]
+test_seguridad.py::test_p03_cliente_no_crea_productos PASSED             [ 39%]
+test_seguridad.py::test_p04_pedido_ajeno_rest PASSED                     [ 43%]
+test_seguridad.py::test_p04_pedido_ajeno_igual_que_inexistente PASSED    [ 47%]
+test_seguridad.py::test_p04_pagar_pedido_ajeno PASSED                    [ 52%]
+test_seguridad.py::test_p04_pedido_ajeno_graphql PASSED                  [ 56%]
+test_seguridad.py::test_p05_servicios_internos_sin_secreto PASSED        [ 60%]
+test_seguridad.py::test_p05_secreto_incorrecto PASSED                    [ 65%]
+test_seguridad.py::test_p06_precio_y_estado_alterados PASSED             [ 69%]
+test_seguridad.py::test_idempotencia_pedido_y_pago PASSED                [ 73%]
+test_seguridad.py::test_idempotency_key_obligatorio PASSED               [ 78%]
+test_seguridad.py::test_sin_stock PASSED                                 [ 82%]
+test_seguridad.py::test_inc04_id_mal_formado_no_descuenta_stock PASSED   [ 86%]
+test_seguridad.py::test_graphql_rechaza_consulta_muy_profunda PASSED     [ 91%]
+test_seguridad.py::test_inc07_despacho_no_ve_estado_de_pedido_sin_pagar PASSED [ 95%]
+test_zz_limite.py::test_limite_de_solicitudes_en_login PASSED            [100%]
+
+==================================== PASSES ====================================
+__________________ test_registro_verificacion_login_y_perfil ___________________
+----------------------------- Captured stdout call -----------------------------
+[cli-registro] anonimo POST /api/v1/clientes -> 201 request_id=cli-registro-0dafc0f6
+[cli-codigo-malo] anonimo POST /api/v1/clientes/USR-4DF1561D/verificar -> 400 request_id=cli-codigo-malo-28c78851
+[cli-verificar] anonimo POST /api/v1/clientes/USR-4DF1561D/verificar -> 200 request_id=cli-verificar-2f4dd078
+[cli-perfil] cliente-nuevo GET /api/v1/clientes/me -> 200 request_id=cli-perfil-ab62c691
+___________________________ test_registro_duplicado ____________________________
+----------------------------- Captured stdout call -----------------------------
+[cli-dup-1] anonimo POST /api/v1/clientes -> 201 request_id=cli-dup-1-51bcdf25
+[cli-dup-run] anonimo POST /api/v1/clientes -> 409 request_id=cli-dup-run-4bedd558
+[cli-dup-correo] anonimo POST /api/v1/clientes -> 409 request_id=cli-dup-correo-c5ac231b
+_______________________ test_registro_valida_en_servidor _______________________
+----------------------------- Captured stdout call -----------------------------
+[cli-run-malo] anonimo POST /api/v1/clientes -> 422 request_id=cli-run-malo-f4fa1395
+____________________ test_perfil_requiere_sesion_de_cliente ____________________
+----------------------------- Captured stdout call -----------------------------
+[cli-perfil-anon] anonimo GET /api/v1/clientes/me -> 401 request_id=cli-perfil-anon-21dccac0
+[cli-perfil-seed] cliente1 GET /api/v1/clientes/me -> 200 request_id=cli-perfil-seed-863ec962
+__________________________ test_p01_catalogo_anonimo ___________________________
+----------------------------- Captured stdout call -----------------------------
+[p01] anonimo GET /api/v1/productos -> 200 request_id=p01-cd233e11
+_______________________ test_p02_crear_pedido_sin_sesion _______________________
+----------------------------- Captured stdout call -----------------------------
+[p02] anonimo POST /api/v1/pedidos -> 401 request_id=p02-c7e55662
+_________________ test_p02_identidad_falsa_desde_el_navegador __________________
+----------------------------- Captured stdout call -----------------------------
+[p02-identidad] anonimo GET /api/v1/auth/me -> 401 request_id=p02-identidad-c49095f0
+______________________ test_p03_cliente_no_crea_productos ______________________
+----------------------------- Captured stdout call -----------------------------
+[p03] cliente1 POST /api/v1/productos -> 403 request_id=p03-2bfc4067
+[p03-verifica] anonimo GET /api/v1/productos -> 200 request_id=p03-verifica-d29c0f67
+__________________________ test_p04_pedido_ajeno_rest __________________________
+----------------------------- Captured stdout call -----------------------------
+[p04] cliente1 GET /api/v1/pedidos/PED-0002 -> 404 request_id=p04-babfb2b6
+_________________ test_p04_pedido_ajeno_igual_que_inexistente __________________
+----------------------------- Captured stdout call -----------------------------
+[p04-ajeno] cliente1 GET /api/v1/pedidos/PED-0002 -> 404 request_id=p04-ajeno-d4a1d7f5
+[p04-inexistente] cliente1 GET /api/v1/pedidos/PED-9999 -> 404 request_id=p04-inexistente-75ad26b8
+_________________________ test_p04_pagar_pedido_ajeno __________________________
+----------------------------- Captured stdout call -----------------------------
+[p04-pago] cliente1 POST /api/v1/pagos -> 404 request_id=p04-pago-7ffd1686
+________________________ test_p04_pedido_ajeno_graphql _________________________
+----------------------------- Captured stdout call -----------------------------
+[p04-graphql] cliente1 POST /api/v1/graphql -> 200 request_id=p04-graphql-8f090985
+___________________ test_p05_servicios_internos_sin_secreto ____________________
+----------------------------- Captured stdout call -----------------------------
+[p05] directo a inventory -> 403
+[p05] directo a orders -> 403
+[p05] directo a payments -> 403
+_________________________ test_p05_secreto_incorrecto __________________________
+----------------------------- Captured stdout call -----------------------------
+[p05] inventory con secreto falso -> 403
+______________________ test_p06_precio_y_estado_alterados ______________________
+----------------------------- Captured stdout call -----------------------------
+[p06] cliente1 POST /api/v1/pedidos -> 201 request_id=p06-3048f36e
+[p06-pago] cliente1 POST /api/v1/pagos -> 201 request_id=p06-pago-a0c86d1d
+_______________________ test_idempotencia_pedido_y_pago ________________________
+----------------------------- Captured stdout call -----------------------------
+[stock] anonimo GET /api/v1/productos/650000000000000000000002 -> 200 request_id=stock-ce9d4f5e
+[idem-pedido-1] cliente1 POST /api/v1/pedidos -> 201 request_id=idem-pedido-1-1bdb9710
+[idem-pedido-2] cliente1 POST /api/v1/pedidos -> 201 request_id=idem-pedido-2-559d4ae7
+[stock] anonimo GET /api/v1/productos/650000000000000000000002 -> 200 request_id=stock-9f1f5232
+[idem-conflicto] cliente1 POST /api/v1/pedidos -> 409 request_id=idem-conflicto-c626b964
+[idem-pago-1] cliente1 POST /api/v1/pagos -> 201 request_id=idem-pago-1-1176dd69
+[idem-pago-2] cliente1 POST /api/v1/pagos -> 201 request_id=idem-pago-2-c04f9bf8
+[idem-pago-3] cliente1 POST /api/v1/pagos -> 409 request_id=idem-pago-3-9549b204
+_______________________ test_idempotency_key_obligatorio _______________________
+----------------------------- Captured stdout call -----------------------------
+[idem-sin-clave] cliente1 POST /api/v1/pedidos -> 400 request_id=idem-sin-clave-d2a289bf
+________________________________ test_sin_stock ________________________________
+----------------------------- Captured stdout call -----------------------------
+[sin-stock] cliente1 POST /api/v1/pedidos -> 409 request_id=sin-stock-f413c706
+_________________ test_inc04_id_mal_formado_no_descuenta_stock _________________
+----------------------------- Captured stdout call -----------------------------
+[stock] anonimo GET /api/v1/productos/650000000000000000000002 -> 200 request_id=stock-c3f6e487
+[inc04] cliente1 POST /api/v1/pedidos -> 400 request_id=inc04-e2722267
+[stock] anonimo GET /api/v1/productos/650000000000000000000002 -> 200 request_id=stock-c9addc8b
+__________________ test_graphql_rechaza_consulta_muy_profunda __________________
+----------------------------- Captured stdout call -----------------------------
+[gql-profundidad] cliente1 POST /api/v1/graphql -> 200 request_id=gql-profundidad-32c3e236
+[gql-profundidad] error: 'anonymous' exceeds maximum operation depth of 6
+_____________ test_inc07_despacho_no_ve_estado_de_pedido_sin_pagar _____________
+----------------------------- Captured stdout call -----------------------------
+[inc07-despacho] despacho PATCH /api/v1/pedidos/PED-0002/estado -> 404 request_id=inc07-despacho-4b156a86
+[inc07-despacho-s12] despacho GET /api/v1/pedidos/PED-0002 -> 404 request_id=inc07-despacho-s12-85b58d8a
+[inc07-admin] admin PATCH /api/v1/pedidos/PED-0002/estado -> 409 request_id=inc07-admin-a164527d
+[inc07-admin-s12] admin GET /api/v1/pedidos/PED-0002 -> 200 request_id=inc07-admin-s12-7d78b42a
+_____________________ test_limite_de_solicitudes_en_login ______________________
+----------------------------- Captured stdout call -----------------------------
+[rate-limit] codigos: [401, 401, 401, 401, 401, 401, 401, 401, 401, 401, 401, 401, 401, 401, 401, 429, 429, 429, 429, 429, 429, 429, 429, 429, 429]
+-------------------- generated xml file: /salida/junit.xml ---------------------
+=========================== short test summary info ============================
+PASSED test_clientes.py::test_registro_verificacion_login_y_perfil
+PASSED test_clientes.py::test_registro_duplicado
+PASSED test_clientes.py::test_registro_valida_en_servidor
+PASSED test_clientes.py::test_perfil_requiere_sesion_de_cliente
+PASSED test_clientes.py::test_clients_y_auth_rechazan_llamadas_directas
+PASSED test_seguridad.py::test_p01_catalogo_anonimo
+PASSED test_seguridad.py::test_p02_crear_pedido_sin_sesion
+PASSED test_seguridad.py::test_p02_identidad_falsa_desde_el_navegador
+PASSED test_seguridad.py::test_p03_cliente_no_crea_productos
+PASSED test_seguridad.py::test_p04_pedido_ajeno_rest
+PASSED test_seguridad.py::test_p04_pedido_ajeno_igual_que_inexistente
+PASSED test_seguridad.py::test_p04_pagar_pedido_ajeno
+PASSED test_seguridad.py::test_p04_pedido_ajeno_graphql
+PASSED test_seguridad.py::test_p05_servicios_internos_sin_secreto
+PASSED test_seguridad.py::test_p05_secreto_incorrecto
+PASSED test_seguridad.py::test_p06_precio_y_estado_alterados
+PASSED test_seguridad.py::test_idempotencia_pedido_y_pago
+PASSED test_seguridad.py::test_idempotency_key_obligatorio
+PASSED test_seguridad.py::test_sin_stock
+PASSED test_seguridad.py::test_inc04_id_mal_formado_no_descuenta_stock
+PASSED test_seguridad.py::test_graphql_rechaza_consulta_muy_profunda
+PASSED test_seguridad.py::test_inc07_despacho_no_ve_estado_de_pedido_sin_pagar
+PASSED test_zz_limite.py::test_limite_de_solicitudes_en_login
+============================== 23 passed in 7.68s ==============================

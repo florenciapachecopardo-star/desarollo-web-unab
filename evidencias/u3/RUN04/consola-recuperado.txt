@@ -1,0 +1,14 @@
+ Container chocomania-e2e-run-170134c47399 Creating 
+ Container chocomania-e2e-run-170134c47399 Created 
+
+Running 2 tests using 1 worker
+
+  ✓  1 [escritorio] › fallos.spec.js:62:5 › Inventory de vuelta @recuperado › P-U3-11 F01/F05 recuperación: al volver inventory, catálogo y Mis pedidos vuelven a estar completos @recuperado (1.1s)
+  ✓  2 [movil] › fallos.spec.js:62:5 › Inventory de vuelta @recuperado › P-U3-11 F01/F05 recuperación: al volver inventory, catálogo y Mis pedidos vuelven a estar completos @recuperado (1.0s)
+
+  2 passed (4.8s)
+
+To open last HTML report run:
+
+  npx playwright show-report ../salida/RUN04/playwright/recuperado/reporte-html
+

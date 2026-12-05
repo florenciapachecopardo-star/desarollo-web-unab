@@ -1,0 +1,213 @@
+{
+  "config": {
+    "configFile": "/e2e/codigo/playwright.config.js",
+    "rootDir": "/e2e/codigo/specs",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "/e2e/codigo/global-setup.js",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/salida/RUN01/playwright/demora/resultados.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "/salida/RUN01/playwright/demora/junit.xml"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/salida/RUN01/playwright/demora/reporte-html",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 15000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/salida/RUN01/playwright/demora/artefactos",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "escritorio",
+        "name": "escritorio",
+        "testDir": "/e2e/codigo/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/salida/RUN01/playwright/demora/artefactos",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "movil",
+        "name": "movil",
+        "testDir": "/e2e/codigo/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "version": "1.49.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fallos.spec.js",
+      "file": "fallos.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Inventory demorado @demora",
+          "file": "fallos.spec.js",
+          "line": 79,
+          "column": 6,
+          "specs": [
+            {
+              "title": "P-U3-12 F01 límite: si inventory tarda más que el plazo, el catálogo avisa en vez de quedarse cargando @demora",
+              "ok": true,
+              "tags": [
+                "demora",
+                "demora"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "segundos hasta el aviso",
+                      "description": "5.3"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 6008,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-26T19:56:41.205Z",
+                      "attachments": [
+                        {
+                          "name": "catalogo-demorado",
+                          "contentType": "image/jpeg",
+                          "path": "/salida/RUN01/playwright/demora/artefactos/fallos-Inventory-demorado--29bfe-de-quedarse-cargando-demora-escritorio/attachments/catalogo-demorado-17099eed661b71983b36b7886c3dc3f4e3b0d5e1.jpg"
+                        },
+                        {
+                          "name": "red.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJob3JhIjogIjIwMjYtMTEtMjZUMTk6NTY6NDYuNjk0WiIsCiAgICAiY29udGV4dG8iOiAicHJpbmNpcGFsIiwKICAgICJtZXRvZG8iOiAiR0VUIiwKICAgICJydXRhIjogIi9hcGkvdjEvcHJvZHVjdG9zIiwKICAgICJlc3RhZG8iOiA1MDQsCiAgICAicmVxdWVzdF9pZCI6ICJ3ZWItMTc5NTcyMzAwMTY0MmU1ODE5MDkyYTUxIiwKICAgICJpZGVtcG90ZW5jeV9rZXkiOiBudWxsLAogICAgImN1ZXJwb19yZWNpYmlkbyI6IHsKICAgICAgImVycm9yIjogewogICAgICAgICJjb2RlIjogIlVQU1RSRUFNX1RJTUVPVVQiLAogICAgICAgICJtZXNzYWdlIjogIkVsIHNlcnZpY2lvIGludmVudG9yeSBubyByZXNwb25kaW8gYSB0aWVtcG8iLAogICAgICAgICJyZXF1ZXN0X2lkIjogIndlYi0xNzk1NzIzMDAxNjQyZTU4MTkwOTJhNTEiCiAgICAgIH0KICAgIH0KICB9Cl0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efe81ef7ae03fd675fe2-c6a45f6436442edb909a",
+              "file": "fallos.spec.js",
+              "line": 80,
+              "column": 5
+            },
+            {
+              "title": "P-U3-12 F01 límite: si inventory tarda más que el plazo, el catálogo avisa en vez de quedarse cargando @demora",
+              "ok": true,
+              "tags": [
+                "demora",
+                "demora"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "segundos hasta el aviso",
+                      "description": "5.1"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "movil",
+                  "projectName": "movil",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "status": "passed",
+                      "duration": 5803,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-26T19:56:48.128Z",
+                      "attachments": [
+                        {
+                          "name": "catalogo-demorado",
+                          "contentType": "image/jpeg",
+                          "path": "/salida/RUN01/playwright/demora/artefactos/fallos-Inventory-demorado--29bfe-de-quedarse-cargando-demora-movil/attachments/catalogo-demorado-d96d4e02797ae72261961aacc51a9201218242ac.jpg"
+                        },
+                        {
+                          "name": "red.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJob3JhIjogIjIwMjYtMTEtMjZUMTk6NTY6NTMuNDQ2WiIsCiAgICAiY29udGV4dG8iOiAicHJpbmNpcGFsIiwKICAgICJtZXRvZG8iOiAiR0VUIiwKICAgICJydXRhIjogIi9hcGkvdjEvcHJvZHVjdG9zIiwKICAgICJlc3RhZG8iOiA1MDQsCiAgICAicmVxdWVzdF9pZCI6ICJ3ZWItMTc5NTcyMzAwODQzMDIwODRmMDM0N2YyIiwKICAgICJpZGVtcG90ZW5jeV9rZXkiOiBudWxsLAogICAgImN1ZXJwb19yZWNpYmlkbyI6IHsKICAgICAgImVycm9yIjogewogICAgICAgICJjb2RlIjogIlVQU1RSRUFNX1RJTUVPVVQiLAogICAgICAgICJtZXNzYWdlIjogIkVsIHNlcnZpY2lvIGludmVudG9yeSBubyByZXNwb25kaW8gYSB0aWVtcG8iLAogICAgICAgICJyZXF1ZXN0X2lkIjogIndlYi0xNzk1NzIzMDA4NDMwMjA4NGYwMzQ3ZjIiCiAgICAgIH0KICAgIH0KICB9Cl0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efe81ef7ae03fd675fe2-54be22717dfb731445e2",
+              "file": "fallos.spec.js",
+              "line": 80,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-26T19:56:38.433Z",
+    "duration": 15753.089,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

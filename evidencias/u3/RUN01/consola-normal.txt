@@ -1,0 +1,112 @@
+ Container chocomania-e2e-run-e56d3c1bb32d Creating 
+ Container chocomania-e2e-run-e56d3c1bb32d Created 
+
+Running 22 tests using 1 worker
+
+  ✓  1 [escritorio] › f01-catalogo.spec.js:8:5 › F01 Catálogo (visitante) › P-U3-01 F01 éxito: el catálogo muestra lo mismo que responde inventory (3.4s)
+  ✓  2 [escritorio] › f01-catalogo.spec.js:45:5 › F01 Catálogo (visitante) › P-U3-02 F01 límite: un producto agotado no se puede agregar (catálogo y ficha) (2.3s)
+  ✘  3 [escritorio] › f02-registro.spec.js:24:5 › F02 Registro › P-U3-16 F02 éxito y rechazo: RUN inválido no llega al servidor; la cuenta solo entra después de verificar (3.1s)
+  ✓  4 [escritorio] › f04-compra.spec.js:13:5 › F04 Compra completa (cliente) › P-U3-03 F04 éxito: compra, pago y boleta coinciden con el servidor y persisten en una sesión nueva (12.1s)
+  ✘  5 [escritorio] › f04-compra.spec.js:93:5 › F04 Rechazos y reintentos (cliente con sesión) › P-U3-04 F04 rechazo: dirección vacía no llama al servidor y cantidad mayor al stock no crea pedido (2.1s)
+  ✓  6 [escritorio] › f04-compra.spec.js:131:5 › F04 Rechazos y reintentos (cliente con sesión) › P-U3-05 F04 recuperación: si se pierde la respuesta y la persona reintenta, no se duplica el pedido ni el pago (4.7s)
+  ✓  7 [escritorio] › f05-mis-pedidos.spec.js:12:5 › F05 Mis pedidos (cliente con sesión) › P-U3-06 F05 éxito: la pantalla muestra los pedidos propios que devuelve GraphQL, sin los ajenos (1.1s)
+  ✓  8 [escritorio] › f05-mis-pedidos.spec.js:41:5 › F05 Mis pedidos (cliente con sesión) › P-U3-07 F05 rechazo: pedido ajeno, campo restringido, consulta demasiado profunda y rol sin permiso (2.8s)
+  ✓  9 [escritorio] › f05-mis-pedidos.spec.js:88:5 › F05 Mis pedidos (cliente con sesión) › P-U3-08 F06 límite: anular un pedido propio exige motivo, devuelve el stock y no se puede repetir (1.7s)
+  ✓  10 [escritorio] › f05-mis-pedidos.spec.js:136:5 › F05 Sin sesión › P-U3-14 F05 rechazo: sin sesión, Mis pedidos manda al login y no consulta pedidos (698ms)
+  ✓  11 [escritorio] › f09-analitica.spec.js:17:5 › F09 Reporte de ventas › P-U3-15 F09 éxito: una venta pagada desde el navegador aparece de inmediato en el reporte de la dueña (3.2s)
+  ✓  12 [movil] › f01-catalogo.spec.js:8:5 › F01 Catálogo (visitante) › P-U3-01 F01 éxito: el catálogo muestra lo mismo que responde inventory (1.5s)
+  ✓  13 [movil] › f01-catalogo.spec.js:45:5 › F01 Catálogo (visitante) › P-U3-02 F01 límite: un producto agotado no se puede agregar (catálogo y ficha) (1.4s)
+  ✓  14 [movil] › f02-registro.spec.js:24:5 › F02 Registro › P-U3-16 F02 éxito y rechazo: RUN inválido no llega al servidor; la cuenta solo entra después de verificar (6.1s)
+  ✓  15 [movil] › f04-compra.spec.js:13:5 › F04 Compra completa (cliente) › P-U3-03 F04 éxito: compra, pago y boleta coinciden con el servidor y persisten en una sesión nueva (4.7s)
+  ✘  16 [movil] › f04-compra.spec.js:93:5 › F04 Rechazos y reintentos (cliente con sesión) › P-U3-04 F04 rechazo: dirección vacía no llama al servidor y cantidad mayor al stock no crea pedido (1.3s)
+  ✓  17 [movil] › f04-compra.spec.js:131:5 › F04 Rechazos y reintentos (cliente con sesión) › P-U3-05 F04 recuperación: si se pierde la respuesta y la persona reintenta, no se duplica el pedido ni el pago (2.6s)
+  ✓  18 [movil] › f05-mis-pedidos.spec.js:12:5 › F05 Mis pedidos (cliente con sesión) › P-U3-06 F05 éxito: la pantalla muestra los pedidos propios que devuelve GraphQL, sin los ajenos (932ms)
+  ✓  19 [movil] › f05-mis-pedidos.spec.js:41:5 › F05 Mis pedidos (cliente con sesión) › P-U3-07 F05 rechazo: pedido ajeno, campo restringido, consulta demasiado profunda y rol sin permiso (2.3s)
+  ✓  20 [movil] › f05-mis-pedidos.spec.js:88:5 › F05 Mis pedidos (cliente con sesión) › P-U3-08 F06 límite: anular un pedido propio exige motivo, devuelve el stock y no se puede repetir (1.7s)
+  ✓  21 [movil] › f05-mis-pedidos.spec.js:136:5 › F05 Sin sesión › P-U3-14 F05 rechazo: sin sesión, Mis pedidos manda al login y no consulta pedidos (503ms)
+  ✓  22 [movil] › f09-analitica.spec.js:17:5 › F09 Reporte de ventas › P-U3-15 F09 éxito: una venta pagada desde el navegador aparece de inmediato en el reporte de la dueña (1.9s)
+
+
+  1) [escritorio] › f02-registro.spec.js:24:5 › F02 Registro › P-U3-16 F02 éxito y rechazo: RUN inválido no llega al servidor; la cuenta solo entra después de verificar 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/^[0-9]{6}$/[39m
+    Received string:  [31m"------"[39m
+
+      62 |             const idCliente = new URL(page.url()).searchParams.get("id");
+      63 |             const codigo = (await page.locator("#codigo-mostrado").textContent()).trim();
+    > 64 |             expect(codigo).toMatch(/^[0-9]{6}$/);
+         |                            ^
+      65 |             await evidencia.captura(page, "2-verificar");
+      66 |
+      67 |             // c) Antes de verificar, la cuenta no puede iniciar sesión
+        at /e2e/codigo/specs/f02-registro.spec.js:64:28
+
+    attachment #1: 1-run-invalido (image/jpeg) ─────────────────────────────────────────────────────
+    ../salida/RUN01/playwright/normal/artefactos/f02-registro-F02-Registro--a6c44--entra-después-de-verificar-escritorio/attachments/1-run-invalido-fcb836105b607b80be78f79f1c2bc8ff600c96c1.jpg
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../salida/RUN01/playwright/normal/artefactos/f02-registro-F02-Registro--a6c44--entra-después-de-verificar-escritorio/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [escritorio] › f04-compra.spec.js:93:5 › F04 Rechazos y reintentos (cliente con sesión) › P-U3-04 F04 rechazo: dirección vacía no llama al servidor y cantidad mayor al stock no crea pedido 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m409[39m
+    Received: [31m422[39m
+
+      115 |                 page.locator("#form-checkout button[type=submit]").click()
+      116 |             ]);
+    > 117 |             expect(resp.status()).toBe(409);
+          |                                   ^
+      118 |             const cuerpo = await resp.json();
+      119 |             expect(cuerpo.error.code).toBe("STOCK_INSUFICIENTE");
+      120 |             // El mensaje queda en pantalla con el código de la solicitud, y no se avanza al pago
+        at /e2e/codigo/specs/f04-compra.spec.js:117:35
+
+    attachment #1: a-sin-direccion (image/jpeg) ────────────────────────────────────────────────────
+    ../salida/RUN01/playwright/normal/artefactos/f04-compra-F04-Rechazos-y--d3713-yor-al-stock-no-crea-pedido-escritorio/attachments/a-sin-direccion-85c3d546c89227a25284c0eafa71cd33d40e5fba.jpg
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../salida/RUN01/playwright/normal/artefactos/f04-compra-F04-Rechazos-y--d3713-yor-al-stock-no-crea-pedido-escritorio/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [movil] › f04-compra.spec.js:93:5 › F04 Rechazos y reintentos (cliente con sesión) › P-U3-04 F04 rechazo: dirección vacía no llama al servidor y cantidad mayor al stock no crea pedido 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m409[39m
+    Received: [31m422[39m
+
+      115 |                 page.locator("#form-checkout button[type=submit]").click()
+      116 |             ]);
+    > 117 |             expect(resp.status()).toBe(409);
+          |                                   ^
+      118 |             const cuerpo = await resp.json();
+      119 |             expect(cuerpo.error.code).toBe("STOCK_INSUFICIENTE");
+      120 |             // El mensaje queda en pantalla con el código de la solicitud, y no se avanza al pago
+        at /e2e/codigo/specs/f04-compra.spec.js:117:35
+
+    attachment #1: a-sin-direccion (image/jpeg) ────────────────────────────────────────────────────
+    ../salida/RUN01/playwright/normal/artefactos/f04-compra-F04-Rechazos-y--d3713-yor-al-stock-no-crea-pedido-movil/attachments/a-sin-direccion-58a457d599dd34cbe4c59da92aa8dbfc218e9699.jpg
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../salida/RUN01/playwright/normal/artefactos/f04-compra-F04-Rechazos-y--d3713-yor-al-stock-no-crea-pedido-movil/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    [escritorio] › f02-registro.spec.js:24:5 › F02 Registro › P-U3-16 F02 éxito y rechazo: RUN inválido no llega al servidor; la cuenta solo entra después de verificar 
+    [escritorio] › f04-compra.spec.js:93:5 › F04 Rechazos y reintentos (cliente con sesión) › P-U3-04 F04 rechazo: dirección vacía no llama al servidor y cantidad mayor al stock no crea pedido 
+    [movil] › f04-compra.spec.js:93:5 › F04 Rechazos y reintentos (cliente con sesión) › P-U3-04 F04 rechazo: dirección vacía no llama al servidor y cantidad mayor al stock no crea pedido 
+  19 passed (1.3m)
+
+To open last HTML report run:
+
+  npx playwright show-report ../salida/RUN01/playwright/normal/reporte-html
+
+

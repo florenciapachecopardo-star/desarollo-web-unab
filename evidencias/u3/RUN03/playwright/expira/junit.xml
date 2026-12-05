@@ -1,0 +1,28 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="53.809684">
+<testsuite name="sesion.spec.js" timestamp="2026-11-29T19:06:19.360Z" hostname="escritorio" tests="1" failures="0" skipped="0" time="25.098" errors="0">
+<testcase name="Sesión expirada @expira › P-U3-13 F03/F05 recuperación: con la sesión vencida se vuelve al login y, al entrar de nuevo, a la misma página @expira" classname="sesion.spec.js" time="25.098">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/sesion-Sesión-expirada-exp-aca3b-vo-a-la-misma-página-expira-escritorio/attachments/1-antes-de-expirar-5deef12f6fac4497ccfb8adecdeb274258bfbec9.jpg]]
+
+[[ATTACHMENT|artefactos/sesion-Sesión-expirada-exp-aca3b-vo-a-la-misma-página-expira-escritorio/attachments/2-login-sesion-expirada-f61b99867513bbe8c6b29256c591a8798fc30287.jpg]]
+
+[[ATTACHMENT|artefactos/sesion-Sesión-expirada-exp-aca3b-vo-a-la-misma-página-expira-escritorio/attachments/3-de-vuelta-en-mis-pedidos-8e43f73138cc382fad4cc7d99e35d031475f40a4.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="sesion.spec.js" timestamp="2026-11-29T19:06:19.360Z" hostname="movil" tests="1" failures="0" skipped="0" time="24.941" errors="0">
+<testcase name="Sesión expirada @expira › P-U3-13 F03/F05 recuperación: con la sesión vencida se vuelve al login y, al entrar de nuevo, a la misma página @expira" classname="sesion.spec.js" time="24.941">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|artefactos/sesion-Sesión-expirada-exp-aca3b-vo-a-la-misma-página-expira-movil/attachments/1-antes-de-expirar-682cf12683af6a654db3b4482f20044394232904.jpg]]
+
+[[ATTACHMENT|artefactos/sesion-Sesión-expirada-exp-aca3b-vo-a-la-misma-página-expira-movil/attachments/2-login-sesion-expirada-bdaed096644d91e21e5909f5fc02dea279728f64.jpg]]
+
+[[ATTACHMENT|artefactos/sesion-Sesión-expirada-exp-aca3b-vo-a-la-misma-página-expira-movil/attachments/3-de-vuelta-en-mis-pedidos-293bf8a4236c6de2132af9ca59ede9b30e329b2c.jpg]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

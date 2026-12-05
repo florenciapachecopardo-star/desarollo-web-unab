@@ -1,0 +1,14 @@
+ Container chocomania-e2e-run-94098f6cc148 Creating 
+ Container chocomania-e2e-run-94098f6cc148 Created 
+
+Running 2 tests using 1 worker
+
+  ✓  1 [escritorio] › fallos.spec.js:80:5 › Inventory demorado @demora › P-U3-12 F01 límite: si inventory tarda más que el plazo, el catálogo avisa en vez de quedarse cargando @demora (5.6s)
+  ✓  2 [movil] › fallos.spec.js:80:5 › Inventory demorado @demora › P-U3-12 F01 límite: si inventory tarda más que el plazo, el catálogo avisa en vez de quedarse cargando @demora (5.5s)
+
+  2 passed (13.9s)
+
+To open last HTML report run:
+
+  npx playwright show-report ../salida/RUN03/playwright/demora/reporte-html
+

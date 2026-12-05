@@ -1,0 +1,2 @@
+2026-11-29 15:37:25 -0300 (hora del computador)  Contexto de la ejecución RUN02
+2026-11-29 15:37:26 -0300 (hora del computador)  Levantar el sistema y restaurar los datos
