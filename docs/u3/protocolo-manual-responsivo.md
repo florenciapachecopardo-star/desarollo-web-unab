@@ -3,6 +3,7 @@
 | Versión | Fecha | Autora | Cambio |
 |---|---|---|---|
 | 1.0 | 05-12-2026 | Florencia | Primera versión, escrita **antes** de la primera revisión manual |
+| 1.1 | 05-12-2026 | Karla | Revisión antes de ejecutar MANUAL01. MR-09 pedía anular un pedido "Pendiente de pago" de cliente1, pero en el recorrido no queda ninguno: PED-0001 viene PAGADO del seed y el pedido de MR-06 se paga en MR-07. Se agrega el paso 0 de MR-09, que crea un pedido y lo deja sin pagar. Además, el computador de la revisora no tiene Google Chrome: se acepta Microsoft Edge, que usa el mismo motor (Chromium) y las mismas DevTools, anotando su versión. No cambia ningún resultado esperado |
 
 **Por qué existe:** las pruebas automáticas (`tests/e2e`) comprueban que las acciones funcionan en escritorio y en móvil, pero no miran si la pantalla **se ve bien**: un texto cortado, un botón tapado o una página que obliga a moverse hacia el lado pasan igual. Esta revisión la hace una persona mirando cada pantalla.
 
@@ -16,7 +17,7 @@
 |---|---|
 | Versión | Tag `u3-final` (commit `8d34c5b`). Anotar el commit exacto en el registro (`git log -1 --format=%h`) |
 | Sistema | `docker compose up -d --build --wait` y después `sh scripts/reset.sh` (datos del seed) |
-| Navegador | Google Chrome de escritorio. Anotar la versión (`chrome://version`) |
+| Navegador | Google Chrome de escritorio, o Microsoft Edge (mismo motor Chromium y mismas DevTools). Anotar cuál y su versión (`chrome://version` o `edge://version`) |
 | Dirección | `http://localhost:8080` (todo pasa por el backend real, igual que las pruebas automáticas) |
 | Cuenta | cliente1 (`cliente@correo.cl`, clave del README). Todo es ficticio |
 | Viewports | **Escritorio:** ventana maximizada, sin modo dispositivo (anotar el ancho real). **Móvil:** DevTools (F12) → modo dispositivo (Ctrl+Shift+M) → **iPhone 12 Pro (390×844)**. Es **emulación**, no un teléfono real |
@@ -56,7 +57,7 @@ Cada pantalla tiene acciones que llaman al backend real, para comprobar que func
 | MR-06 | `checkout.html` | 1. Borrar la dirección y apretar "Continuar al pago". 2. Escribir una dirección y continuar | 1. "Escribe la dirección de despacho." sin salir de la página. 2. Pasa a la pasarela de pago |
 | MR-07 | `pago.html` | Mirar el monto y apretar "Pagar ahora" | El monto coincide con el total del carrito y se lee completo; pasa a la boleta |
 | MR-08 | `boleta.html` | Mirar la boleta recién creada | Número de boleta, detalle, neto, IVA y total legibles. Si la tabla es más ancha que la pantalla, el scroll queda **dentro** de la tabla, no en toda la página (G1) |
-| MR-09 | `mis-pedidos.html` | 1. Mirar la lista. 2. En un pedido "Pendiente de pago", apretar "Anular" y confirmar con motivo vacío | 1. Cada pedido con su estado y su boleta, sin textos encimados. 2. "Indica el motivo de la anulación." **No** confirmar la anulación |
+| MR-09 | `mis-pedidos.html` | 0. Agregar un producto desde el inicio, ir al carrito y al checkout, apretar "Continuar al pago" y, **sin pagar**, abrir "Mis pedidos". 1. Mirar la lista. 2. En ese pedido "Pendiente de pago", apretar "Anular" y confirmar con motivo vacío | 1. Cada pedido con su estado y su boleta, sin textos encimados. 2. "Indica el motivo de la anulación." **No** confirmar la anulación |
 | MR-10 | `verificar.html`, `ayuda.html`, `contacto.html`, `ubicacion.html` | Abrir cada una y recorrerla | Solo revisión general (G). `verificar.html` se abre desde un registro; si no se puede llegar sin crear una cuenta, anotarla como **no ejecutada** con ese motivo |
 | MR-11 | `index.html` con **inventory detenido** | 1. En Git Bash: `docker compose stop inventory`. 2. Recargar el inicio. 3. `docker compose start inventory`, esperar unos segundos y volver a cargar el inicio | 2. El aviso de error y su "Código: …" se leen completos en los dos tamaños. 3. Si el catálogo **no** vuelve, ejecutar `docker compose restart gateway graphql-gateway orders payments clients` y anotarlo (lo mismo hace `scripts/u3-run.sh`; ver la sección 8 del informe) |
 
@@ -84,7 +85,7 @@ Por cada ejecución se crea `evidencias/u3/MANUAL01/registro.md` (la siguiente s
 
 | Campo | Valor |
 |---|---|
-| Protocolo | docs/u3/protocolo-manual-responsivo.md, versión 1.0 |
+| Protocolo | docs/u3/protocolo-manual-responsivo.md, versión 1.1 |
 | Versión del sistema | commit ______ (tag u3-final) |
 | Fecha y hora | __-12-2026, de __:__ a __:__ (hora de Chile) |
 | Ejecutora | |
