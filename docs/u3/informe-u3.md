@@ -54,6 +54,8 @@ Hay **16 fichas de prueba** desde el navegador, P-U3-01 a P-U3-16, con su identi
 
 **Clasificación y consolidación** (sección 5 del protocolo, definida antes de ejecutar): una prueba es aprobada, fallida, bloqueada o no ejecutada. Una prueba distinta cuenta como **aprobada** en la versión final solo si pasó en **dos RUN** y en **los dos viewports**; si falló alguna vez y pasó otras, es **intermitente** y cuenta como fallida. Las repeticiones se informan aparte y no se suman como pruebas distintas. **Un criterio no se cambia para convertir un fallo en aprobación.**
 
+**Revisión manual de la interfaz responsiva** (`docs/u3/protocolo-manual-responsivo.md`, entregable 5 de la pauta): las pruebas automáticas comprueban que las acciones funcionan en los dos tamaños, pero no miran si la pantalla se ve bien. Este protocolo define 7 revisiones generales (G1 a G7: sin scroll hacia el lado, textos sin cortar, botones completos, mensajes legibles, etc.) y 11 pantallas con acciones contra el backend real (MR-01 a MR-11), en móvil (390×844 emulado) y escritorio. Florencia escribió la versión 1.0 el 05-12-2026 antes de ejecutar; Karla la llevó a la 1.1 antes de usarla (MR-09 no tenía un pedido pendiente que anular, y se acepta Edge, que usa el mismo motor que Chrome).
+
 **No se mide rendimiento en la U3** (sección 6): la prueba de carga de la U2 (E08) es de otra versión y no se reinterpreta.
 
 **Revisión:** Florencia escribió la versión 1.0 el 25-11-2026, antes de la primera ejecución. Karla, que no implementó los flujos, revisó los criterios y las 16 fichas el 27-11-2026 contra el seed y el código. Estuvo de acuerdo con los cambios de la versión 1.1 (INC08 e INC09, después de RUN01) y pidió un cambio en el plan: correr dos RUN sobre la versión 1.1 en vez de una sobre el commit de RUN01, porque las pruebas P-U3-04 y P-U3-16 cambiaron después de RUN01.
@@ -116,6 +118,18 @@ Entre RUN01 y RUN03 solo cambiaron dos pruebas (P-U3-04 y P-U3-16), el script y 
 
 **Vinculación de la evidencia** (ejemplo de RUN03): en P-U3-03 escritorio, el POST `/api/v1/pedidos` con `X-Request-ID` `web-1795979037194969fabe96e5` aparece en `red.jsonl` (201), tiene 14 líneas en `logs/normal-trazas.log` (frontend, gateway, auth, orders e inventory) y el pedido PED-0003 guarda ese mismo `request_id` en Mongo (`persistencia.txt`), PAGADO, con `cajero_id` USR-0005 y boleta B-000002 (15.109 + 2.871 = 17.980).
 
+**Revisión manual responsiva (MANUAL01).** La hizo Karla, que no implementó el front, entre el 05-12 y el 06-12-2026, con el protocolo 1.1 sobre el mismo código de `u3-final` (`evidencias/u3/MANUAL01/registro.md`, con 45 capturas). Microsoft Edge 158, móvil 390×844 emulado y escritorio maximizado en 1920×1080.
+
+| Resultado | Pantallas |
+|---|---|
+| Cumplen en móvil y escritorio | **9 de 11:** MR-01 catálogo, MR-02 ficha, MR-03 login, MR-04 registro, MR-05 carrito, MR-06 checkout, MR-07 pago, MR-10 páginas informativas y verificación, MR-11 catálogo con inventory caído |
+| No cumplen | **MR-08 boleta:** títulos de la tabla ilegibles en los dos tamaños (G2) y, en móvil, la página se mueve hacia el lado (G1) (INC12). **MR-09 anular:** con el motivo vacío sale el mensaje del navegador y no el propio (INC13) |
+| No ejecutadas | Ninguna |
+
+Además, en MR-04 y MR-08 quedaron a la vista dos avisos desactualizados de la Entrega 2 (INC11), aunque no rompen ninguna regla G. La revisión anotó 5 observaciones menores que no rompen ninguna regla (alineación del pie en móvil, "Regístrate" visible con la sesión iniciada, botón − sin estilo de deshabilitado, campos con otro estilo, contraste de "Confirmar anulación" con el puntero encima) y 3 desviaciones del procedimiento (sesión vencida entre dos pasos, una cuenta de prueba creada en MR-04 escritorio, dos productos agregados en vez de uno). En MR-11 el catálogo volvió **sin reiniciar otros servicios** después de `docker compose stop` y `start` de inventory.
+
+MANUAL01 **no se suma** a los indicadores de la sección 7: es otra clase de revisión (visual, de una sola ejecutora) y se informa aparte.
+
 ## 6. Incidencias y correcciones
 
 Detalle en `docs/incidencias.md`.
@@ -126,6 +140,11 @@ Detalle en `docs/incidencias.md`.
 | INC08 | RUN01, P-U3-04 | Diseño de la prueba 1.0: esperaba 409 para una cantidad que el contrato rechaza con 422 | `f0108e3`: 999 → 422 y caso nuevo de 16 → 409 (protocolo 1.1) | RUN03 y RUN04, escritorio y móvil | Resuelta |
 | INC09 | RUN01, P-U3-16 escritorio | Instrumento de prueba: leía el código sin esperar a que la página lo cargara | `f0108e3`: espera el texto de 6 dígitos antes de leerlo | RUN03 y RUN04, escritorio y móvil | Resuelta |
 | INC10 | RUN02 | El `.env` no se sube al repo y `u3-run.sh` no revisa que exista: en un clon nuevo el sistema no levanta | Procedimiento: crear el `.env` con `scripts/generar-env.py` antes de la primera RUN. Mejora pendiente: que el script lo revise | RUN03 y RUN04 corrieron completas en el mismo computador | Resuelta en el procedimiento |
+| INC11 | MANUAL01, MR-04 y MR-08 | Avisos de la Entrega 2 que quedaron en `registro.html` y `boleta.html` | Sin corregir en `u3-final` | — | Abierta, declarada |
+| INC12 | MANUAL01, MR-08 | `.tabla-boleta thead th` usa el color crema (pensado para fondo oscuro) sobre la boleta blanca; la tabla no tiene scroll propio | Sin corregir en `u3-final` | — | Abierta, declarada |
+| INC13 | MANUAL01, MR-09 | El `textarea` del motivo tiene `required`, así que el navegador frena el envío antes que la validación propia | Sin corregir en `u3-final` | — | Abierta, declarada |
+
+**Por qué INC11 a INC13 quedan abiertas:** aparecieron el 06-12, después de cerrar la versión evaluada `u3-final`. Las tres son de presentación del front y tienen la causa confirmada en el código, pero corregirlas cambia el código y obliga a validar una versión nueva (dos RUN completas y una revisión manual nueva). Se prefirió declararlas antes que entregar una corrección sin validar. Ninguna cambia un resultado de las RUN: INC13 muestra un **hueco de P-U3-08**, que prueba un motivo de 1 carácter y no uno vacío.
 
 INC08 e INC09 fueron errores de las pruebas, no del sistema, pero se trataron igual que un fallo: se registró la RUN donde aparecieron, se buscó la causa en el código y en el contrato, se corrigió con un commit y se validó con dos RUN nuevas. **Un criterio no se cambió para convertir un fallo en aprobación:** la regla de stock se sigue exigiendo con un caso nuevo, y RUN01 conserva sus 3 fallas.
 
@@ -153,13 +172,15 @@ Los porcentajes describen estas ejecuciones en este entorno. No son una probabil
 
 **Por flujo** (todas verificadas en RUN03 y RUN04 de la versión `8d34c5b`, en escritorio y móvil emulado, en un computador local):
 
-- **F01 catálogo:** el catálogo muestra exactamente lo que responde inventory, no deja agregar un producto agotado, avisa con el código de la solicitud cuando inventory está caído o lento (sin mostrar un catálogo guardado) y, cuando inventory vuelve y se reinician los servicios que lo llaman, la pantalla se recupera sin que la persona haga nada. No se probó que el backend se reconecte solo, ni con más de 5 productos.
+- **F01 catálogo:** el catálogo muestra exactamente lo que responde inventory, no deja agregar un producto agotado y avisa con el código de la solicitud cuando inventory está caído o lento (sin mostrar un catálogo guardado). Cuando inventory vuelve, la pantalla se recupera sin que la persona haga nada: en las RUN, `u3-run.sh` además reinicia los servicios que lo llaman; en MANUAL01, con `docker compose stop` y `start`, volvió sin reiniciar nada más. No se probó que el backend se reconecte solo cuando inventory se **recrea** (otro contenedor), ni con más de 5 productos.
 - **F02 registro:** el RUN inválido se rechaza sin llamar al servidor, la cuenta no entra hasta verificar y el perfil muestra el RUN enmascarado. La verificación es **simulada**: no se probó que el correo exista (R11).
 - **F03 sesión:** sin sesión o con la sesión vencida se vuelve al login y, al entrar, a la página donde se estaba. La expiración se probó con sesiones de 20 s, no con los 15 min reales.
 - **F04 compra y pago:** el total lo calcula el servidor, el pedido queda PAGADO una sola vez con su boleta (neto + IVA = total), también cuando se pierde la respuesta y se reintenta, y los rechazos por cantidad (422) y stock (409) no crean pedido. El pago es **simulado**: no se probó Webpay ni ningún proveedor real.
 - **F05 Mis pedidos:** cada cliente ve solo sus pedidos; un pedido ajeno es "no encontrado", el campo `stock` está restringido y una consulta demasiado profunda se rechaza. Con inventory caído se muestran los pedidos con un aviso de datos incompletos.
-- **F06 anular:** exige motivo, deja el pedido ANULADO con su motivo, devuelve el stock y no se puede repetir. La anulación por ADMIN no tiene pantalla.
+- **F06 anular:** exige motivo, deja el pedido ANULADO con su motivo, devuelve el stock y no se puede repetir. Con el motivo **vacío** la anulación igual se impide, pero el mensaje es el del navegador y no el propio (INC13, MANUAL01). La anulación por ADMIN no tiene pantalla.
 - **F07, F08 y F09:** solo se comprobaron por API (denegación de S03, regla de S15 corregida en INC07 y frescura del reporte). **No están demostrados de punta a punta** porque no tienen pantalla.
+
+- **Interfaz responsiva (MANUAL01):** 9 de 11 pantallas se ven y funcionan bien en móvil emulado y escritorio. La boleta no: los títulos de su tabla no se leen y, en móvil, la página se mueve hacia el lado (INC12). Hay avisos desactualizados en el registro y la boleta (INC11).
 
 **Global:** en las ejecuciones RUN03 y RUN04 de la versión `8d34c5b`, los tres recorridos críticos (catálogo, compra y pago, Mis pedidos) cumplieron sus criterios de aceptación desde el navegador, con cada paso trazable por su `X-Request-ID` hasta los logs de los servicios y los datos en Mongo. No se probó en producción, con usuarios reales ni con volumen de datos.
 
@@ -174,7 +195,8 @@ Los porcentajes describen estas ejecuciones en este entorno. No son una probabil
 7. Las ejecutoras conocen el sistema. RUN03 y RUN04 las corrió quien no programó los flujos, pero en el mismo computador y una después de la otra.
 8. RUN02 bloqueada (no hay pruebas no ejecutadas en la versión final).
 9. No se midió rendimiento.
-10. No se hizo la revisión manual de la interfaz responsiva que pide la pauta: lo responsivo solo se comprobó con las pruebas automáticas en dos viewports (escritorio y móvil emulado).
+10. La revisión manual responsiva (MANUAL01) la hizo una sola persona, en Edge y en una sola pantalla de escritorio (1920×1080); es visual y depende de quien mira. Hubo tres desviaciones menores del procedimiento, anotadas en el registro.
+11. INC11 a INC13 quedaron abiertas: se detectaron después de cerrar `u3-final` y no se corrigieron (ver sección 6).
 
 **Acciones pendientes:**
 
@@ -184,20 +206,20 @@ Los porcentajes describen estas ejecuciones en este entorno. No son una probabil
 | Panel interno para F07, F08 y F09 | Administración, despacho y reporte sin validar desde la pantalla | Pruebas desde el navegador de esos flujos |
 | Proveedor de pagos y mensajería reales (R11) | Integración con terceros no comprobada | Pruebas contra los entornos de prueba de esos proveedores |
 | Probar en teléfonos físicos y otros navegadores | Diferencias de Safari, Firefox y pantallas reales | RUN con esos dispositivos |
-| Protocolo manual de interfaz responsiva | Problemas visuales que las pruebas automáticas no revisan (textos cortados, botones tapados, scroll horizontal) | Una revisión manual por pantalla, con capturas, en escritorio y móvil |
-| Que los servicios se reconecten solos cuando vuelve inventory | Tener que reiniciar servicios a mano después de una caída | Una RUN que levante inventory sin reiniciar los demás |
+| Corregir INC11, INC12 e INC13 (avisos, tabla de la boleta y mensaje de anulación) | Información falsa en pantalla, boleta difícil de leer en móvil, mensaje distinto al diseñado | Dos RUN y una revisión manual (MANUAL02) sobre la versión corregida; P-U3-08 con un caso de motivo vacío |
+| Comprobar que los servicios se reconectan solos cuando inventory se recrea | Tener que reiniciar servicios a mano después de una caída con cambio de contenedor | Una RUN que recree inventory sin reiniciar los demás (con `stop`/`start` ya volvió solo en MANUAL01) |
 
 ## Anexos
 
-- `docs/u3/linea-base.md`, `docs/u3/inventario-flujos.md`, `docs/u3/protocolo-u3.md`
+- `docs/u3/linea-base.md`, `docs/u3/inventario-flujos.md`, `docs/u3/protocolo-u3.md`, `docs/u3/protocolo-manual-responsivo.md`
 - `docs/u3/matriz-trazabilidad.md`
-- `docs/incidencias.md` (INC07 a INC10) y `docs/bitacora.md` (INCR-29 e INCR-30)
-- `evidencias/indice.md` (sección Entrega 3) y `evidencias/u3/RUN01/` a `RUN04/`, cada una con su ficha
+- `docs/incidencias.md` (INC07 a INC13) y `docs/bitacora.md` (INCR-29 a INCR-31)
+- `evidencias/indice.md` (sección Entrega 3) y `evidencias/u3/RUN01/` a `RUN04/`, cada una con su ficha, y `evidencias/u3/MANUAL01/` (registro y capturas)
 - `tests/e2e/`, `tests/api/`, `scripts/u3-run.sh`
 
 ### Aportes de cada integrante
 
 | Integrante | Aportes en la U3 |
 |---|---|
-| Florencia Pacheco | Código y pruebas: corrección de INC07 (`a6ae451`), las 16 pruebas de Playwright y `scripts/u3-run.sh` (`93b4a8e`), línea base, inventario de flujos, protocolo 1.0 y matriz (`30ff015`), corrección de INC08 e INC09 y protocolo 1.1 (`f0108e3`, `2b0f480`). Ejecutó **RUN01** y subió su evidencia (`d2d7f9d`) |
-| Karla Muñoz | Revisión del protocolo y de las 16 fichas como quien no implementó los flujos, con el cambio del plan de RUN (`8d34c5b`). Ejecutó **RUN02** (bloqueada), **RUN03** y **RUN04** y subió su evidencia (`1e49d1b`). Fichas de RUN01 a RUN04, incidencias INC07 a INC10, índice de evidencias, bitácora INCR-30, matriz de trazabilidad e informe U3 |
+| Florencia Pacheco | Código y pruebas: corrección de INC07 (`a6ae451`), las 16 pruebas de Playwright y `scripts/u3-run.sh` (`93b4a8e`), línea base, inventario de flujos, protocolo 1.0 y matriz (`30ff015`), corrección de INC08 e INC09 y protocolo 1.1 (`f0108e3`, `2b0f480`). Ejecutó **RUN01** y subió su evidencia (`d2d7f9d`). Además: protocolo manual responsivo 1.0 (`dfd6d4e`), revisión del informe y merge del PR #51, tag `u3-final`, y registro de MANUAL01 en el informe, la matriz, el índice, la bitácora y las incidencias (INC11 a INC13) |
+| Karla Muñoz | Revisión del protocolo y de las 16 fichas como quien no implementó los flujos, con el cambio del plan de RUN (`8d34c5b`). Ejecutó **RUN02** (bloqueada), **RUN03** y **RUN04** y subió su evidencia (`1e49d1b`). Fichas de RUN01 a RUN04, incidencias INC07 a INC10, índice de evidencias, bitácora INCR-30, matriz de trazabilidad e informe U3. Protocolo manual responsivo 1.1 y ejecución de **MANUAL01** (móvil y escritorio, 45 capturas), con las incidencias INC11 a INC13 y su causa en el código (`bc355da`) |
