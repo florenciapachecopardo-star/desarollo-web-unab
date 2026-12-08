@@ -44,6 +44,8 @@ La U3 parte del tag `u2-final` (`docs/u3/linea-base.md`). En esa versión:
 
 **Dependencias:** todos los servicios propios, MongoDB, Vault y nginx son reales y corren en contenedores. Son **dobles de prueba** el proveedor de pagos (`ProveedorSimulado`, no Webpay) y la mensajería de correo (código en pantalla). Por eso las pruebas no demuestran interoperabilidad con un proveedor de pagos real ni que el correo exista.
 
+**Retroalimentación de la U2** (recibida el 07-12-2026, después de cerrar `u3-final`): sin HTTPS en el Gateway y Vault en modo desarrollo (C4–C5), panel interno y correo pendientes (C8) y pruebas de carga solo sobre el catálogo. Ninguna se corrigió en la U3; están en `docs/u3/linea-base.md` y en las acciones pendientes (sección 8).
+
 **Componentes condicionales:** se mantienen las dos decisiones de la U2. La analítica sigue dentro de orders (`docs/adr-analitica.md`): el reporte de ventas es una lectura de los mismos pedidos y no necesita un servicio aparte; en la U3 se comprueba su frescura (P-U3-15). gRPC no aplica (`docs/adr-grpc.md`): la carga medida en E08 (p95 entre 19 y 60 ms con 100 usuarios virtuales) no da motivos para cambiar el protocolo entre servicios.
 
 ## 3. Criterios y protocolos
@@ -118,7 +120,7 @@ Entre RUN01 y RUN03 solo cambiaron dos pruebas (P-U3-04 y P-U3-16), el script y 
 
 **Vinculación de la evidencia** (ejemplo de RUN03): en P-U3-03 escritorio, el POST `/api/v1/pedidos` con `X-Request-ID` `web-1795979037194969fabe96e5` aparece en `red.jsonl` (201), tiene 14 líneas en `logs/normal-trazas.log` (frontend, gateway, auth, orders e inventory) y el pedido PED-0003 guarda ese mismo `request_id` en Mongo (`persistencia.txt`), PAGADO, con `cajero_id` USR-0005 y boleta B-000002 (15.109 + 2.871 = 17.980).
 
-**Revisión manual responsiva (MANUAL01).** La hizo Karla, que no implementó el front, entre el 05-12 y el 06-12-2026, con el protocolo 1.1 sobre el mismo código de `u3-final` (`evidencias/u3/MANUAL01/registro.md`, con 45 capturas). Microsoft Edge 158, móvil 390×844 emulado y escritorio maximizado en 1920×1080.
+**Revisión manual responsiva (MANUAL01).** La hizo Karla, que no implementó el front, entre el 05-12 y el 06-12-2026, con el protocolo 1.1 sobre el mismo código de `u3-final` (`evidencias/u3/MANUAL01/registro.md`, con 49 capturas). Microsoft Edge 158, móvil 390×844 emulado y escritorio maximizado en 1920×1080.
 
 | Resultado | Pantallas |
 |---|---|
@@ -203,6 +205,8 @@ Los porcentajes describen estas ejecuciones en este entorno. No son una probabil
 | Acción | Riesgo que cubre | Evidencia que falta |
 |---|---|---|
 | Que `u3-run.sh` revise el `.env` antes de empezar (INC10) | Otra RUN bloqueada en un clon nuevo | Una RUN en un clon nuevo que avise en vez de bloquearse |
+| TLS en el Gateway y secretos individuales desde Vault para cada servicio (retroalimentación U2, C4–C5) | Tráfico sin cifrar; los servicios internos no leen su secreto de Vault | Una RUN sobre HTTPS y logs `secret_loaded` de cada servicio |
+| Prueba de carga sobre creación de pedidos y GraphQL, antes y después (retroalimentación U2) | Desconocer el rendimiento de las operaciones transaccionales | Escenarios k6 de S11 y S18 con umbrales fijados antes de medir |
 | Panel interno para F07, F08 y F09 | Administración, despacho y reporte sin validar desde la pantalla | Pruebas desde el navegador de esos flujos |
 | Proveedor de pagos y mensajería reales (R11) | Integración con terceros no comprobada | Pruebas contra los entornos de prueba de esos proveedores |
 | Probar en teléfonos físicos y otros navegadores | Diferencias de Safari, Firefox y pantallas reales | RUN con esos dispositivos |
@@ -222,4 +226,4 @@ Los porcentajes describen estas ejecuciones en este entorno. No son una probabil
 | Integrante | Aportes en la U3 |
 |---|---|
 | Florencia Pacheco | Código y pruebas: corrección de INC07 (`a6ae451`), las 16 pruebas de Playwright y `scripts/u3-run.sh` (`93b4a8e`), línea base, inventario de flujos, protocolo 1.0 y matriz (`30ff015`), corrección de INC08 e INC09 y protocolo 1.1 (`f0108e3`, `2b0f480`). Ejecutó **RUN01** y subió su evidencia (`d2d7f9d`). Además: protocolo manual responsivo 1.0 (`dfd6d4e`), revisión del informe y merge del PR #51, tag `u3-final`, y registro de MANUAL01 en el informe, la matriz, el índice, la bitácora y las incidencias (INC11 a INC13) |
-| Karla Muñoz | Revisión del protocolo y de las 16 fichas como quien no implementó los flujos, con el cambio del plan de RUN (`8d34c5b`). Ejecutó **RUN02** (bloqueada), **RUN03** y **RUN04** y subió su evidencia (`1e49d1b`). Fichas de RUN01 a RUN04, incidencias INC07 a INC10, índice de evidencias, bitácora INCR-30, matriz de trazabilidad e informe U3. Protocolo manual responsivo 1.1 y ejecución de **MANUAL01** (móvil y escritorio, 45 capturas), con las incidencias INC11 a INC13 y su causa en el código (`bc355da`) |
+| Karla Muñoz | Revisión del protocolo y de las 16 fichas como quien no implementó los flujos, con el cambio del plan de RUN (`8d34c5b`). Ejecutó **RUN02** (bloqueada), **RUN03** y **RUN04** y subió su evidencia (`1e49d1b`). Fichas de RUN01 a RUN04, incidencias INC07 a INC10, índice de evidencias, bitácora INCR-30, matriz de trazabilidad e informe U3. Protocolo manual responsivo 1.1 y ejecución de **MANUAL01** (móvil y escritorio, 49 capturas), con las incidencias INC11 a INC13 y su causa en el código (`bc355da`) |

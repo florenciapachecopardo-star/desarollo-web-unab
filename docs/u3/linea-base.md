@@ -70,6 +70,16 @@ Versiones exactas de cada ejecución: `evidencias/u3/<RUN>/entorno.txt`, que esc
 
 ---
 
+### Retroalimentación de la Evaluación 2 (recibida el 07-12-2026)
+
+La nota de la U2 fue 6,5 (91,25 de 100). El profesor señaló estas brechas. Llegaron **después** de cerrar y validar `u3-final`, así que la U3 no las corrige: quedan declaradas como brechas de la línea base y como acciones pendientes.
+
+| Criterio | Brecha señalada | Acción de mejora indicada | Estado en la U3 |
+|---|---|---|---|
+| C4–C5 | Sin HTTPS acreditado; Vault en modo desarrollo | Proteger el Gateway con TLS y verificar secretos individuales | **No corregido.** Todo el tráfico de las pruebas es HTTP en `localhost`, y solo el gateway lee de Vault (los servicios internos reciben su secreto por variable de entorno). Las conclusiones de la U3 no dicen nada sobre transporte cifrado |
+| C8 | Panel interno y correo pendientes | Completar una función administrativa | **No corregido.** F07, F08 y F09 siguen sin pantalla y el correo sigue simulado (R08 en parte, R11): por eso quedan como parcial o no demostrados en la matriz |
+| Carga | Las pruebas de carga se concentran en el catálogo | Repetir la carga sobre la creación de pedidos y GraphQL, con resultados antes y después | **No corregido.** La U3 no mide rendimiento (protocolo, §6); no hay datos de carga de esas operaciones |
+
 ## 3. Clasificación de cada dependencia
 
 | Componente | Tipo | Qué permite concluir |
