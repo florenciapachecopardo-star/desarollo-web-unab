@@ -213,6 +213,12 @@ Los porcentajes describen estas ejecuciones en este entorno. No son una probabil
 | Corregir INC11, INC12 e INC13 (avisos, tabla de la boleta y mensaje de anulación) | Información falsa en pantalla, boleta difícil de leer en móvil, mensaje distinto al diseñado | Dos RUN y una revisión manual (MANUAL02) sobre la versión corregida; P-U3-08 con un caso de motivo vacío |
 | Comprobar que los servicios se reconectan solos cuando inventory se recrea | Tener que reiniciar servicios a mano después de una caída con cambio de contenedor | Una RUN que recree inventory sin reiniciar los demás (con `stop`/`start` ya volvió solo en MANUAL01) |
 
+## 9. Declaración de uso de inteligencia artificial
+
+Se usó Claude (Anthropic, 2026), modelo Opus 5.5, para planificar la entrega, generar la suite de pruebas de Playwright y `scripts/u3-run.sh`, corregir INC07 y redactar borradores de la línea base, el inventario de flujos, los protocolos, la matriz y este informe. La herramienta no ejecutó el sistema: **todas las ejecuciones y evidencias (RUN01 a RUN04 y MANUAL01) las hizo el equipo**. La revisión humana encontró errores de la herramienta: dos pruebas mal diseñadas (INC08 e INC09, detectadas en RUN01), un paso imposible en el protocolo manual (MR-09, corregido en la versión 1.1) y un dato mal escrito (el número de capturas). El detalle de cada uso, con el contexto del prompt, el resultado y la revisión, está en `docs/u3/declaracion-ia.md`.
+
+**Referencia:** Anthropic. (2026). *Claude* (versión Opus 5.5) [Modelo de lenguaje de gran tamaño]. https://claude.ai
+
 ## Anexos
 
 - `docs/u3/linea-base.md`, `docs/u3/inventario-flujos.md`, `docs/u3/protocolo-u3.md`, `docs/u3/protocolo-manual-responsivo.md`
